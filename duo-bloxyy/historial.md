@@ -34,4 +34,4 @@
 ## Videos largos (gameplay propio editado)
 | Fecha | Hora | Video | Archivo |
 |-------|------|-------|---------|
-| 2026-11-30 | 11:00 | "Un día en Brookhaven en familia": gameplay grabado por Diego e hija (11:13 → 6:30). Habla a 1.3x, silencios en cámara rápida x4-x12, voz mejorada, marco Roblox, stickers y música. Scripts en largos/edicion/ | largos/2026-11-30_un-dia-en-brookhaven-en-familia.mp4 |
+| 2026-11-30 | 11:00 | "Un día en Brookhaven en familia": gameplay grabado por Diego e hija (11:13 → 6:20; v2 sin la parte final de indicaciones, solo la despedida). Habla a 1.3x, silencios en cámara rápida x4-x12, voz mejorada, marco Roblox, stickers y música. Scripts en largos/edicion/ | largos/2026-11-30_un-dia-en-brookhaven-en-familia-v2.mp4 |
