@@ -39,3 +39,4 @@
 | Fecha | Hora | Video | Archivo |
 |-------|------|-------|---------|
 | 2026-11-30 | 11:00 | "Un día en Brookhaven en familia": gameplay grabado por Diego e hija (11:13 → 6:20; v2 sin la parte final de indicaciones, solo la despedida). Habla a 1.3x, silencios en cámara rápida x4-x12, voz mejorada, marco Roblox, stickers y música. Scripts en largos/edicion/ | largos/2026-11-30_un-dia-en-brookhaven-en-familia-v2.mp4 |
+| 2026-12-01 | 11:00 | "Duo Bloxxy · Capítulo 1" (serie de roleplay en Brookhaven): llegada a la ciudad con la hija, rumores de payasos/monstruos, la casa nueva y camino a la uni (6:38 → 5:23). Sin el arranque previo a grabar, tarjeta de título de la serie, silencios cortados con zoom alternado, textos (capítulo, rumores, licencia de panadería, noche), banners de suscribite, SFX de suspenso/humor, final apagando las luces + "Continuará". Miniatura "¿QUÉ HAY AFUERA?!" | largos/2026-12-01_duo-bloxxy-capitulo-1.mp4 |
