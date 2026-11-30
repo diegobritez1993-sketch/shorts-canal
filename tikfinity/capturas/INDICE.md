@@ -13,9 +13,9 @@
 | 1793722150579_image.png | Conexión con Streamer.bot (127.0.0.1, 8080, "/") | Ep.1, Ep.5, s18 |
 | 1793722182059_image.png | Conexión con Minecraft: mod Fabric vs plugin ServerTap | Ep.1, s3, Ep.5 |
 | 1793722189452_image.png | Minecraft: nombre del jugador, IP, puerto 4567, contraseña change_me | Ep.1, s3, Ep.5, s19 |
-| galeria.png | Galería de Superposiciones (menú: Metas, Regalo Overlays, Últimos X, gráficas, OBS Docks, Navegador de regalos) | Ep.2, s7, Ep.7, s24, s25 |
+| galeria.png | Galería de Superposiciones (menú: Metas, Regalo Overlays, Últimos X, gráficas, OBS Docks, Navegador de regalos) | Ep.2, s7, Ep.7, s24, s25, Ep.8, s27, s29 |
 | likes.png | Meta de Likes (Meta, Título, Cuando se alcance, Acción, Copy URL, Test, estilo 1/7) | Ep.2, s5, Ep.5, s16 |
-| shares.png | Meta de Shares (menú lateral: Coins Earned, Channel Points Earned, Custom Goals, todo PRO) | Ep.2, Ep.6, s22, Ep.7 |
+| shares.png | Meta de Shares (menú lateral: Coins Earned, Channel Points Earned, Custom Goals, todo PRO) | Ep.2, Ep.6, s22, Ep.7, Ep.8, s28 |
 | follows.png | Meta de Follows ("sorteamos 1") | Ep.2, s6 |
 | viewers.png | Meta de Viewer Count | Ep.2 |
 | subs.png | Nuevos suscriptores + Objetivos personalizados | Ep.2 |
@@ -28,3 +28,4 @@
 | transacciones.png | Transacciones de regalos en tiempo real | Ep.4 |
 
 Nota (2026-11-26): todas las capturas ya están usadas al menos una vez. Hacen falta capturas nuevas (ver pedido en el resumen a Diego).
+Nota (2026-11-30): siguen sin llegar capturas nuevas; Ep.8 reusó galeria.png y shares.png con ángulo nuevo (overlays).
