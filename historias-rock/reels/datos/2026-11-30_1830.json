@@ -1,0 +1,44 @@
+{
+ "tema": "Top: 3 bandas del rock peruano (orden cronológico): Los Saicos (Lince, Lima, 1964; single «Demolición» 1965; hoy reconocidos como pioneros del protopunk; se separaron en 1966 y volvieron en 2006), Frágil (Lima, años 70; rock progresivo; nombre por el disco «Fragile» de Yes; se hicieron conocidos con «Av. Larco», 1980), Libido (Lima, 1996, Salim Vera; debut «Libido» 1998; 2 Premios MTV Latinoamérica, 2002 y 2003)",
+ "fuente": "Fuente: RPP/EFE (2011) · Wikipedia (Los Saicos; Frágil; Libido) · musica.com",
+ "url_fuente": "https://rpp.pe/musica/conciertos/los-saicos-el-primer-grupo-punk-de-la-historia-noticia-338164",
+ "seed": 1230,
+ "bpm": 150,
+ "tono": 43,
+ "footer_y": 1360,
+ "escenas": [
+  {"t0": 0.0, "dur": 3.8, "els": [
+   {"s": "3 BANDAS", "f": "anton", "size": 190, "y": 680, "slam": true},
+   {"s": "DEL ROCK", "f": "anton", "size": 150, "y": 860, "slam": true, "d": 0.35},
+   {"s": "PERUANO", "f": "anton", "size": 170, "y": 1020, "c": "red", "slam": true, "d": 0.7},
+   {"s": "que tenés que conocer", "f": "type", "size": 50, "y": 1200, "d": 1.2}
+  ]},
+  {"t0": 3.8, "dur": 6.4, "els": [
+   {"s": "#1 · Lince, Lima, 1964", "f": "type", "size": 52, "y": 640},
+   {"s": "LOS SAICOS", "f": "anton", "size": 170, "y": 800, "c": "red", "slam": true, "d": 0.35, "bar": 600},
+   {"s": "1965: graban «Demolición»", "f": "oswb", "size": 48, "y": 1010, "d": 1.0},
+   {"s": "hoy los ven como pioneros del protopunk", "f": "oswb", "size": 42, "y": 1080, "d": 1.4},
+   {"s": "se separan en 1966 y vuelven en 2006", "f": "type", "size": 40, "y": 1165, "c": "dim", "d": 2.0}
+  ]},
+  {"t0": 10.2, "dur": 6.4, "els": [
+   {"s": "#2 · Lima, años 70", "f": "type", "size": 52, "y": 640},
+   {"s": "FRÁGIL", "f": "anton", "size": 180, "y": 800, "slam": true, "d": 0.35, "bar": 520},
+   {"s": "rock progresivo hecho en Perú", "f": "oswb", "size": 46, "y": 1010, "d": 1.0},
+   {"s": "el nombre sale del disco «Fragile» de Yes", "f": "oswb", "size": 42, "y": 1080, "d": 1.4},
+   {"s": "se hicieron conocidos con «Av. Larco» (1980)", "f": "type", "size": 38, "y": 1165, "c": "dim", "d": 2.0}
+  ]},
+  {"t0": 16.6, "dur": 6.6, "els": [
+   {"s": "#3 · Lima, 1996", "f": "type", "size": 52, "y": 640},
+   {"s": "LIBIDO", "f": "anton", "size": 180, "y": 800, "c": "red", "slam": true, "d": 0.35, "bar": 520},
+   {"s": "la voz: Salim Vera", "f": "oswb", "size": 48, "y": 1010, "d": 1.0},
+   {"s": "1998: primer disco, «Libido»", "f": "oswb", "size": 46, "y": 1080, "d": 1.4},
+   {"s": "2 Premios MTV Latinoamérica (2002 y 2003)", "f": "type", "size": 38, "y": 1165, "c": "dim", "d": 2.0}
+  ]},
+  {"t0": 23.2, "dur": 5.4, "els": [
+   {"s": "Orden cronológico, no ranking", "f": "type", "size": 46, "y": 640, "c": "dim"},
+   {"s": "¿CUÁL", "f": "anton", "size": 180, "y": 790, "slam": true, "d": 0.3},
+   {"s": "AGREGARÍAS?", "f": "anton", "size": 160, "y": 980, "c": "red", "slam": true, "d": 0.6},
+   {"s": "Contame abajo", "f": "type", "size": 52, "y": 1170, "d": 1.4}
+  ]}
+ ]
+}

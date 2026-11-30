@@ -1,0 +1,44 @@
+{
+ "tema": "Rick Allen (Def Leppard) perdió el brazo izquierdo en un choque cerca de Sheffield el 31/12/1984, con 21 años; con apoyo de la banda aprendió a tocar con una batería electrónica adaptada con pedales para el pie izquierdo; volvió en el Monsters of Rock de Donington (16/8/1986) con una ovación ensordecedora; «Hysteria» salió en agosto de 1987",
+ "fuente": "Fuente: Ultimate Classic Rock (2014) · Wikipedia (Rick Allen)",
+ "url_fuente": "https://ultimateclassicrock.com/rick-allen-monsters-of-rock/",
+ "seed": 1130,
+ "bpm": 140,
+ "tono": 41,
+ "footer_y": 1360,
+ "escenas": [
+  {"t0": 0.0, "dur": 3.8, "els": [
+   {"s": "¿SE PUEDE TOCAR", "f": "anton", "size": 130, "y": 660, "slam": true},
+   {"s": "CON UN BRAZO?", "f": "anton", "size": 150, "y": 840, "c": "red", "slam": true, "d": 0.35},
+   {"s": "el baterista de Def Leppard sí", "f": "type", "size": 56, "y": 1030, "d": 1.0}
+  ]},
+  {"t0": 3.8, "dur": 4.8, "els": [
+   {"s": "cerca de Sheffield, Inglaterra", "f": "type", "size": 48, "y": 660},
+   {"s": "31/12/1984", "f": "anton", "size": 170, "y": 830, "c": "red", "slam": true, "d": 0.35, "bar": 640},
+   {"s": "RICK ALLEN choca con su auto", "f": "oswb", "size": 50, "y": 1020, "d": 1.0},
+   {"s": "tenía 21 años y pierde el brazo izquierdo", "f": "type", "size": 42, "y": 1100, "c": "dim", "d": 1.6}
+  ]},
+  {"t0": 8.6, "dur": 4.8, "els": [
+   {"s": "en el hospital tuvo una idea:", "f": "type", "size": 48, "y": 660},
+   {"s": "LOS PIES", "f": "anton", "size": 180, "y": 830, "slam": true, "d": 0.35, "bar": 560},
+   {"s": "lo que hacía la mano, ahora con pedales", "f": "oswb", "size": 46, "y": 1020, "d": 1.0},
+   {"s": "una batería electrónica hecha a medida", "f": "type", "size": 42, "y": 1100, "c": "dim", "d": 1.6}
+  ]},
+  {"t0": 13.4, "dur": 5.0, "els": [
+   {"s": "la banda lo bancó todo ese tiempo", "f": "type", "size": 46, "y": 640},
+   {"s": "DONINGTON", "f": "anton", "size": 170, "y": 820, "c": "red", "slam": true, "d": 0.35, "bar": 640},
+   {"s": "16/8/1986, festival Monsters of Rock", "f": "oswb", "size": 46, "y": 1010, "d": 1.0},
+   {"s": "al presentarlo, la ovación fue ensordecedora", "f": "type", "size": 40, "y": 1095, "c": "dim", "d": 1.6}
+  ]},
+  {"t0": 18.4, "dur": 4.8, "els": [
+   {"s": "y con él en la batería salió", "f": "type", "size": 48, "y": 660},
+   {"s": "HYSTERIA", "f": "anton", "size": 180, "y": 830, "slam": true, "d": 0.35, "bar": 600},
+   {"s": "agosto de 1987: vendió millones", "f": "oswb", "size": 50, "y": 1020, "d": 1.0}
+  ]},
+  {"t0": 23.2, "dur": 4.6, "els": [
+   {"s": "Un brazo, cuatro pedales, cero excusas", "f": "oswb", "size": 46, "y": 660},
+   {"s": "¿LO SABÍAS?", "f": "anton", "size": 170, "y": 840, "c": "red", "slam": true, "d": 0.4},
+   {"s": "Contame abajo", "f": "type", "size": 54, "y": 1040, "d": 1.2}
+  ]}
+ ]
+}
