@@ -30,3 +30,8 @@
 | 26 | 2026-11-29 | 16:00 | Historia | Texto + música | Cuándo llegó Roblox al celular: solo PC desde 2006; beta iOS 2011; iPhone/iPad 11/12/2012; Android 16/7/2014; Amazon 30/10/2014; trivia "¿en qué año llegó al iPhone?" | Roblox Wiki (Fandom) "Roblox (mobile app)"; PocketGamer | publicados/2026-11-29_1600_cuando-roblox-llego-al-celular.mp4 |
 | 27 | 2026-11-29 | 18:00 | Misterios y leyendas | Voz IA + misterio | El mito del "generador de Robux gratis": piden usuario, contraseña, descargas, encuestas; la verdad: Roblox dice que no existen los Robux gratis, es una trampa para robar la cuenta; pregunta "¿te quisieron engañar?" | ESET (cita a Roblox) | publicados/2026-11-29_1800_el-mito-de-los-robux-gratis.mp4 |
 | 28 | 2026-11-29 | 20:00 | Secretos (Studio) | Texto + ASMR | Atajos de Roblox Studio: Ctrl+D duplicar, Ctrl+G agrupar, Ctrl+U desagrupar, F enfocar cámara, F5 vs F8 (con/sin avatar), Shift+F5 parar, Ctrl+P abrir rápido, Alt+P publicar; pregunta "¿ya creaste tu juego?" | Roblox Creator Hub "Studio shortcuts" | publicados/2026-11-29_2000_atajos-secretos-de-studio.mp4 |
+
+## Videos largos (gameplay propio editado)
+| Fecha | Hora | Video | Archivo |
+|-------|------|-------|---------|
+| 2026-11-30 | 11:00 | "Un día en Brookhaven en familia": gameplay grabado por Diego e hija (11:13 → 6:30). Habla a 1.3x, silencios en cámara rápida x4-x12, voz mejorada, marco Roblox, stickers y música. Scripts en largos/edicion/ | largos/2026-11-30_un-dia-en-brookhaven-en-familia.mp4 |
