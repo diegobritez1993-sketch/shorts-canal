@@ -1,0 +1,44 @@
+{
+ "tema": "Top: 3 bandas del rock/metal japonés (orden cronológico): Loudness (en actividad desde 1981; «Thunder in the East» 1985, Atco en EE.UU., #74 en el Billboard 200, 23 semanas en lista), X Japan (1982, Yoshiki y Toshi, de Tateyama, Chiba; pioneros del visual kei; primer show en el Tokyo Dome en 1991), Babymetal (Wembley Arena 2/4/2016, primera banda japonesa en encabezar ese recinto, unas 12.000 personas)",
+ "fuente": "Fuente: Wikipedia · Louder (2014, 2016) · Grunge",
+ "url_fuente": "https://www.loudersound.com/features/6-things-we-learned-at-babymetal-s-wembley-arena-show",
+ "seed": 1202,
+ "bpm": 155,
+ "tono": 44,
+ "footer_y": 1360,
+ "escenas": [
+  {"t0": 0.0, "dur": 3.8, "els": [
+   {"s": "3 BANDAS", "f": "anton", "size": 190, "y": 680, "slam": true},
+   {"s": "DEL METAL", "f": "anton", "size": 150, "y": 860, "slam": true, "d": 0.35},
+   {"s": "JAPONÉS", "f": "anton", "size": 170, "y": 1020, "c": "red", "slam": true, "d": 0.7},
+   {"s": "que tenés que conocer", "f": "type", "size": 50, "y": 1200, "d": 1.2}
+  ]},
+  {"t0": 3.8, "dur": 6.4, "els": [
+   {"s": "#1 · Japón, 1981", "f": "type", "size": 52, "y": 640},
+   {"s": "LOUDNESS", "f": "anton", "size": 170, "y": 800, "c": "red", "slam": true, "d": 0.35, "bar": 600},
+   {"s": "1985: «Thunder in the East»", "f": "oswb", "size": 48, "y": 1010, "d": 1.0},
+   {"s": "salió en EE.UU. por Atco", "f": "oswb", "size": 44, "y": 1080, "d": 1.4},
+   {"s": "#74 en el Billboard 200, 23 semanas en lista", "f": "type", "size": 38, "y": 1165, "c": "dim", "d": 2.0}
+  ]},
+  {"t0": 10.2, "dur": 6.4, "els": [
+   {"s": "#2 · Tateyama, Chiba, 1982", "f": "type", "size": 50, "y": 640},
+   {"s": "X JAPAN", "f": "anton", "size": 180, "y": 800, "slam": true, "d": 0.35, "bar": 560},
+   {"s": "la arman Yoshiki y Toshi", "f": "oswb", "size": 48, "y": 1010, "d": 1.0},
+   {"s": "pioneros del visual kei", "f": "oswb", "size": 44, "y": 1080, "d": 1.4},
+   {"s": "1991: su primer show en el Tokyo Dome", "f": "type", "size": 40, "y": 1165, "c": "dim", "d": 2.0}
+  ]},
+  {"t0": 16.6, "dur": 6.6, "els": [
+   {"s": "#3 · Londres, 2/4/2016", "f": "type", "size": 52, "y": 640},
+   {"s": "BABYMETAL", "f": "anton", "size": 170, "y": 800, "c": "red", "slam": true, "d": 0.35, "bar": 620},
+   {"s": "encabezan el Wembley Arena", "f": "oswb", "size": 48, "y": 1010, "d": 1.0},
+   {"s": "la primera banda japonesa en hacerlo", "f": "oswb", "size": 44, "y": 1080, "d": 1.4},
+   {"s": "unas 12.000 personas esa noche", "f": "type", "size": 40, "y": 1165, "c": "dim", "d": 2.0}
+  ]},
+  {"t0": 23.2, "dur": 5.4, "els": [
+   {"s": "Orden cronológico, no ranking", "f": "type", "size": 46, "y": 640, "c": "dim"},
+   {"s": "¿CUÁL", "f": "anton", "size": 180, "y": 790, "slam": true, "d": 0.3},
+   {"s": "AGREGARÍAS?", "f": "anton", "size": 160, "y": 980, "c": "red", "slam": true, "d": 0.6},
+   {"s": "Contame abajo", "f": "type", "size": 52, "y": 1170, "d": 1.4}
+  ]}
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "tema": "Sui Generis se despidió el 5/9/1975 en el Luna Park (Buenos Aires): estaba previsto un solo show pero por la demanda agregaron un segundo el mismo día; más de 25.000 personas entre los dos; quedó un álbum doble en vivo «Adiós Sui Generis» (1975) y una película de Bebe Kamin, que volvió restaurada a los cines en noviembre de 2025; la banda duró de 1969 a 1975",
+ "fuente": "Fuente: La Nación (2015) · La Izquierda Diario · BAE Negocios (2025)",
+ "url_fuente": "https://www.lanacion.com.ar/espectaculos/musica/a-40-anos-de-los-shows-de-despedida-de-sui-generis-nid1825194/",
+ "seed": 1201,
+ "bpm": 140,
+ "tono": 40,
+ "footer_y": 1360,
+ "escenas": [
+  {"t0": 0.0, "dur": 3.8, "els": [
+   {"s": "SE DESPIDIERON", "f": "anton", "size": 140, "y": 660, "slam": true},
+   {"s": "DOS VECES", "f": "anton", "size": 170, "y": 840, "c": "red", "slam": true, "d": 0.35},
+   {"s": "y el mismo día", "f": "type", "size": 58, "y": 1030, "d": 1.0}
+  ]},
+  {"t0": 3.8, "dur": 4.8, "els": [
+   {"s": "Buenos Aires, 5/9/1975", "f": "type", "size": 50, "y": 660},
+   {"s": "LUNA PARK", "f": "anton", "size": 170, "y": 830, "slam": true, "d": 0.35, "bar": 620},
+   {"s": "Charly García y Nito Mestre", "f": "oswb", "size": 50, "y": 1020, "d": 1.0},
+   {"s": "Sui Generis se separaba tras 6 años (1969-1975)", "f": "type", "size": 38, "y": 1100, "c": "dim", "d": 1.6}
+  ]},
+  {"t0": 8.6, "dur": 4.8, "els": [
+   {"s": "iba a haber un solo show", "f": "type", "size": 50, "y": 660},
+   {"s": "+1 FUNCIÓN", "f": "anton", "size": 170, "y": 830, "c": "red", "slam": true, "d": 0.35, "bar": 620},
+   {"s": "las entradas no alcanzaron", "f": "oswb", "size": 50, "y": 1020, "d": 1.0},
+   {"s": "y sumaron un segundo show esa misma jornada", "f": "type", "size": 40, "y": 1100, "c": "dim", "d": 1.6}
+  ]},
+  {"t0": 13.4, "dur": 4.8, "els": [
+   {"s": "entre los dos recitales", "f": "type", "size": 50, "y": 660},
+   {"s": "+25.000", "f": "anton", "size": 190, "y": 830, "slam": true, "d": 0.35, "bar": 560},
+   {"s": "personas para decirles adiós", "f": "oswb", "size": 50, "y": 1020, "d": 1.0}
+  ]},
+  {"t0": 18.2, "dur": 5.0, "els": [
+   {"s": "todo quedó grabado:", "f": "type", "size": 50, "y": 660},
+   {"s": "DISCO DOBLE", "f": "anton", "size": 160, "y": 830, "c": "red", "slam": true, "d": 0.35, "bar": 640},
+   {"s": "y una película de Bebe Kamin", "f": "oswb", "size": 50, "y": 1020, "d": 1.0},
+   {"s": "restaurada, volvió a los cines en 2025", "f": "type", "size": 42, "y": 1100, "c": "dim", "d": 1.6}
+  ]},
+  {"t0": 23.2, "dur": 4.6, "els": [
+   {"s": "Una despedida que no entró en un solo show", "f": "oswb", "size": 42, "y": 660},
+   {"s": "¿LO SABÍAS?", "f": "anton", "size": 170, "y": 840, "c": "red", "slam": true, "d": 0.4},
+   {"s": "Contame abajo", "f": "type", "size": 54, "y": 1040, "d": 1.2}
+  ]}
+ ]
+}
