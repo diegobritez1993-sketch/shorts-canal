@@ -1,0 +1,240 @@
+{
+ "tema": "Último show de The Beatles: concierto en la terraza de Apple (3 Savile Row, Londres, 30/1/1969), 42 minutos, 5 canciones nuevas en 9 tomas, Billy Preston en piano eléctrico; descartaron otros lugares (un barco, un anfiteatro); la policía llegó por quejas de ruido y pidió bajar el volumen; Lennon cerró con «I hope we've passed the audition»",
+ "fuente": "Fuente: Wikipedia («The Beatles' rooftop concert») · Mental Floss",
+ "url_fuente": "https://en.wikipedia.org/wiki/The_Beatles%27_rooftop_concert",
+ "seed": 1203,
+ "bpm": 138,
+ "tono": 41,
+ "footer_y": 1360,
+ "escenas": [
+  {
+   "t0": 0,
+   "dur": 3.6,
+   "els": [
+    {
+     "s": "SU ÚLTIMO SHOW",
+     "f": "anton",
+     "size": 140,
+     "y": 680,
+     "slam": true
+    },
+    {
+     "s": "FUE EN UN TECHO",
+     "f": "anton",
+     "size": 140,
+     "y": 850,
+     "c": "red",
+     "slam": true,
+     "d": 0.35
+    },
+    {
+     "s": "y lo cortó la policía",
+     "f": "type",
+     "size": 56,
+     "y": 1030,
+     "d": 1.0
+    }
+   ]
+  },
+  {
+   "t0": 3.6,
+   "dur": 4.6,
+   "els": [
+    {
+     "s": "Londres, 30/1/1969",
+     "f": "type",
+     "size": 52,
+     "y": 660
+    },
+    {
+     "s": "THE BEATLES",
+     "f": "anton",
+     "size": 170,
+     "y": 830,
+     "slam": true,
+     "d": 0.35,
+     "bar": 600
+    },
+    {
+     "s": "en la terraza de Apple",
+     "f": "oswb",
+     "size": 52,
+     "y": 1020,
+     "d": 1.0
+    },
+    {
+     "s": "3 Savile Row, la sede de su propio sello",
+     "f": "type",
+     "size": 40,
+     "y": 1100,
+     "c": "dim",
+     "d": 1.6
+    }
+   ]
+  },
+  {
+   "t0": 8.2,
+   "dur": 4.4,
+   "els": [
+    {
+     "s": "se habló de un barco y de un anfiteatro",
+     "f": "type",
+     "size": 44,
+     "y": 660
+    },
+    {
+     "s": "EL TECHO",
+     "f": "anton",
+     "size": 190,
+     "y": 830,
+     "c": "red",
+     "slam": true,
+     "d": 0.35
+    },
+    {
+     "s": "ganó por algo simple:",
+     "f": "oswb",
+     "size": 52,
+     "y": 1020,
+     "d": 1.0
+    },
+    {
+     "s": "no había que mover todo el equipo",
+     "f": "oswb",
+     "size": 48,
+     "y": 1095,
+     "d": 1.4
+    }
+   ]
+  },
+  {
+   "t0": 12.6,
+   "dur": 4.6,
+   "els": [
+    {
+     "s": "tocaron unos",
+     "f": "type",
+     "size": 54,
+     "y": 660
+    },
+    {
+     "s": "42 MINUTOS",
+     "f": "anton",
+     "size": 180,
+     "y": 830,
+     "slam": true,
+     "d": 0.35
+    },
+    {
+     "s": "5 canciones nuevas, en 9 tomas",
+     "f": "oswb",
+     "size": 52,
+     "y": 1020,
+     "d": 1.0
+    },
+    {
+     "s": "con Billy Preston en el piano eléctrico",
+     "f": "type",
+     "size": 40,
+     "y": 1100,
+     "c": "dim",
+     "d": 1.6
+    }
+   ]
+  },
+  {
+   "t0": 17.2,
+   "dur": 4.8,
+   "els": [
+    {
+     "s": "abajo, quejas por el ruido",
+     "f": "type",
+     "size": 52,
+     "y": 660
+    },
+    {
+     "s": "POLICÍA",
+     "f": "anton",
+     "size": 190,
+     "y": 830,
+     "c": "red",
+     "slam": true,
+     "d": 0.35,
+     "bar": 520
+    },
+    {
+     "s": "les pidió bajar el volumen",
+     "f": "oswb",
+     "size": 52,
+     "y": 1020,
+     "d": 1.0
+    },
+    {
+     "s": "les apagaron amplificadores... y siguieron",
+     "f": "type",
+     "size": 40,
+     "y": 1100,
+     "c": "dim",
+     "d": 1.6
+    }
+   ]
+  },
+  {
+   "t0": 22.0,
+   "dur": 4.2,
+   "els": [
+    {
+     "s": "Lennon cerró con un chiste:",
+     "f": "type",
+     "size": 52,
+     "y": 660
+    },
+    {
+     "s": "\"ESPERO QUE HAYAMOS",
+     "f": "anton",
+     "size": 110,
+     "y": 820,
+     "slam": true,
+     "d": 0.4
+    },
+    {
+     "s": "PASADO LA AUDICIÓN\"",
+     "f": "anton",
+     "size": 110,
+     "y": 950,
+     "c": "red",
+     "slam": true,
+     "d": 0.8
+    }
+   ]
+  },
+  {
+   "t0": 26.2,
+   "dur": 4.6,
+   "els": [
+    {
+     "s": "Fue su último show en vivo",
+     "f": "oswb",
+     "size": 58,
+     "y": 660
+    },
+    {
+     "s": "¿LO SABÍAS?",
+     "f": "anton",
+     "size": 170,
+     "y": 840,
+     "c": "red",
+     "slam": true,
+     "d": 0.4
+    },
+    {
+     "s": "Contame abajo",
+     "f": "type",
+     "size": 54,
+     "y": 1040,
+     "d": 1.2
+    }
+   ]
+  }
+ ]
+}
