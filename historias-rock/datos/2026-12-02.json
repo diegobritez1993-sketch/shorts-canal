@@ -1,0 +1,34 @@
+{
+ "tema": "Soda Stereo: Cerati y Zeta Bosio (estudiantes de Publicidad en la Universidad del Salvador, Buenos Aires) anotaban nombres de bandas en un cuaderno. Primero fueron «Los Estereotipos» (por una canción de The Specials); lo dejaron porque el «Los» sonaba muy común y juntaron dos palabras del cuaderno: Soda + Estéreo. Primer disco: «Soda Stereo» (1984).",
+ "fuente": "Fuente: La Tercera, «Los días de casetes, universidad y Sex Pistols de Zeta Bosio y Gustavo Cerati» (2026)",
+ "url_fuente": "https://www.latercera.com/culto/noticia/los-dias-de-casetes-universidad-y-sex-pistols-de-zeta-bosio-y-gustavo-cerati-el-origen-de-soda-stereo/",
+ "seed": 127,
+ "bpm": 132,
+ "tono": 43,
+ "escenas": [
+  {"t0": 0.0, "dur": 3.0, "els": [
+    {"s": "¿SABÍAS", "f": "anton", "size": 190, "y": 820, "slam": true},
+    {"s": "QUE...?", "f": "anton", "size": 190, "y": 1020, "c": "red", "slam": true, "d": 0.35}
+  ]},
+  {"t0": 3.0, "dur": 3.8, "els": [
+    {"s": "En la facu de Publicidad,", "f": "type", "size": 50, "y": 640},
+    {"s": "CERATI Y ZETA", "f": "anton", "size": 150, "y": 850, "slam": true, "d": 0.7},
+    {"s": "anotaban nombres de bandas en un cuaderno", "f": "oswb", "size": 44, "y": 1040, "c": "dim", "d": 1.3}
+  ]},
+  {"t0": 6.8, "dur": 3.8, "els": [
+    {"s": "Primero se llamaron", "f": "type", "size": 50, "y": 660},
+    {"s": "ESTEREOTIPOS", "f": "anton", "size": 150, "y": 850, "c": "red", "slam": true, "d": 0.7},
+    {"s": "«Los Estereotipos», por un tema de The Specials", "f": "oswb", "size": 42, "y": 1040, "d": 1.3}
+  ]},
+  {"t0": 10.6, "dur": 3.8, "els": [
+    {"s": "Pero el «Los» sonaba muy común...", "f": "type", "size": 46, "y": 660},
+    {"s": "SODA + ESTÉREO", "f": "anton", "size": 140, "y": 850, "slam": true, "d": 0.7},
+    {"s": "dos palabras del mismo cuaderno", "f": "oswb", "size": 52, "y": 1040, "c": "dim", "d": 1.4}
+  ]},
+  {"t0": 14.4, "dur": 3.2, "els": [
+    {"s": "Y así nació", "f": "type", "size": 50, "y": 660},
+    {"s": "SODA STEREO", "f": "anton", "size": 160, "y": 850, "c": "red", "slam": true, "d": 0.7},
+    {"s": "primer disco: «Soda Stereo» (1984)", "f": "oswb", "size": 50, "y": 1030, "c": "dim", "d": 1.1}
+  ]}
+ ]
+}
