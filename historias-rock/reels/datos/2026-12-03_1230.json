@@ -1,0 +1,51 @@
+{
+ "tema": "Megadeth sacó su nombre de un folleto del senador Alan Cranston contra las armas nucleares («The arsenal of megadeath...»): Dave Mustaine lo vio en el micro de Nueva York a California tras ser echado de Metallica (1983); megadeath = un millón de muertos en una guerra nuclear; quedó escrito sin la segunda «a»; en ese viaje escribió la canción «Megadeth» en el papel de un cupcake, base de «Set the World Afire» (1988)",
+ "fuente": "Fuente: American Songwriter, «Behind the Band Name: Megadeth» · Loudwire",
+ "url_fuente": "https://americansongwriter.com/behind-the-band-name-megadeth/",
+ "seed": 1205,
+ "bpm": 146,
+ "tono": 40,
+ "footer_y": 1360,
+ "escenas": [
+  {"t0": 0, "dur": 3.6, "els": [
+    {"s": "SU NOMBRE SALIÓ", "f": "anton", "size": 130, "y": 680, "slam": true},
+    {"s": "DE UN FOLLETO", "f": "anton", "size": 140, "y": 850, "c": "red", "slam": true, "d": 0.35},
+    {"s": "tirado en el piso de un micro", "f": "type", "size": 50, "y": 1030, "d": 1.0}
+  ]},
+  {"t0": 3.6, "dur": 4.6, "els": [
+    {"s": "1983: lo echan de Metallica", "f": "type", "size": 50, "y": 660},
+    {"s": "DAVE MUSTAINE", "f": "anton", "size": 140, "y": 830, "slam": true, "d": 0.35, "bar": 620},
+    {"s": "vuelve en micro de Nueva York", "f": "oswb", "size": 50, "y": 1020, "d": 1.0},
+    {"s": "a California, sin banda", "f": "type", "size": 40, "y": 1100, "c": "dim", "d": 1.6}
+  ]},
+  {"t0": 8.2, "dur": 4.6, "els": [
+    {"s": "en el piso encuentra", "f": "type", "size": 52, "y": 660},
+    {"s": "UN FOLLETO", "f": "anton", "size": 180, "y": 830, "c": "red", "slam": true, "d": 0.35},
+    {"s": "del senador Alan Cranston", "f": "oswb", "size": 52, "y": 1020, "d": 1.0},
+    {"s": "contra las armas nucleares", "f": "type", "size": 42, "y": 1100, "c": "dim", "d": 1.6}
+  ]},
+  {"t0": 12.8, "dur": 4.6, "els": [
+    {"s": "una palabra le quedó:", "f": "type", "size": 52, "y": 660},
+    {"s": "\"MEGADEATH\"", "f": "anton", "size": 160, "y": 830, "slam": true, "d": 0.35},
+    {"s": "= un millón de muertos", "f": "oswb", "size": 52, "y": 1020, "d": 1.0},
+    {"s": "en una guerra nuclear", "f": "type", "size": 42, "y": 1100, "c": "dim", "d": 1.6}
+  ]},
+  {"t0": 17.4, "dur": 4.6, "els": [
+    {"s": "le sacaron una letra", "f": "type", "size": 52, "y": 660},
+    {"s": "MEGADETH", "f": "anton", "size": 190, "y": 830, "c": "red", "slam": true, "d": 0.35, "bar": 560},
+    {"s": "sin la segunda «a»", "f": "oswb", "size": 52, "y": 1020, "d": 1.0},
+    {"s": "y así nació la banda, en Los Ángeles", "f": "type", "size": 40, "y": 1100, "c": "dim", "d": 1.6}
+  ]},
+  {"t0": 22.0, "dur": 4.6, "els": [
+    {"s": "en ese mismo viaje escribió", "f": "type", "size": 48, "y": 660},
+    {"s": "UNA CANCIÓN", "f": "anton", "size": 160, "y": 830, "slam": true, "d": 0.35},
+    {"s": "en el papelito de un cupcake", "f": "oswb", "size": 50, "y": 1020, "d": 1.0},
+    {"s": "terminó siendo «Set the World Afire» (1988)", "f": "type", "size": 38, "y": 1100, "c": "dim", "d": 1.6}
+  ]},
+  {"t0": 26.6, "dur": 4.6, "els": [
+    {"s": "Del folleto al thrash", "f": "oswb", "size": 58, "y": 660},
+    {"s": "¿LO SABÍAS?", "f": "anton", "size": 170, "y": 840, "c": "red", "slam": true, "d": 0.4},
+    {"s": "Contame abajo", "f": "type", "size": 54, "y": 1040, "d": 1.2}
+  ]}
+ ]
+}

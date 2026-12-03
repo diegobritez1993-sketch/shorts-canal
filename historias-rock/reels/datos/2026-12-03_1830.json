@@ -1,0 +1,44 @@
+{
+ "tema": "Top: 3 bandas australianas (orden cronológico): The Easybeats (Sídney, 1964; los 5 se conocieron en el Villawood Migrant Hostel, todos de familias inmigrantes europeas; «Friday on My Mind» 1966, #1 Australia, #6 Reino Unido), Midnight Oil (Sídney, 1972 como Farm; el nombre nuevo salió de un sombrero en 1976; Peter Garrett fue ministro de Medio Ambiente en 2007), INXS (Sídney, 1977 como The Farriss Brothers; el nombre lo propuso alguien del equipo de Midnight Oil; 1er show como INXS el 1/9/1979; «Need You Tonight» #1 en EE.UU., 1987)",
+ "fuente": "Fuente: Wikipedia (The Easybeats; Midnight Oil; INXS)",
+ "url_fuente": "https://en.wikipedia.org/wiki/Midnight_Oil",
+ "seed": 1206,
+ "bpm": 154,
+ "tono": 42,
+ "footer_y": 1360,
+ "escenas": [
+  {"t0": 0, "dur": 3.8, "els": [
+    {"s": "3 BANDAS", "f": "anton", "size": 190, "y": 660, "slam": true},
+    {"s": "AUSTRALIANAS", "f": "anton", "size": 140, "y": 840, "c": "red", "slam": true, "d": 0.35},
+    {"s": "CON HISTORIA RARA", "f": "anton", "size": 100, "y": 1000, "slam": true, "d": 0.7},
+    {"s": "que tenés que conocer", "f": "type", "size": 50, "y": 1150, "d": 1.2}
+  ]},
+  {"t0": 3.8, "dur": 6.6, "els": [
+    {"s": "#1 · Sídney, 1964", "f": "type", "size": 50, "y": 640},
+    {"s": "THE EASYBEATS", "f": "anton", "size": 140, "y": 800, "c": "red", "slam": true, "d": 0.35, "bar": 640},
+    {"s": "se conocieron en un hostel de migrantes", "f": "oswb", "size": 42, "y": 1000, "d": 1.0},
+    {"s": "los 5 eran de familias europeas", "f": "oswb", "size": 42, "y": 1075, "d": 1.4},
+    {"s": "«Friday on My Mind» (1966): #1 en Australia", "f": "type", "size": 36, "y": 1160, "c": "dim", "d": 2.0}
+  ]},
+  {"t0": 10.4, "dur": 6.6, "els": [
+    {"s": "#2 · Sídney, 1972", "f": "type", "size": 50, "y": 640},
+    {"s": "MIDNIGHT OIL", "f": "anton", "size": 150, "y": 800, "slam": true, "d": 0.35, "bar": 620},
+    {"s": "empezó como «Farm»; el nombre nuevo", "f": "oswb", "size": 42, "y": 1000, "d": 1.0},
+    {"s": "lo sacaron de un sombrero (1976)", "f": "oswb", "size": 42, "y": 1075, "d": 1.4},
+    {"s": "su cantante, Peter Garrett, llegó a ministro (2007)", "f": "type", "size": 34, "y": 1160, "c": "dim", "d": 2.0}
+  ]},
+  {"t0": 17.0, "dur": 6.6, "els": [
+    {"s": "#3 · Sídney, 1977", "f": "type", "size": 50, "y": 640},
+    {"s": "INXS", "f": "anton", "size": 190, "y": 800, "c": "red", "slam": true, "d": 0.35, "bar": 400},
+    {"s": "antes se llamaba The Farriss Brothers", "f": "oswb", "size": 42, "y": 1000, "d": 1.0},
+    {"s": "el nombre: idea de uno del equipo de Midnight Oil", "f": "oswb", "size": 42, "y": 1075, "d": 1.4},
+    {"s": "«Need You Tonight»: #1 en EE.UU. (1987)", "f": "type", "size": 36, "y": 1160, "c": "dim", "d": 2.0}
+  ]},
+  {"t0": 23.6, "dur": 5.4, "els": [
+    {"s": "Orden cronológico, no ranking", "f": "type", "size": 46, "y": 640, "c": "dim"},
+    {"s": "¿CUÁL", "f": "anton", "size": 180, "y": 790, "slam": true, "d": 0.3},
+    {"s": "AGREGARÍAS?", "f": "anton", "size": 160, "y": 980, "c": "red", "slam": true, "d": 0.6},
+    {"s": "Contame abajo", "f": "type", "size": 52, "y": 1170, "d": 1.4}
+  ]}
+ ]
+}
