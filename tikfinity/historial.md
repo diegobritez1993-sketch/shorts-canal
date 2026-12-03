@@ -39,6 +39,11 @@
 | 2026-12-01 | 21:00 | Short | Mostrá el regalo más grande de tu live (TikFinity) | publicados/s27_regalo_overlays.mp4 |
 | 2026-12-02 | 21:00 | Short | Pegá un overlay de TikFinity en OBS o LIVE Studio | publicados/s28_overlay_obs.mp4 |
 | 2026-12-03 | 21:00 | Short | ¿Tu overlay de TikFinity se ve borroso o chiquito? | publicados/s29_overlay_borroso.mp4 |
+| 2026-12-04 | 18:30 | Largo | ANTES de tu live de TikTok: checklist de TikFinity en 6 pasos (audio, OBS, metas) 2026 | publicados/tikfinity_checklist_live.mp4 |
+| 2026-12-04 | 21:00 | Short | Antes de tu live revisá estas 4 cosas (TikFinity) | publicados/s30_checklist.mp4 |
+| 2026-12-05 | 21:00 | Short | ¿Nadie escucha tus alertas de TikFinity en OBS? Falta esto | publicados/s31_audio_obs.mp4 |
+| 2026-12-06 | 21:00 | Short | Ensayá tu live SIN estar en vivo (TikFinity) | publicados/s32_ensayo.mp4 |
+| 2026-12-07 | 21:00 | Short | Que se escuche TikFinity en TikTok LIVE Studio (truco del ojito) | publicados/s33_audio_live_studio.mp4 |
 
 Temas ya cubiertos: configuración general, conexión/offline, puntos y niveles, bono suscriptores,
 OBS, Streamer.bot, Minecraft, superposiciones, metas (likes, follows, shares, viewers, subs),
@@ -48,5 +53,6 @@ ideas para un live interactivo (canales en directo, transacciones, GTA 5, simula
 errores comunes de configuración (conectar antes del live, usuario, OBS 28/WebSocket, Streamer.bot servidor, Minecraft mod+plugin y nombre de jugador, título de metas, puntos solo por regalos),
 puntos y niveles a fondo / fidelización (moneda, 3 formas de sumar, bono suscriptores, multiplicador de nivel, Restablecer Puntos, metas Channel Points Earned / Coins Earned),
 gratis vs PRO (límites plan gratis 100 TTS/5 alertas/5 acciones, etiquetas PRO, qué suma PRO, app de escritorio Windows, TikFinity Mobile con suscripción aparte),
-superposiciones/overlays (Galería, Regalo Overlays: Top Gift/Top Streak/Gift Counter, Últimos X, gráficas, OBS Docks, Navegador de regalos, Copy URL/Test/Personalizar, pegar en OBS y LIVE Studio, overlay borroso o chiquito).
-Próximo número de Short: s30. Próximo episodio largo: ep.9 (long9.py, prefijo l9_). Ep.8 scripts en motor/ (long8.py, l8_audio.py, shorts8.py, thumb8.py, sheet_s8.py; hojas de contacto: sheet.py long4 out.png / sheet_s.py nombres).
+superposiciones/overlays (Galería, Regalo Overlays: Top Gift/Top Streak/Gift Counter, Últimos X, gráficas, OBS Docks, Navegador de regalos, Copy URL/Test/Personalizar, pegar en OBS y LIVE Studio, overlay borroso o chiquito),
+checklist antes del live (usuario sin @, Acceso Rápido habilitado, capturar audio en OBS con Captura de audio de aplicación y en LIVE Studio ocultando la fuente, Probar Conexión OBS, Test de metas/overlays, live primero y después Conectar, cartel offline).
+Próximo número de Short: s34. Próximo episodio largo: ep.10 (long10.py, prefijo l10_). Ep.9 scripts en motor/ (long9.py, l9_audio.py, shorts9.py, thumb9.py, sheet_s9.py; hojas de contacto: sheet.py long4 out.png / sheet_s.py nombres).
