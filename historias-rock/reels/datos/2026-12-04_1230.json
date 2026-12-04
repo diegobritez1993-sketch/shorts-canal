@@ -1,0 +1,228 @@
+{
+ "tema": "The Who entró al Guinness como la banda más ruidosa del mundo: The Valley (estadio del Charlton Athletic, Londres), 31/5/1976, 126 dB medidos a 32 m de los parlantes; superó los 117 dB de Deep Purple (1972); llovía y Daltrey terminó cantando descalzo; años después Guinness dejó de premiar el récord por el riesgo para los oídos",
+ "fuente": "Fuentes: Charlton Athletic FC («50 years ago: when The Who rocked The Valley») · Ultimate Classic Rock",
+ "url_fuente": "https://www.cafc.co.uk/news/50-years-ago-when-who-rocked-valley",
+ "seed": 1204,
+ "bpm": 148,
+ "tono": 40,
+ "footer_y": 1360,
+ "escenas": [
+  {
+   "t0": 0.0,
+   "dur": 3.4,
+   "els": [
+    {
+     "s": "¿QUIÉN DIO",
+     "f": "anton",
+     "size": 170,
+     "y": 700,
+     "slam": true
+    },
+    {
+     "s": "EL RECITAL",
+     "f": "anton",
+     "size": 150,
+     "y": 880,
+     "slam": true,
+     "d": 0.3
+    },
+    {
+     "s": "MÁS RUIDOSO?",
+     "f": "anton",
+     "size": 150,
+     "y": 1050,
+     "c": "red",
+     "slam": true,
+     "d": 0.6
+    }
+   ]
+  },
+  {
+   "t0": 3.4,
+   "dur": 4.8,
+   "els": [
+    {
+     "s": "Londres, 31 de mayo de 1976",
+     "f": "type",
+     "size": 50,
+     "y": 680
+    },
+    {
+     "s": "THE WHO",
+     "f": "anton",
+     "size": 190,
+     "y": 850,
+     "c": "red",
+     "slam": true,
+     "d": 0.4,
+     "bar": 520
+    },
+    {
+     "s": "tocó en The Valley,",
+     "f": "oswb",
+     "size": 58,
+     "y": 1030,
+     "d": 1.0
+    },
+    {
+     "s": "la cancha del Charlton Athletic",
+     "f": "oswb",
+     "size": 58,
+     "y": 1110,
+     "d": 1.3
+    }
+   ]
+  },
+  {
+   "t0": 8.2,
+   "dur": 4.8,
+   "els": [
+    {
+     "s": "Midieron el sonido a 32 metros",
+     "f": "type",
+     "size": 50,
+     "y": 680
+    },
+    {
+     "s": "126",
+     "f": "anton",
+     "size": 230,
+     "y": 870,
+     "slam": true,
+     "d": 0.4
+    },
+    {
+     "s": "DECIBELES",
+     "f": "anton",
+     "size": 120,
+     "y": 1040,
+     "c": "red",
+     "slam": true,
+     "d": 0.8
+    },
+    {
+     "s": "(Deep Purple tenía el récord: 117)",
+     "f": "type",
+     "size": 42,
+     "y": 1160,
+     "c": "dim",
+     "d": 1.5
+    }
+   ]
+  },
+  {
+   "t0": 13.0,
+   "dur": 4.8,
+   "els": [
+    {
+     "s": "Y encima...",
+     "f": "type",
+     "size": 56,
+     "y": 680
+    },
+    {
+     "s": "LLOVÍA",
+     "f": "anton",
+     "size": 190,
+     "y": 850,
+     "slam": true,
+     "d": 0.4
+    },
+    {
+     "s": "Roger Daltrey se resbaló",
+     "f": "oswb",
+     "size": 58,
+     "y": 1030,
+     "d": 1.0
+    },
+    {
+     "s": "y terminó cantando descalzo",
+     "f": "oswb",
+     "size": 58,
+     "y": 1110,
+     "d": 1.3
+    }
+   ]
+  },
+  {
+   "t0": 17.8,
+   "dur": 4.8,
+   "els": [
+    {
+     "s": "El libro Guinness los nombró",
+     "f": "type",
+     "size": 50,
+     "y": 680
+    },
+    {
+     "s": "LA BANDA",
+     "f": "anton",
+     "size": 160,
+     "y": 850,
+     "slam": true,
+     "d": 0.4
+    },
+    {
+     "s": "MÁS RUIDOSA",
+     "f": "anton",
+     "size": 150,
+     "y": 1020,
+     "c": "red",
+     "slam": true,
+     "d": 0.7
+    },
+    {
+     "s": "DEL MUNDO",
+     "f": "anton",
+     "size": 110,
+     "y": 1165,
+     "slam": true,
+     "d": 1.0
+    }
+   ]
+  },
+  {
+   "t0": 22.6,
+   "dur": 5.6,
+   "els": [
+    {
+     "s": "Años después, Guinness",
+     "f": "oswb",
+     "size": 62,
+     "y": 640
+    },
+    {
+     "s": "dejó de premiar ese récord",
+     "f": "oswb",
+     "size": 62,
+     "y": 720,
+     "d": 0.3
+    },
+    {
+     "s": "POR CUIDAR",
+     "f": "anton",
+     "size": 150,
+     "y": 880,
+     "slam": true,
+     "d": 0.7
+    },
+    {
+     "s": "LOS OÍDOS",
+     "f": "anton",
+     "size": 150,
+     "y": 1040,
+     "c": "red",
+     "slam": true,
+     "d": 1.0
+    },
+    {
+     "s": "¿Lo sabías? Contame abajo",
+     "f": "type",
+     "size": 50,
+     "y": 1200,
+     "d": 1.8
+    }
+   ]
+  }
+ ]
+}

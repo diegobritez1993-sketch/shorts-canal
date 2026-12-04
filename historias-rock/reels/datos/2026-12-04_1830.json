@@ -1,0 +1,44 @@
+{
+ "tema": "Top: 3 bandas del rock italiano (orden cronológico): PFM (Milán, 1970; el nombre «Forneria Marconi» = panadería Marconi, del cartel de un negocio en Chiari; «Storia di un minuto» 1972, #1 en Italia en su primera semana; Greg Lake los fichó para Manticore, el sello de ELP: «Photos of Ghosts» 1973), Lacuna Coil (Milán; antes Sleep of Right; «Comalies» 2002 por Century Media, más de 300.000 copias en EE.UU. a 2012), Måneskin (Roma, 2016; tocaban en la calle; 2.º en X Factor 2017; ganaron Sanremo y Eurovisión 22/5/2021 en Róterdam con «Zitti e buoni», 524 puntos, 3.ª victoria de Italia y la primera desde 1990)",
+ "fuente": "Fuentes: Wikipedia (PFM; Comalies) · Louder · EBU (2021) · Wanted in Rome",
+ "url_fuente": "https://www3.ebu.ch/news/2021/05/65th-eurovision-song-contest-2021-winner",
+ "seed": 1207,
+ "bpm": 158,
+ "tono": 43,
+ "footer_y": 1360,
+ "escenas": [
+  {"t0": 0.0, "dur": 3.8, "els": [
+   {"s": "3 BANDAS", "f": "anton", "size": 190, "y": 660, "slam": true},
+   {"s": "ITALIANAS", "f": "anton", "size": 170, "y": 850, "c": "red", "slam": true, "d": 0.35},
+   {"s": "QUE HICIERON HISTORIA", "f": "anton", "size": 90, "y": 1010, "slam": true, "d": 0.7},
+   {"s": "y que tenés que conocer", "f": "type", "size": 50, "y": 1150, "d": 1.2}
+  ]},
+  {"t0": 3.8, "dur": 6.6, "els": [
+   {"s": "#1 · Milán, 1970", "f": "type", "size": 50, "y": 640},
+   {"s": "PFM", "f": "anton", "size": 200, "y": 800, "c": "red", "slam": true, "d": 0.35, "bar": 380},
+   {"s": "«Forneria Marconi» = panadería Marconi", "f": "oswb", "size": 42, "y": 1000, "d": 1.0},
+   {"s": "el nombre salió del cartel de un negocio", "f": "oswb", "size": 42, "y": 1075, "d": 1.4},
+   {"s": "Greg Lake (ELP) los fichó para su sello: 1973", "f": "type", "size": 34, "y": 1160, "c": "dim", "d": 2.0}
+  ]},
+  {"t0": 10.4, "dur": 6.6, "els": [
+   {"s": "#2 · Milán, años 90", "f": "type", "size": 50, "y": 640},
+   {"s": "LACUNA COIL", "f": "anton", "size": 150, "y": 800, "slam": true, "d": 0.35, "bar": 600},
+   {"s": "antes se llamaba Sleep of Right", "f": "oswb", "size": 42, "y": 1000, "d": 1.0},
+   {"s": "«Comalies» (2002) los hizo explotar afuera", "f": "oswb", "size": 42, "y": 1075, "d": 1.4},
+   {"s": "más de 300.000 copias solo en EE.UU.", "f": "type", "size": 36, "y": 1160, "c": "dim", "d": 2.0}
+  ]},
+  {"t0": 17.0, "dur": 6.6, "els": [
+   {"s": "#3 · Roma, 2016", "f": "type", "size": 50, "y": 640},
+   {"s": "MÅNESKIN", "f": "anton", "size": 170, "y": 800, "c": "red", "slam": true, "d": 0.35, "bar": 560},
+   {"s": "empezaron tocando en la calle", "f": "oswb", "size": 42, "y": 1000, "d": 1.0},
+   {"s": "y ganaron Eurovisión 2021 con 524 puntos", "f": "oswb", "size": 42, "y": 1075, "d": 1.4},
+   {"s": "«Zitti e buoni»: 1.ª victoria de Italia desde 1990", "f": "type", "size": 34, "y": 1160, "c": "dim", "d": 2.0}
+  ]},
+  {"t0": 23.6, "dur": 5.4, "els": [
+   {"s": "Orden cronológico, no ranking", "f": "type", "size": 46, "y": 640, "c": "dim"},
+   {"s": "¿CUÁL", "f": "anton", "size": 180, "y": 790, "slam": true, "d": 0.3},
+   {"s": "AGREGARÍAS?", "f": "anton", "size": 160, "y": 980, "c": "red", "slam": true, "d": 0.6},
+   {"s": "Contame abajo", "f": "type", "size": 52, "y": 1170, "d": 1.4}
+  ]}
+ ]
+}
