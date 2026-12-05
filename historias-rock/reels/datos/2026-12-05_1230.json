@@ -1,0 +1,227 @@
+{
+ "tema": "Os Mutantes (São Paulo, 1966: Arnaldo y Sérgio Dias Baptista + Rita Lee); antes se llamaban Os Bruxos y el nombre salió del libro «El imperio de los mutantes» de Stefan Wul; debut 1968; en 1993, cuando Nirvana tocó en Brasil, Kurt Cobain le escribió una carta a Arnaldo pidiendo que volvieran; regresaron en 2006 (Barbican, Londres, 22/5/2006) sin Rita Lee",
+ "fuente": "Fuentes: NPR («A Tribute To Os Mutantes», 2010) · Wikipedia (Os Mutantes)",
+ "url_fuente": "https://www.npr.org/2010/10/31/130887725/first-listen-a-tribute-to-os-mutantes",
+ "seed": 1205,
+ "bpm": 144,
+ "tono": 41,
+ "footer_y": 1360,
+ "escenas": [
+  {
+   "t0": 0.0,
+   "dur": 3.4,
+   "els": [
+    {
+     "s": "¿A QUÉ BANDA",
+     "f": "anton",
+     "size": 150,
+     "y": 700,
+     "slam": true
+    },
+    {
+     "s": "LE ESCRIBIÓ",
+     "f": "anton",
+     "size": 150,
+     "y": 870,
+     "slam": true,
+     "d": 0.3
+    },
+    {
+     "s": "KURT COBAIN?",
+     "f": "anton",
+     "size": 150,
+     "y": 1040,
+     "c": "red",
+     "slam": true,
+     "d": 0.6
+    }
+   ]
+  },
+  {
+   "t0": 3.4,
+   "dur": 4.8,
+   "els": [
+    {
+     "s": "São Paulo, 1966",
+     "f": "type",
+     "size": 54,
+     "y": 680
+    },
+    {
+     "s": "OS MUTANTES",
+     "f": "anton",
+     "size": 160,
+     "y": 850,
+     "c": "red",
+     "slam": true,
+     "d": 0.4,
+     "bar": 620
+    },
+    {
+     "s": "los hermanos Arnaldo y Sérgio Dias Baptista",
+     "f": "oswb",
+     "size": 44,
+     "y": 1030,
+     "d": 1.0
+    },
+    {
+     "s": "y la cantante Rita Lee",
+     "f": "oswb",
+     "size": 52,
+     "y": 1110,
+     "d": 1.3
+    }
+   ]
+  },
+  {
+   "t0": 8.2,
+   "dur": 4.8,
+   "els": [
+    {
+     "s": "Antes se llamaban",
+     "f": "type",
+     "size": 54,
+     "y": 680
+    },
+    {
+     "s": "OS BRUXOS",
+     "f": "anton",
+     "size": 180,
+     "y": 850,
+     "slam": true,
+     "d": 0.4
+    },
+    {
+     "s": "el nombre nuevo salió de un libro:",
+     "f": "oswb",
+     "size": 50,
+     "y": 1030,
+     "d": 1.0
+    },
+    {
+     "s": "«El imperio de los mutantes», de Stefan Wul",
+     "f": "type",
+     "size": 38,
+     "y": 1120,
+     "c": "dim",
+     "d": 1.5
+    }
+   ]
+  },
+  {
+   "t0": 13.0,
+   "dur": 4.8,
+   "els": [
+    {
+     "s": "1993: Nirvana toca en Brasil",
+     "f": "type",
+     "size": 50,
+     "y": 680
+    },
+    {
+     "s": "KURT",
+     "f": "anton",
+     "size": 190,
+     "y": 850,
+     "c": "red",
+     "slam": true,
+     "d": 0.4
+    },
+    {
+     "s": "le escribió una carta a Arnaldo",
+     "f": "oswb",
+     "size": 52,
+     "y": 1030,
+     "d": 1.0
+    },
+    {
+     "s": "pidiéndole que volvieran",
+     "f": "oswb",
+     "size": 52,
+     "y": 1110,
+     "d": 1.3
+    }
+   ]
+  },
+  {
+   "t0": 17.8,
+   "dur": 4.8,
+   "els": [
+    {
+     "s": "La banda estaba separada...",
+     "f": "type",
+     "size": 50,
+     "y": 680
+    },
+    {
+     "s": "VOLVIERON",
+     "f": "anton",
+     "size": 170,
+     "y": 850,
+     "slam": true,
+     "d": 0.4
+    },
+    {
+     "s": "EN 2006",
+     "f": "anton",
+     "size": 150,
+     "y": 1020,
+     "c": "red",
+     "slam": true,
+     "d": 0.7
+    },
+    {
+     "s": "Barbican, Londres (sin Rita Lee)",
+     "f": "type",
+     "size": 42,
+     "y": 1160,
+     "c": "dim",
+     "d": 1.3
+    }
+   ]
+  },
+  {
+   "t0": 22.6,
+   "dur": 5.4,
+   "els": [
+    {
+     "s": "Su primer disco salió en 1968",
+     "f": "oswb",
+     "size": 56,
+     "y": 660
+    },
+    {
+     "s": "25 AÑOS",
+     "f": "anton",
+     "size": 160,
+     "y": 830,
+     "slam": true,
+     "d": 0.4
+    },
+    {
+     "s": "DESPUÉS",
+     "f": "anton",
+     "size": 160,
+     "y": 1000,
+     "c": "red",
+     "slam": true,
+     "d": 0.7
+    },
+    {
+     "s": "les llegó la carta de Kurt",
+     "f": "oswb",
+     "size": 50,
+     "y": 1150,
+     "d": 1.0
+    },
+    {
+     "s": "¿Lo sabías? Contame abajo",
+     "f": "type",
+     "size": 50,
+     "y": 1240,
+     "d": 1.7
+    }
+   ]
+  }
+ ]
+}

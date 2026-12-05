@@ -1,0 +1,217 @@
+{
+ "tema": "Top: 3 bandas del metal sueco (orden cronológico): Bathory (Vällingby, Estocolmo, marzo 1983; Quorthon tenía 17 años; nombre por la condesa húngara Elizabeth Báthory; dejaron de tocar en vivo en 1985 y nunca salieron de gira; debut oct. 1984), In Flames (Gotemburgo, 1990; proyecto paralelo de Jesper Strömblad para hacer canciones más melódicas; debut «Lunar Strain» agosto 1994), Sabaton (Falun, 1999; el nombre es una pieza de armadura medieval del pie; letras sobre batallas e historia; Pär Sundström: gente aprobó exámenes de historia por sus canciones)",
+ "fuente": "Fuentes: Wikipedia (Bathory; In Flames; Sabaton) · Guitar World (2019) · Louder",
+ "url_fuente": "https://guitarworld.com/artists/sabaton-people-have-told-us-that-they-passed-their-history-exams-in-school-because-of-our-songs",
+ "seed": 1208,
+ "bpm": 162,
+ "tono": 39,
+ "footer_y": 1360,
+ "escenas": [
+  {
+   "t0": 0.0,
+   "dur": 3.8,
+   "els": [
+    {
+     "s": "3 BANDAS",
+     "f": "anton",
+     "size": 190,
+     "y": 660,
+     "slam": true
+    },
+    {
+     "s": "DEL METAL",
+     "f": "anton",
+     "size": 160,
+     "y": 840,
+     "c": "red",
+     "slam": true,
+     "d": 0.35
+    },
+    {
+     "s": "SUECO",
+     "f": "anton",
+     "size": 160,
+     "y": 1010,
+     "c": "red",
+     "slam": true,
+     "d": 0.6
+    },
+    {
+     "s": "que tenés que conocer",
+     "f": "type",
+     "size": 50,
+     "y": 1160,
+     "d": 1.2
+    }
+   ]
+  },
+  {
+   "t0": 3.8,
+   "dur": 6.6,
+   "els": [
+    {
+     "s": "#1 · Estocolmo, 1983",
+     "f": "type",
+     "size": 50,
+     "y": 640
+    },
+    {
+     "s": "BATHORY",
+     "f": "anton",
+     "size": 190,
+     "y": 800,
+     "c": "red",
+     "slam": true,
+     "d": 0.35,
+     "bar": 540
+    },
+    {
+     "s": "Quorthon la armó con 17 años",
+     "f": "oswb",
+     "size": 44,
+     "y": 1000,
+     "d": 1.0
+    },
+    {
+     "s": "nombre: la condesa Elizabeth Báthory",
+     "f": "oswb",
+     "size": 44,
+     "y": 1075,
+     "d": 1.4
+    },
+    {
+     "s": "dejaron de tocar en vivo en 1985: nunca hicieron gira",
+     "f": "type",
+     "size": 32,
+     "y": 1160,
+     "c": "dim",
+     "d": 2.0
+    }
+   ]
+  },
+  {
+   "t0": 10.4,
+   "dur": 6.6,
+   "els": [
+    {
+     "s": "#2 · Gotemburgo, 1990",
+     "f": "type",
+     "size": 50,
+     "y": 640
+    },
+    {
+     "s": "IN FLAMES",
+     "f": "anton",
+     "size": 170,
+     "y": 800,
+     "slam": true,
+     "d": 0.35,
+     "bar": 580
+    },
+    {
+     "s": "nació como proyecto paralelo",
+     "f": "oswb",
+     "size": 44,
+     "y": 1000,
+     "d": 1.0
+    },
+    {
+     "s": "de Jesper Strömblad, para sonar más melódico",
+     "f": "oswb",
+     "size": 42,
+     "y": 1075,
+     "d": 1.4
+    },
+    {
+     "s": "primer disco: «Lunar Strain» (1994)",
+     "f": "type",
+     "size": 36,
+     "y": 1160,
+     "c": "dim",
+     "d": 2.0
+    }
+   ]
+  },
+  {
+   "t0": 17.0,
+   "dur": 6.6,
+   "els": [
+    {
+     "s": "#3 · Falun, 1999",
+     "f": "type",
+     "size": 50,
+     "y": 640
+    },
+    {
+     "s": "SABATON",
+     "f": "anton",
+     "size": 190,
+     "y": 800,
+     "c": "red",
+     "slam": true,
+     "d": 0.35,
+     "bar": 540
+    },
+    {
+     "s": "el nombre es una armadura medieval del pie",
+     "f": "oswb",
+     "size": 42,
+     "y": 1000,
+     "d": 1.0
+    },
+    {
+     "s": "y sus letras cuentan batallas históricas",
+     "f": "oswb",
+     "size": 42,
+     "y": 1075,
+     "d": 1.4
+    },
+    {
+     "s": "fans les dijeron que aprobaron historia con sus temas",
+     "f": "type",
+     "size": 32,
+     "y": 1160,
+     "c": "dim",
+     "d": 2.0
+    }
+   ]
+  },
+  {
+   "t0": 23.6,
+   "dur": 5.4,
+   "els": [
+    {
+     "s": "Orden cronológico, no ranking",
+     "f": "type",
+     "size": 46,
+     "y": 640,
+     "c": "dim"
+    },
+    {
+     "s": "¿CUÁL",
+     "f": "anton",
+     "size": 180,
+     "y": 790,
+     "slam": true,
+     "d": 0.3
+    },
+    {
+     "s": "AGREGARÍAS?",
+     "f": "anton",
+     "size": 160,
+     "y": 980,
+     "c": "red",
+     "slam": true,
+     "d": 0.6
+    },
+    {
+     "s": "Contame abajo",
+     "f": "type",
+     "size": 52,
+     "y": 1170,
+     "d": 1.4
+    }
+   ]
+  }
+ ]
+}
