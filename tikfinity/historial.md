@@ -44,6 +44,10 @@
 | 2026-12-05 | 21:00 | Short | ¿Nadie escucha tus alertas de TikFinity en OBS? Falta esto | publicados/s31_audio_obs.mp4 |
 | 2026-12-06 | 21:00 | Short | Ensayá tu live SIN estar en vivo (TikFinity) | publicados/s32_ensayo.mp4 |
 | 2026-12-07 | 21:00 | Short | Que se escuche TikFinity en TikTok LIVE Studio (truco del ojito) | publicados/s33_audio_live_studio.mp4 |
+| 2026-12-08 | 18:30 | Largo | El MENÚ de TikFinity explicado: dónde está cada cosa (guía para principiantes 2026) | publicados/tikfinity_menu_explicado.mp4 |
+| 2026-12-08 | 21:00 | Short | ¿Perdido en TikFinity? El menú en 20 segundos | publicados/s34_menu_mapa.mp4 |
+| 2026-12-09 | 21:00 | Short | 2 opciones de TikFinity que casi nadie ve | publicados/s35_config_escondidos.mp4 |
+| 2026-12-10 | 21:00 | Short | ¿Te trabaste con TikFinity? Acá está la ayuda | publicados/s36_ayuda.mp4 |
 
 Temas ya cubiertos: configuración general, conexión/offline, puntos y niveles, bono suscriptores,
 OBS, Streamer.bot, Minecraft, superposiciones, metas (likes, follows, shares, viewers, subs),
@@ -54,5 +58,6 @@ errores comunes de configuración (conectar antes del live, usuario, OBS 28/WebS
 puntos y niveles a fondo / fidelización (moneda, 3 formas de sumar, bono suscriptores, multiplicador de nivel, Restablecer Puntos, metas Channel Points Earned / Coins Earned),
 gratis vs PRO (límites plan gratis 100 TTS/5 alertas/5 acciones, etiquetas PRO, qué suma PRO, app de escritorio Windows, TikFinity Mobile con suscripción aparte),
 superposiciones/overlays (Galería, Regalo Overlays: Top Gift/Top Streak/Gift Counter, Últimos X, gráficas, OBS Docks, Navegador de regalos, Copy URL/Test/Personalizar, pegar en OBS y LIVE Studio, overlay borroso o chiquito),
+tour del menú para principiantes (barra de íconos: Comenzar, Configuración, Superposiciones, rayo Acciones y Eventos, Sonidos, Charlar=Chat, Agujas=Puntos; Buscar, Conectar, Migrar ahora; menú Inicio y Transacciones; Tutoriales en video; Restablecer Puntos e Import/Export Settings; Galería y metas; ayuda Discord),
 checklist antes del live (usuario sin @, Acceso Rápido habilitado, capturar audio en OBS con Captura de audio de aplicación y en LIVE Studio ocultando la fuente, Probar Conexión OBS, Test de metas/overlays, live primero y después Conectar, cartel offline).
-Próximo número de Short: s34. Próximo episodio largo: ep.10 (long10.py, prefijo l10_). Ep.9 scripts en motor/ (long9.py, l9_audio.py, shorts9.py, thumb9.py, sheet_s9.py; hojas de contacto: sheet.py long4 out.png / sheet_s.py nombres).
+Próximo número de Short: s37. Próximo episodio largo: ep.11 (long11.py, prefijo l11_). Ep.10 scripts en motor/ (long10.py, l10_audio.py, shorts10.py, thumb10.py, sheet_s10.py; hojas de contacto: sheet.py long4 out.png / sheet_s.py nombres).
