@@ -1,0 +1,228 @@
+{
+ "tema": "Tony Iommi (Black Sabbath) perdió a los 17 años las puntas de los dedos medio y anular de la mano derecha (es zurdo: su mano de los acordes) en su último día en una fábrica de chapa en Birmingham; un jefe le hizo escuchar a Django Reinhardt, que tocaba con dos dedos tras un incendio; se hizo dedales con una botella de detergente Fairy derretida y forrada en cuero; usó cuerdas de banjo (más finas) y después bajó la afinación hasta 3 semitonos",
+ "fuente": "Fuentes: Wikipedia (Tony Iommi) · Ultimate Classic Rock (2020)",
+ "url_fuente": "https://en.wikipedia.org/wiki/Tony_Iommi",
+ "seed": 1207,
+ "bpm": 148,
+ "tono": 41,
+ "footer_y": 1360,
+ "escenas": [
+  {
+   "t0": 0,
+   "dur": 3.4,
+   "els": [
+    {
+     "s": "¿CÓMO TOCABA",
+     "f": "anton",
+     "size": 140,
+     "y": 700,
+     "slam": true
+    },
+    {
+     "s": "IOMMI SIN LAS PUNTAS",
+     "f": "anton",
+     "size": 104,
+     "y": 870,
+     "slam": true,
+     "d": 0.3
+    },
+    {
+     "s": "DE DOS DEDOS?",
+     "f": "anton",
+     "size": 120,
+     "y": 1020,
+     "slam": true,
+     "c": "red",
+     "d": 0.6
+    }
+   ]
+  },
+  {
+   "t0": 3.4,
+   "dur": 4.8,
+   "els": [
+    {
+     "s": "Birmingham, Inglaterra. Tenía",
+     "f": "type",
+     "size": 48,
+     "y": 680
+    },
+    {
+     "s": "17 AÑOS",
+     "f": "anton",
+     "size": 170,
+     "y": 850,
+     "slam": true,
+     "c": "red",
+     "d": 0.4,
+     "bar": 560
+    },
+    {
+     "s": "era su último día en una fábrica de chapa",
+     "f": "oswb",
+     "size": 44,
+     "y": 1030,
+     "d": 1.0
+    },
+    {
+     "s": "una prensa le atrapó la mano",
+     "f": "type",
+     "size": 38,
+     "y": 1110,
+     "c": "dim",
+     "d": 1.5
+    }
+   ]
+  },
+  {
+   "t0": 8.2,
+   "dur": 4.6,
+   "els": [
+    {
+     "s": "Perdió las puntas de",
+     "f": "type",
+     "size": 54,
+     "y": 680
+    },
+    {
+     "s": "2 DEDOS",
+     "f": "anton",
+     "size": 200,
+     "y": 860,
+     "slam": true,
+     "c": "red",
+     "d": 0.4
+    },
+    {
+     "s": "el medio y el anular de la mano derecha",
+     "f": "oswb",
+     "size": 44,
+     "y": 1040,
+     "d": 1.0
+    },
+    {
+     "s": "es zurdo: era su mano de los acordes",
+     "f": "type",
+     "size": 38,
+     "y": 1120,
+     "c": "dim",
+     "d": 1.4
+    }
+   ]
+  },
+  {
+   "t0": 12.8,
+   "dur": 4.8,
+   "els": [
+    {
+     "s": "Un jefe de la fábrica le hizo escuchar a",
+     "f": "type",
+     "size": 42,
+     "y": 680
+    },
+    {
+     "s": "DJANGO REINHARDT",
+     "f": "anton",
+     "size": 118,
+     "y": 850,
+     "slam": true,
+     "d": 0.4,
+     "bar": 900
+    },
+    {
+     "s": "un guitarrista de jazz que tocaba",
+     "f": "oswb",
+     "size": 46,
+     "y": 1030,
+     "d": 1.0
+    },
+    {
+     "s": "con dos dedos tras un incendio",
+     "f": "oswb",
+     "size": 46,
+     "y": 1105,
+     "d": 1.3
+    }
+   ]
+  },
+  {
+   "t0": 17.6,
+   "dur": 4.8,
+   "els": [
+    {
+     "s": "Entonces se fabricó",
+     "f": "type",
+     "size": 54,
+     "y": 680
+    },
+    {
+     "s": "DEDALES",
+     "f": "anton",
+     "size": 180,
+     "y": 850,
+     "slam": true,
+     "d": 0.4
+    },
+    {
+     "s": "DE DETERGENTE",
+     "f": "anton",
+     "size": 120,
+     "y": 1010,
+     "slam": true,
+     "c": "red",
+     "d": 0.7
+    },
+    {
+     "s": "una botella derretida y forrada en cuero",
+     "f": "oswb",
+     "size": 42,
+     "y": 1150,
+     "d": 1.1
+    }
+   ]
+  },
+  {
+   "t0": 22.4,
+   "dur": 5.8,
+   "els": [
+    {
+     "s": "Y para que le doliera menos:",
+     "f": "type",
+     "size": 50,
+     "y": 640
+    },
+    {
+     "s": "CUERDAS FINAS",
+     "f": "anton",
+     "size": 130,
+     "y": 800,
+     "slam": true,
+     "d": 0.4
+    },
+    {
+     "s": "AFINACIÓN BAJA",
+     "f": "anton",
+     "size": 130,
+     "y": 960,
+     "slam": true,
+     "c": "red",
+     "d": 0.7
+    },
+    {
+     "s": "usó cuerdas de banjo y bajó hasta 3 semitonos",
+     "f": "oswb",
+     "size": 38,
+     "y": 1125,
+     "d": 1.1
+    },
+    {
+     "s": "¿Lo sabías? Contame abajo",
+     "f": "type",
+     "size": 50,
+     "y": 1225,
+     "d": 1.8
+    }
+   ]
+  }
+ ]
+}

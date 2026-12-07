@@ -1,0 +1,217 @@
+{
+ "tema": "Top: 3 discos del grunge de 1991 (orden cronológico, en 6 semanas): Pearl Jam «Ten» (27/8/1991, debut, grabado en London Bridge Studios de Seattle, #2 en EE.UU.), Nirvana «Nevermind» (24/9/1991; #1 del Billboard 200 el 11/1/1992 desplazando a «Dangerous» de Michael Jackson), Soundgarden «Badmotorfinger» (8/10/1991, A&M; nominado al Grammy a Mejor Interpretación Metal; doble platino)",
+ "fuente": "Fuentes: Ultimate Classic Rock · Diffuser.fm · Wikipedia (Badmotorfinger)",
+ "url_fuente": "https://diffuser.fm/nevermind-reaches-number-one/",
+ "seed": 1213,
+ "bpm": 152,
+ "tono": 39,
+ "footer_y": 1360,
+ "escenas": [
+  {
+   "t0": 0,
+   "dur": 3.8,
+   "els": [
+    {
+     "s": "3 DISCOS",
+     "f": "anton",
+     "size": 190,
+     "y": 660,
+     "slam": true
+    },
+    {
+     "s": "DEL GRUNGE",
+     "f": "anton",
+     "size": 160,
+     "y": 840,
+     "slam": true,
+     "c": "red",
+     "d": 0.35
+    },
+    {
+     "s": "DE 1991",
+     "f": "anton",
+     "size": 160,
+     "y": 1010,
+     "slam": true,
+     "c": "red",
+     "d": 0.6
+    },
+    {
+     "s": "salieron con 6 semanas de diferencia",
+     "f": "type",
+     "size": 44,
+     "y": 1160,
+     "d": 1.2
+    }
+   ]
+  },
+  {
+   "t0": 3.8,
+   "dur": 6.6,
+   "els": [
+    {
+     "s": "#1 · 27 de agosto de 1991",
+     "f": "type",
+     "size": 50,
+     "y": 640
+    },
+    {
+     "s": "PEARL JAM",
+     "f": "anton",
+     "size": 180,
+     "y": 800,
+     "slam": true,
+     "c": "red",
+     "d": 0.35,
+     "bar": 620
+    },
+    {
+     "s": "«Ten», su primer disco",
+     "f": "oswb",
+     "size": 44,
+     "y": 1000,
+     "d": 1.0
+    },
+    {
+     "s": "grabado en Seattle (London Bridge Studios)",
+     "f": "oswb",
+     "size": 42,
+     "y": 1075,
+     "d": 1.4
+    },
+    {
+     "s": "llegó al #2 en EE.UU.",
+     "f": "type",
+     "size": 40,
+     "y": 1160,
+     "c": "dim",
+     "d": 2.0
+    }
+   ]
+  },
+  {
+   "t0": 10.4,
+   "dur": 6.6,
+   "els": [
+    {
+     "s": "#2 · 24 de septiembre de 1991",
+     "f": "type",
+     "size": 48,
+     "y": 640
+    },
+    {
+     "s": "NIRVANA",
+     "f": "anton",
+     "size": 190,
+     "y": 800,
+     "slam": true,
+     "d": 0.35,
+     "bar": 560
+    },
+    {
+     "s": "«Nevermind»: el 11/1/1992 llegó al #1",
+     "f": "oswb",
+     "size": 44,
+     "y": 1000,
+     "d": 1.0
+    },
+    {
+     "s": "del Billboard 200 en EE.UU.",
+     "f": "oswb",
+     "size": 44,
+     "y": 1075,
+     "d": 1.4
+    },
+    {
+     "s": "desplazó a «Dangerous» de Michael Jackson",
+     "f": "type",
+     "size": 34,
+     "y": 1160,
+     "c": "dim",
+     "d": 2.0
+    }
+   ]
+  },
+  {
+   "t0": 17.0,
+   "dur": 6.6,
+   "els": [
+    {
+     "s": "#3 · 8 de octubre de 1991",
+     "f": "type",
+     "size": 50,
+     "y": 640
+    },
+    {
+     "s": "SOUNDGARDEN",
+     "f": "anton",
+     "size": 150,
+     "y": 800,
+     "slam": true,
+     "c": "red",
+     "d": 0.35,
+     "bar": 700
+    },
+    {
+     "s": "«Badmotorfinger»",
+     "f": "oswb",
+     "size": 46,
+     "y": 1000,
+     "d": 1.0
+    },
+    {
+     "s": "nominado al Grammy a Mejor Interpretación Metal",
+     "f": "oswb",
+     "size": 36,
+     "y": 1075,
+     "d": 1.4
+    },
+    {
+     "s": "doble platino en EE.UU.",
+     "f": "type",
+     "size": 40,
+     "y": 1160,
+     "c": "dim",
+     "d": 2.0
+    }
+   ]
+  },
+  {
+   "t0": 23.6,
+   "dur": 5.4,
+   "els": [
+    {
+     "s": "Orden cronológico, no ranking",
+     "f": "type",
+     "size": 46,
+     "y": 640,
+     "c": "dim"
+    },
+    {
+     "s": "¿CUÁL",
+     "f": "anton",
+     "size": 180,
+     "y": 790,
+     "slam": true,
+     "d": 0.3
+    },
+    {
+     "s": "AGREGARÍAS?",
+     "f": "anton",
+     "size": 160,
+     "y": 980,
+     "slam": true,
+     "c": "red",
+     "d": 0.6
+    },
+    {
+     "s": "Contame abajo",
+     "f": "type",
+     "size": 52,
+     "y": 1170,
+     "d": 1.4
+    }
+   ]
+  }
+ ]
+}
