@@ -1,0 +1,48 @@
+{
+ "tema": "Un día como hoy (8/12/2013) Metallica tocó en la Antártida: Base Carlini (argentina), isla Rey Jorge, dentro de una cúpula transparente; unas 120 personas (científicos y ganadores de un concurso de Argentina, Chile, Colombia, Costa Rica y México); sin amplificación tradicional para cuidar el ambiente: amplis en cabinas aisladas y el público escuchó con auriculares; ~1 hora, 10 temas; Guinness: primera banda en tocar en los 7 continentes, y en un mismo año",
+ "fuente": "Fuentes: Guinness World Records (2013) · Wikipedia (Freeze 'Em All)",
+ "url_fuente": "https://www.guinnessworldrecords.com/news/2013/12/metallica-become-first-band-to-play-on-seven-continents-with-antarctica-gig-53609",
+ "seed": 1219,
+ "bpm": 144,
+ "tono": 42,
+ "footer_y": 1360,
+ "escenas": [
+  {"t0": 0, "dur": 3.6, "els": [
+    {"s": "¿UN RECITAL", "f": "anton", "size": 150, "y": 680, "slam": true},
+    {"s": "DE METAL EN", "f": "anton", "size": 150, "y": 850, "slam": true, "d": 0.3},
+    {"s": "LA ANTÁRTIDA?", "f": "anton", "size": 150, "y": 1020, "slam": true, "c": "red", "d": 0.6},
+    {"s": "un día como hoy, hace 13 años", "f": "type", "size": 46, "y": 1170, "d": 1.1}
+  ]},
+  {"t0": 3.6, "dur": 4.8, "els": [
+    {"s": "8 de diciembre de 2013", "f": "type", "size": 54, "y": 660},
+    {"s": "METALLICA", "f": "anton", "size": 180, "y": 840, "slam": true, "c": "red", "d": 0.4, "bar": 720},
+    {"s": "Base Carlini (Argentina), isla Rey Jorge", "f": "oswb", "size": 44, "y": 1030, "d": 1.0},
+    {"s": "adentro de una cúpula transparente", "f": "type", "size": 40, "y": 1110, "c": "dim", "d": 1.5}
+  ]},
+  {"t0": 8.4, "dur": 4.6, "els": [
+    {"s": "Tocaron para unas", "f": "type", "size": 54, "y": 660},
+    {"s": "120 PERSONAS", "f": "anton", "size": 160, "y": 840, "slam": true, "d": 0.4},
+    {"s": "científicos y ganadores de un concurso", "f": "oswb", "size": 44, "y": 1030, "d": 1.0},
+    {"s": "de Argentina, Chile, Colombia, Costa Rica y México", "f": "type", "size": 34, "y": 1110, "c": "dim", "d": 1.4}
+  ]},
+  {"t0": 13.0, "dur": 4.8, "els": [
+    {"s": "Pero no se escuchaba nada afuera:", "f": "type", "size": 46, "y": 640},
+    {"s": "TODOS CON", "f": "anton", "size": 150, "y": 800, "slam": true, "d": 0.4},
+    {"s": "AURICULARES", "f": "anton", "size": 160, "y": 960, "slam": true, "c": "red", "d": 0.7},
+    {"s": "amplis encerrados en cabinas aisladas", "f": "oswb", "size": 44, "y": 1110, "d": 1.1},
+    {"s": "para cuidar el ambiente antártico", "f": "type", "size": 40, "y": 1185, "c": "dim", "d": 1.5}
+  ]},
+  {"t0": 17.8, "dur": 5.0, "els": [
+    {"s": "Con ese show fueron", "f": "type", "size": 54, "y": 640},
+    {"s": "LA 1.ª BANDA", "f": "anton", "size": 150, "y": 800, "slam": true, "d": 0.4},
+    {"s": "EN 7 CONTINENTES", "f": "anton", "size": 120, "y": 960, "slam": true, "c": "red", "d": 0.7, "bar": 820},
+    {"s": "y los 7 en un mismo año: 2013", "f": "oswb", "size": 46, "y": 1110, "d": 1.1},
+    {"s": "récord Guinness", "f": "type", "size": 40, "y": 1185, "c": "dim", "d": 1.5}
+  ]},
+  {"t0": 22.8, "dur": 5.2, "els": [
+    {"s": "Show de una hora y 10 temas", "f": "type", "size": 48, "y": 680},
+    {"s": "¿LO SABÍAS?", "f": "anton", "size": 170, "y": 880, "slam": true, "c": "red", "d": 0.4},
+    {"s": "Contame abajo", "f": "type", "size": 54, "y": 1070, "d": 1.1}
+  ]}
+ ]
+}
