@@ -1,0 +1,35 @@
+{
+ "tema": "Los Jaivas (Viña del Mar, Chile, 1963) nacieron con el nombre en inglés «High Bass»; al buscar una identidad latinoamericana lo castellanizaron a «Los Jaivas»; en 1981 hicieron «Alturas de Macchu Picchu» sobre poemas de Pablo Neruda.",
+ "fuente": "Fuente: Memoria Chilena (Biblioteca Nacional de Chile), «Los Jaivas»",
+ "url_fuente": "https://www.memoriachilena.gob.cl/602/w3-article-3567.html",
+ "seed": 209,
+ "bpm": 146,
+ "tono": 39,
+ "escenas": [
+  {"t0": 0.0, "dur": 3.0, "els": [
+    {"s": "POCOS", "f": "anton", "size": 190, "y": 820, "slam": true},
+    {"s": "LO SABEN", "f": "anton", "size": 190, "y": 1020, "c": "red", "slam": true, "d": 0.35}
+  ]},
+  {"t0": 3.0, "dur": 3.6, "els": [
+    {"s": "Viña del Mar, Chile, 1963:", "f": "type", "size": 50, "y": 640},
+    {"s": "LOS JAIVAS", "f": "anton", "size": 170, "y": 830, "slam": true, "bar": 600, "d": 0.6},
+    {"s": "arrancaron con nombre en inglés", "f": "oswb", "size": 50, "y": 1020, "c": "dim", "d": 1.2}
+  ]},
+  {"t0": 6.6, "dur": 3.8, "els": [
+    {"s": "Al principio se llamaban", "f": "type", "size": 52, "y": 640},
+    {"s": "HIGH BASS", "f": "anton", "size": 180, "y": 830, "c": "red", "slam": true, "d": 0.6},
+    {"s": "(sonaba «jai bas»)", "f": "oswb", "size": 54, "y": 1020, "d": 1.2}
+  ]},
+  {"t0": 10.4, "dur": 3.8, "els": [
+    {"s": "Buscando una identidad latinoamericana,", "f": "type", "size": 40, "y": 640},
+    {"s": "LO PASARON", "f": "anton", "size": 150, "y": 810, "slam": true, "d": 0.6},
+    {"s": "AL CASTELLANO", "f": "anton", "size": 130, "y": 970, "c": "red", "slam": true, "d": 0.9},
+    {"s": "y quedó: Los Jaivas", "f": "oswb", "size": 52, "y": 1110, "d": 1.4}
+  ]},
+  {"t0": 14.2, "dur": 3.8, "els": [
+    {"s": "En 1981, sobre poemas de Neruda:", "f": "type", "size": 44, "y": 640},
+    {"s": "ALTURAS DE", "f": "anton", "size": 150, "y": 820, "slam": true, "d": 0.6},
+    {"s": "MACCHU PICCHU", "f": "anton", "size": 130, "y": 980, "c": "red", "slam": true, "d": 0.9}
+  ]}
+ ]
+}
