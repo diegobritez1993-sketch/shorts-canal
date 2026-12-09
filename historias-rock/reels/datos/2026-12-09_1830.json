@@ -1,0 +1,218 @@
+{
+ "tema": "Top: 3 bandas del heavy español (orden cronológico por debut): Obús (Madrid, 1980; ganó el Trofeo de Rock Villa de Madrid 1981 en Las Ventas; debut «Prepárate» 1981), Ángeles del Infierno (Gipuzkoa, País Vasco, 1980; debut «Pacto con el diablo» 1984, con «Maldito sea tu nombre»), Mägo de Oz (Madrid, 1988, fundada por el baterista Txus di Fellatio; antes se llamaban Transilvania; debut «Mägo de Oz» 1994; «Finisterra» 2000, primer disco doble)",
+ "fuente": "Fuentes: elDiario.es (2021) · Wikipedia (Obús; Ángeles del Infierno; Mägo de Oz) · musica.com · El Corte Inglés",
+ "url_fuente": "https://www.eldiario.es/madrid/somos/historia/rollo-rock-recorrido-madrid-periferico-heavy-ochenta_1_8508431.html",
+ "seed": 1237,
+ "bpm": 150,
+ "tono": 39,
+ "footer_y": 1360,
+ "escenas": [
+  {
+   "t0": 0,
+   "dur": 3.8,
+   "els": [
+    {
+     "s": "3 BANDAS",
+     "f": "anton",
+     "size": 190,
+     "y": 660,
+     "slam": true
+    },
+    {
+     "s": "DEL HEAVY ESPAÑOL",
+     "f": "anton",
+     "size": 120,
+     "y": 840,
+     "slam": true,
+     "c": "red",
+     "d": 0.35
+    },
+    {
+     "s": "QUE TENÉS QUE CONOCER",
+     "f": "anton",
+     "size": 96,
+     "y": 990,
+     "slam": true,
+     "d": 0.6
+    },
+    {
+     "s": "de Madrid al País Vasco",
+     "f": "type",
+     "size": 44,
+     "y": 1140,
+     "d": 1.2
+    }
+   ]
+  },
+  {
+   "t0": 3.8,
+   "dur": 6.6,
+   "els": [
+    {
+     "s": "#1 · Madrid, 1980",
+     "f": "type",
+     "size": 50,
+     "y": 640
+    },
+    {
+     "s": "OBÚS",
+     "f": "anton",
+     "size": 210,
+     "y": 800,
+     "slam": true,
+     "c": "red",
+     "d": 0.35,
+     "bar": 440
+    },
+    {
+     "s": "en 1981 ganaron el Trofeo de Rock",
+     "f": "oswb",
+     "size": 44,
+     "y": 1030,
+     "d": 1.0
+    },
+    {
+     "s": "Villa de Madrid, en la plaza de Las Ventas",
+     "f": "oswb",
+     "size": 40,
+     "y": 1105,
+     "d": 1.4
+    },
+    {
+     "s": "ese mismo año sacaron su debut, «Prepárate»",
+     "f": "type",
+     "size": 34,
+     "y": 1185,
+     "c": "dim",
+     "d": 2.0
+    }
+   ]
+  },
+  {
+   "t0": 10.4,
+   "dur": 6.8,
+   "els": [
+    {
+     "s": "#2 · País Vasco, 1980",
+     "f": "type",
+     "size": 50,
+     "y": 640
+    },
+    {
+     "s": "ÁNGELES DEL",
+     "f": "anton",
+     "size": 140,
+     "y": 790,
+     "slam": true,
+     "d": 0.35
+    },
+    {
+     "s": "INFIERNO",
+     "f": "anton",
+     "size": 150,
+     "y": 940,
+     "slam": true,
+     "c": "red",
+     "d": 0.6,
+     "bar": 600
+    },
+    {
+     "s": "debut: «Pacto con el diablo» (1984)",
+     "f": "oswb",
+     "size": 42,
+     "y": 1125,
+     "d": 1.2
+    },
+    {
+     "s": "el de «Maldito sea tu nombre»",
+     "f": "type",
+     "size": 36,
+     "y": 1200,
+     "c": "dim",
+     "d": 1.8
+    }
+   ]
+  },
+  {
+   "t0": 17.2,
+   "dur": 6.6,
+   "els": [
+    {
+     "s": "#3 · Madrid, 1988",
+     "f": "type",
+     "size": 50,
+     "y": 640
+    },
+    {
+     "s": "MÄGO DE OZ",
+     "f": "anton",
+     "size": 170,
+     "y": 800,
+     "slam": true,
+     "c": "red",
+     "d": 0.35,
+     "bar": 760
+    },
+    {
+     "s": "la fundó el baterista Txus di Fellatio",
+     "f": "oswb",
+     "size": 42,
+     "y": 1000,
+     "d": 1.0
+    },
+    {
+     "s": "y al principio se llamaban «Transilvania»",
+     "f": "oswb",
+     "size": 40,
+     "y": 1075,
+     "d": 1.4
+    },
+    {
+     "s": "debut en 1994; «Finisterra» (2000), su 1er disco doble",
+     "f": "type",
+     "size": 30,
+     "y": 1160,
+     "c": "dim",
+     "d": 2.0
+    }
+   ]
+  },
+  {
+   "t0": 23.8,
+   "dur": 5.4,
+   "els": [
+    {
+     "s": "Orden cronológico, no ranking",
+     "f": "type",
+     "size": 46,
+     "y": 640,
+     "c": "dim"
+    },
+    {
+     "s": "¿CUÁL",
+     "f": "anton",
+     "size": 180,
+     "y": 790,
+     "slam": true,
+     "d": 0.3
+    },
+    {
+     "s": "AGREGARÍAS?",
+     "f": "anton",
+     "size": 160,
+     "y": 980,
+     "slam": true,
+     "c": "red",
+     "d": 0.6
+    },
+    {
+     "s": "Contame abajo",
+     "f": "type",
+     "size": 52,
+     "y": 1170,
+     "d": 1.4
+    }
+   ]
+  }
+ ]
+}

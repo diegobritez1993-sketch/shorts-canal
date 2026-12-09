@@ -1,0 +1,46 @@
+{
+ "tema": "La lengua de los Rolling Stones: la diseñó John Pasche (1970), estudiante del Royal College of Art de Londres, por encargo de Mick Jagger tras ver su muestra de fin de carrera; le pagaron £50 (y £200 más en 1972); Jagger le sugirió la lengua de la diosa hindú Kali; apareció primero en pases VIP del Marquee (26/3/1971) y en el disco «Sticky Fingers» (1971); en 2008 el V&A compró el original por £51.000",
+ "fuente": "Fuentes: V&A, «The Rolling Stones tongue and lips logo» · Wikipedia (Tongue and lips logo)",
+ "url_fuente": "https://vam.ac.uk/articles/rolling-stones-lips-and-tongue-logo-by-jon-pasche-1970",
+ "seed": 1231,
+ "bpm": 138,
+ "tono": 41,
+ "footer_y": 1360,
+ "escenas": [
+  {"t0": 0, "dur": 3.8, "els": [
+    {"s": "¿CUÁNTO COSTÓ", "f": "anton", "size": 140, "y": 680, "slam": true},
+    {"s": "LA LENGUA DE", "f": "anton", "size": 150, "y": 850, "slam": true, "d": 0.3},
+    {"s": "LOS STONES?", "f": "anton", "size": 160, "y": 1020, "slam": true, "c": "red", "d": 0.6},
+    {"s": "el logo más famoso del rock", "f": "type", "size": 46, "y": 1170, "d": 1.1}
+  ]},
+  {"t0": 3.8, "dur": 4.8, "els": [
+    {"s": "Londres, 1970", "f": "type", "size": 54, "y": 660},
+    {"s": "JOHN PASCHE", "f": "anton", "size": 160, "y": 840, "slam": true, "c": "red", "d": 0.4, "bar": 760},
+    {"s": "un estudiante del Royal College of Art", "f": "oswb", "size": 44, "y": 1030, "d": 1.0},
+    {"s": "Jagger vio su muestra de fin de carrera", "f": "type", "size": 40, "y": 1110, "c": "dim", "d": 1.5}
+  ]},
+  {"t0": 8.6, "dur": 4.4, "els": [
+    {"s": "Por el diseño le pagaron", "f": "type", "size": 54, "y": 660},
+    {"s": "50 LIBRAS", "f": "anton", "size": 190, "y": 850, "slam": true, "d": 0.4},
+    {"s": "y 200 libras más en 1972", "f": "oswb", "size": 46, "y": 1050, "d": 1.0}
+  ]},
+  {"t0": 13.0, "dur": 5.0, "els": [
+    {"s": "La idea fue de Jagger:", "f": "type", "size": 52, "y": 640},
+    {"s": "LA LENGUA", "f": "anton", "size": 160, "y": 800, "slam": true, "d": 0.4},
+    {"s": "DE KALI", "f": "anton", "size": 170, "y": 970, "slam": true, "c": "red", "d": 0.7},
+    {"s": "una diosa hindú", "f": "oswb", "size": 46, "y": 1120, "d": 1.1},
+    {"s": "Pasche le sumó la boca de Mick y la actitud rebelde", "f": "type", "size": 32, "y": 1195, "c": "dim", "d": 1.5}
+  ]},
+  {"t0": 18.0, "dur": 5.2, "els": [
+    {"s": "Debutó en 1971 en el disco", "f": "type", "size": 50, "y": 640},
+    {"s": "STICKY FINGERS", "f": "anton", "size": 130, "y": 800, "slam": true, "d": 0.4, "bar": 820},
+    {"s": "y en 2008 el museo V&A compró el original por", "f": "oswb", "size": 38, "y": 960, "d": 1.0},
+    {"s": "£51.000", "f": "anton", "size": 170, "y": 1100, "slam": true, "c": "red", "d": 1.5}
+  ]},
+  {"t0": 23.2, "dur": 5.2, "els": [
+    {"s": "De 50 libras a 51.000", "f": "type", "size": 50, "y": 680},
+    {"s": "¿LO SABÍAS?", "f": "anton", "size": 170, "y": 880, "slam": true, "c": "red", "d": 0.4},
+    {"s": "Contame abajo", "f": "type", "size": 54, "y": 1070, "d": 1.1}
+  ]}
+ ]
+}
