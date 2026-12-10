@@ -1,0 +1,222 @@
+{
+ "tema": "«Bohemian Rhapsody» (Queen): salió en octubre de 1975 y duraba 5:55, demasiado larga para la radio según la discográfica; Kenny Everett la pasó 14 veces en dos días en Capital Radio (Londres) desde una cinta de carrete, antes de que saliera oficialmente; grabada en agosto de 1975 empezando en Rockfield y en cuatro estudios más; 9 semanas #1 en el Reino Unido (Navidad 1975); en diciembre de 1991 volvió al #1",
+ "fuente": "Fuente: Official Charts, «Celebrating 50 years of Queen's Bohemian Rhapsody» (2025)",
+ "url_fuente": "https://officialcharts.com/chart-news/queen-bohemian-rhapsody-50-years/",
+ "seed": 1241,
+ "bpm": 140,
+ "tono": 42,
+ "footer_y": 1360,
+ "escenas": [
+  {
+   "t0": 0,
+   "dur": 3.8,
+   "els": [
+    {
+     "s": "¿CASI 6",
+     "f": "anton",
+     "size": 170,
+     "y": 690,
+     "slam": true
+    },
+    {
+     "s": "MINUTOS EN",
+     "f": "anton",
+     "size": 150,
+     "y": 860,
+     "slam": true,
+     "d": 0.3
+    },
+    {
+     "s": "LA RADIO?",
+     "f": "anton",
+     "size": 160,
+     "y": 1020,
+     "slam": true,
+     "c": "red",
+     "d": 0.6
+    },
+    {
+     "s": "en 1975 nadie se animaba",
+     "f": "type",
+     "size": 46,
+     "y": 1180,
+     "d": 1.1
+    }
+   ]
+  },
+  {
+   "t0": 3.8,
+   "dur": 4.8,
+   "els": [
+    {
+     "s": "Queen · octubre de 1975",
+     "f": "type",
+     "size": 52,
+     "y": 640
+    },
+    {
+     "s": "BOHEMIAN",
+     "f": "anton",
+     "size": 170,
+     "y": 800,
+     "slam": true,
+     "d": 0.4
+    },
+    {
+     "s": "RHAPSODY",
+     "f": "anton",
+     "size": 170,
+     "y": 970,
+     "slam": true,
+     "c": "red",
+     "d": 0.7,
+     "bar": 700
+    },
+    {
+     "s": "duraba 5:55: «demasiado larga» para la radio",
+     "f": "oswb",
+     "size": 40,
+     "y": 1140,
+     "d": 1.2
+    }
+   ]
+  },
+  {
+   "t0": 8.6,
+   "dur": 4.6,
+   "els": [
+    {
+     "s": "Pero un DJ de Londres,",
+     "f": "type",
+     "size": 52,
+     "y": 640
+    },
+    {
+     "s": "KENNY",
+     "f": "anton",
+     "size": 180,
+     "y": 800,
+     "slam": true,
+     "d": 0.4
+    },
+    {
+     "s": "EVERETT",
+     "f": "anton",
+     "size": 180,
+     "y": 980,
+     "slam": true,
+     "c": "red",
+     "d": 0.7
+    },
+    {
+     "s": "de Capital Radio, se enamoró del tema",
+     "f": "oswb",
+     "size": 42,
+     "y": 1150,
+     "d": 1.2
+    }
+   ]
+  },
+  {
+   "t0": 13.2,
+   "dur": 4.8,
+   "els": [
+    {
+     "s": "La pasó al aire",
+     "f": "type",
+     "size": 54,
+     "y": 650
+    },
+    {
+     "s": "14 VECES",
+     "f": "anton",
+     "size": 200,
+     "y": 850,
+     "slam": true,
+     "c": "red",
+     "d": 0.4,
+     "bar": 720
+    },
+    {
+     "s": "en solo dos días",
+     "f": "oswb",
+     "size": 50,
+     "y": 1060,
+     "d": 1.0
+    },
+    {
+     "s": "¡y todavía no había salido! la tenía en una cinta",
+     "f": "type",
+     "size": 34,
+     "y": 1140,
+     "c": "dim",
+     "d": 1.5
+    }
+   ]
+  },
+  {
+   "t0": 18.0,
+   "dur": 5.0,
+   "els": [
+    {
+     "s": "Resultado en el Reino Unido:",
+     "f": "type",
+     "size": 48,
+     "y": 640
+    },
+    {
+     "s": "9 SEMANAS",
+     "f": "anton",
+     "size": 180,
+     "y": 820,
+     "slam": true,
+     "d": 0.4
+    },
+    {
+     "s": "EN EL #1",
+     "f": "anton",
+     "size": 170,
+     "y": 990,
+     "slam": true,
+     "c": "red",
+     "d": 0.7
+    },
+    {
+     "s": "y en 1991 volvió a llegar al #1",
+     "f": "oswb",
+     "size": 44,
+     "y": 1150,
+     "d": 1.2
+    }
+   ]
+  },
+  {
+   "t0": 23.0,
+   "dur": 5.2,
+   "els": [
+    {
+     "s": "La «demasiado larga» ganó",
+     "f": "type",
+     "size": 50,
+     "y": 680
+    },
+    {
+     "s": "¿LO SABÍAS?",
+     "f": "anton",
+     "size": 170,
+     "y": 880,
+     "slam": true,
+     "c": "red",
+     "d": 0.4
+    },
+    {
+     "s": "Contame abajo",
+     "f": "type",
+     "size": 54,
+     "y": 1070,
+     "d": 1.1
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,217 @@
+{
+ "tema": "Top: 3 bandas del metal canadiense (orden cronológico): Anvil (Toronto, 1978, al principio se llamaba Lips; amigos de secundaria Lips Kudlow y Robb Reiner; «Metal on Metal» 1982; documental «Anvil! The Story of Anvil» 2008, de Sacha Gervasi, ex plomo de la banda), Voivod (Jonquière, Quebec, 1982; debut «War and Pain» 1984 en Metal Blade; el baterista Away dibuja sus tapas), Annihilator (Ottawa, Jeff Waters; debut «Alice in Hell» 1989; la banda de metal canadiense que más vendió, sobre todo afuera)",
+ "fuente": "Fuentes: The Canadian Encyclopedia («Heavy Metal») · Exclaim! (2023) · Wikipedia (Anvil; Annihilator)",
+ "url_fuente": "https://thecanadianencyclopedia.ca/en/article/heavy-metal-emc",
+ "seed": 1243,
+ "bpm": 150,
+ "tono": 40,
+ "footer_y": 1360,
+ "escenas": [
+  {
+   "t0": 0,
+   "dur": 3.8,
+   "els": [
+    {
+     "s": "3 BANDAS",
+     "f": "anton",
+     "size": 190,
+     "y": 660,
+     "slam": true
+    },
+    {
+     "s": "DEL METAL CANADIENSE",
+     "f": "anton",
+     "size": 104,
+     "y": 840,
+     "slam": true,
+     "c": "red",
+     "d": 0.35
+    },
+    {
+     "s": "QUE TENÉS QUE CONOCER",
+     "f": "anton",
+     "size": 96,
+     "y": 980,
+     "slam": true,
+     "d": 0.6
+    },
+    {
+     "s": "de Toronto a Quebec",
+     "f": "type",
+     "size": 44,
+     "y": 1130,
+     "d": 1.2
+    }
+   ]
+  },
+  {
+   "t0": 3.8,
+   "dur": 6.8,
+   "els": [
+    {
+     "s": "#1 · Toronto, 1978",
+     "f": "type",
+     "size": 50,
+     "y": 640
+    },
+    {
+     "s": "ANVIL",
+     "f": "anton",
+     "size": 210,
+     "y": 800,
+     "slam": true,
+     "c": "red",
+     "d": 0.35,
+     "bar": 480
+    },
+    {
+     "s": "al principio se llamaba «Lips»",
+     "f": "oswb",
+     "size": 44,
+     "y": 1030,
+     "d": 1.0
+    },
+    {
+     "s": "«Metal on Metal» (1982)",
+     "f": "oswb",
+     "size": 42,
+     "y": 1105,
+     "d": 1.4
+    },
+    {
+     "s": "en 2008 un ex plomo les hizo un documental",
+     "f": "type",
+     "size": 34,
+     "y": 1185,
+     "c": "dim",
+     "d": 2.0
+    }
+   ]
+  },
+  {
+   "t0": 10.6,
+   "dur": 6.6,
+   "els": [
+    {
+     "s": "#2 · Jonquière, Quebec, 1982",
+     "f": "type",
+     "size": 46,
+     "y": 640
+    },
+    {
+     "s": "VOIVOD",
+     "f": "anton",
+     "size": 210,
+     "y": 800,
+     "slam": true,
+     "c": "red",
+     "d": 0.35,
+     "bar": 560
+    },
+    {
+     "s": "debut: «War and Pain» (1984)",
+     "f": "oswb",
+     "size": 44,
+     "y": 1030,
+     "d": 1.0
+    },
+    {
+     "s": "su baterista, Away, dibuja las tapas",
+     "f": "oswb",
+     "size": 40,
+     "y": 1105,
+     "d": 1.4
+    },
+    {
+     "s": "empezaron como un thrash caótico",
+     "f": "type",
+     "size": 34,
+     "y": 1185,
+     "c": "dim",
+     "d": 2.0
+    }
+   ]
+  },
+  {
+   "t0": 17.2,
+   "dur": 6.6,
+   "els": [
+    {
+     "s": "#3 · Ottawa",
+     "f": "type",
+     "size": 50,
+     "y": 640
+    },
+    {
+     "s": "ANNIHILATOR",
+     "f": "anton",
+     "size": 150,
+     "y": 800,
+     "slam": true,
+     "c": "red",
+     "d": 0.35,
+     "bar": 760
+    },
+    {
+     "s": "la banda del guitarrista Jeff Waters",
+     "f": "oswb",
+     "size": 42,
+     "y": 1000,
+     "d": 1.0
+    },
+    {
+     "s": "debut: «Alice in Hell» (1989)",
+     "f": "oswb",
+     "size": 42,
+     "y": 1075,
+     "d": 1.4
+    },
+    {
+     "s": "la banda de metal de Canadá que más discos vendió",
+     "f": "type",
+     "size": 32,
+     "y": 1160,
+     "c": "dim",
+     "d": 2.0
+    }
+   ]
+  },
+  {
+   "t0": 23.8,
+   "dur": 5.4,
+   "els": [
+    {
+     "s": "Orden cronológico, no ranking",
+     "f": "type",
+     "size": 46,
+     "y": 640,
+     "c": "dim"
+    },
+    {
+     "s": "¿CUÁL",
+     "f": "anton",
+     "size": 180,
+     "y": 790,
+     "slam": true,
+     "d": 0.3
+    },
+    {
+     "s": "AGREGARÍAS?",
+     "f": "anton",
+     "size": 160,
+     "y": 980,
+     "slam": true,
+     "c": "red",
+     "d": 0.6
+    },
+    {
+     "s": "Contame abajo",
+     "f": "type",
+     "size": 52,
+     "y": 1170,
+     "d": 1.4
+    }
+   ]
+  }
+ ]
+}
