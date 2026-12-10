@@ -1,0 +1,36 @@
+{
+ "tema": "El Tri (México): la banda de Alex Lora nació como Three Souls in My Mind (Ciudad de México, 1968) y tocó con ese nombre en Avándaro (1971); los fans del barrio le decían «El Tri» por el «Three»; tras una disputa legal, el baterista fundador Carlos Hauptvogel se quedó con el nombre original y Lora adoptó el apodo de los fans.",
+ "fuente": "Fuente: Excélsior, «La verdadera historia de por qué la banda de Alex Lora se llama El Tri» (2026)",
+ "url_fuente": "https://www.excelsior.com.mx/espectaculos/tri-por-que-llama-banda-alex-lora",
+ "seed": 210,
+ "bpm": 132,
+ "tono": 43,
+ "escenas": [
+  {"t0": 0.0, "dur": 3.0, "els": [
+    {"s": "DATO", "f": "anton", "size": 190, "y": 820, "slam": true},
+    {"s": "ROCKERO", "f": "anton", "size": 190, "y": 1020, "c": "red", "slam": true, "d": 0.35}
+  ]},
+  {"t0": 3.0, "dur": 3.6, "els": [
+    {"s": "Ciudad de México, 1968:", "f": "type", "size": 50, "y": 640},
+    {"s": "EL TRI", "f": "anton", "size": 190, "y": 830, "slam": true, "bar": 600, "d": 0.6},
+    {"s": "no nació con ese nombre", "f": "oswb", "size": 52, "y": 1030, "c": "dim", "d": 1.2}
+  ]},
+  {"t0": 6.6, "dur": 3.8, "els": [
+    {"s": "La banda de Alex Lora se llamaba", "f": "type", "size": 44, "y": 640},
+    {"s": "THREE SOULS", "f": "anton", "size": 150, "y": 820, "c": "red", "slam": true, "d": 0.6},
+    {"s": "IN MY MIND", "f": "anton", "size": 150, "y": 980, "c": "red", "slam": true, "d": 0.9},
+    {"s": "y así tocó en Avándaro (1971)", "f": "oswb", "size": 50, "y": 1120, "d": 1.4}
+  ]},
+  {"t0": 10.4, "dur": 3.8, "els": [
+    {"s": "Por el «Three», los fans del barrio", "f": "type", "size": 44, "y": 640},
+    {"s": "LE DECÍAN", "f": "anton", "size": 150, "y": 810, "slam": true, "d": 0.6},
+    {"s": "EL TRI", "f": "anton", "size": 170, "y": 990, "c": "red", "slam": true, "d": 0.9}
+  ]},
+  {"t0": 14.2, "dur": 3.8, "els": [
+    {"s": "Tras pelear por el nombre original,", "f": "type", "size": 44, "y": 640},
+    {"s": "LORA SE QUEDÓ", "f": "anton", "size": 130, "y": 820, "slam": true, "d": 0.6},
+    {"s": "CON EL APODO", "f": "anton", "size": 130, "y": 980, "c": "red", "slam": true, "d": 0.9},
+    {"s": "que le pusieron los fans", "f": "oswb", "size": 50, "y": 1120, "d": 1.4}
+  ]}
+ ]
+}
