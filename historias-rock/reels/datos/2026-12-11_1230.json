@@ -1,0 +1,221 @@
+{
+ "tema": "Los Ramones no eran hermanos: formados en Forest Hills, Queens (1974); Dee Dee (Douglas Colvin) fue el primero en adoptar «Ramone», inspirado en «Paul Ramon», el seudónimo de Paul McCartney en la época de los Silver Beetles; los demás lo copiaron (John Cummings, Jeffrey Hyman, Thomas Erdelyi); debut en CBGB el 16/8/1974",
+ "fuente": "Fuentes: Wikipedia (Ramones) · Far Out Magazine",
+ "url_fuente": "https://en.wikipedia.org/wiki/Ramones",
+ "seed": 1271,
+ "bpm": 160,
+ "tono": 41,
+ "footer_y": 1360,
+ "escenas": [
+  {
+   "t0": 0.0,
+   "dur": 3.4,
+   "els": [
+    {
+     "s": "¿LOS RAMONES",
+     "f": "anton",
+     "size": 150,
+     "y": 700,
+     "slam": true
+    },
+    {
+     "s": "ERAN",
+     "f": "anton",
+     "size": 150,
+     "y": 870,
+     "slam": true,
+     "d": 0.3
+    },
+    {
+     "s": "HERMANOS?",
+     "f": "anton",
+     "size": 170,
+     "y": 1050,
+     "slam": true,
+     "c": "red",
+     "d": 0.6
+    }
+   ]
+  },
+  {
+   "t0": 3.4,
+   "dur": 4.6,
+   "els": [
+    {
+     "s": "Forest Hills, Queens, 1974",
+     "f": "type",
+     "size": 52,
+     "y": 680
+    },
+    {
+     "s": "NI PRIMOS",
+     "f": "anton",
+     "size": 180,
+     "y": 850,
+     "slam": true,
+     "c": "red",
+     "d": 0.4,
+     "bar": 640
+    },
+    {
+     "s": "ninguno se apellidaba Ramone",
+     "f": "oswb",
+     "size": 56,
+     "y": 1040,
+     "d": 1.0
+    }
+   ]
+  },
+  {
+   "t0": 8.0,
+   "dur": 5.0,
+   "els": [
+    {
+     "s": "Eran",
+     "f": "type",
+     "size": 54,
+     "y": 620
+    },
+    {
+     "s": "JOHN CUMMINGS",
+     "f": "anton",
+     "size": 100,
+     "y": 740,
+     "slam": true,
+     "d": 0.3
+    },
+    {
+     "s": "JEFFREY HYMAN",
+     "f": "anton",
+     "size": 100,
+     "y": 860,
+     "slam": true,
+     "d": 0.6
+    },
+    {
+     "s": "DOUGLAS COLVIN",
+     "f": "anton",
+     "size": 100,
+     "y": 980,
+     "slam": true,
+     "d": 0.9
+    },
+    {
+     "s": "THOMAS ERDELYI",
+     "f": "anton",
+     "size": 100,
+     "y": 1100,
+     "slam": true,
+     "d": 1.2
+    }
+   ]
+  },
+  {
+   "t0": 13.0,
+   "dur": 5.0,
+   "els": [
+    {
+     "s": "El apellido lo sacaron de",
+     "f": "type",
+     "size": 52,
+     "y": 660
+    },
+    {
+     "s": "PAUL McCARTNEY",
+     "f": "anton",
+     "size": 130,
+     "y": 830,
+     "slam": true,
+     "c": "red",
+     "d": 0.4
+    },
+    {
+     "s": "en la época de los Silver Beetles",
+     "f": "oswb",
+     "size": 50,
+     "y": 1000,
+     "d": 1.0
+    },
+    {
+     "s": "usaba el nombre «Paul Ramon»",
+     "f": "oswb",
+     "size": 50,
+     "y": 1080,
+     "d": 1.4
+    }
+   ]
+  },
+  {
+   "t0": 18.0,
+   "dur": 4.8,
+   "els": [
+    {
+     "s": "Douglas fue el primero en copiarlo:",
+     "f": "type",
+     "size": 46,
+     "y": 660
+    },
+    {
+     "s": "DEE DEE",
+     "f": "anton",
+     "size": 190,
+     "y": 840,
+     "slam": true,
+     "d": 0.4
+    },
+    {
+     "s": "RAMONE",
+     "f": "anton",
+     "size": 190,
+     "y": 1030,
+     "slam": true,
+     "c": "red",
+     "d": 0.7,
+     "bar": 600
+    },
+    {
+     "s": "y los demás lo siguieron",
+     "f": "oswb",
+     "size": 52,
+     "y": 1250,
+     "d": 1.4
+    }
+   ]
+  },
+  {
+   "t0": 22.8,
+   "dur": 5.2,
+   "els": [
+    {
+     "s": "Así nació la familia más famosa",
+     "f": "oswb",
+     "size": 54,
+     "y": 640
+    },
+    {
+     "s": "DEL PUNK",
+     "f": "anton",
+     "size": 190,
+     "y": 820,
+     "slam": true,
+     "c": "red",
+     "d": 0.4
+    },
+    {
+     "s": "debut en CBGB: 16 de agosto de 1974",
+     "f": "type",
+     "size": 42,
+     "y": 1000,
+     "d": 1.0
+    },
+    {
+     "s": "¿Lo sabías? Contame abajo",
+     "f": "type",
+     "size": 50,
+     "y": 1150,
+     "d": 1.7
+    }
+   ]
+  }
+ ]
+}
