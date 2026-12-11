@@ -1,0 +1,167 @@
+{
+ "tema": "U2 (Dublín, 1976) primero se llamó Feedback (una de las pocas palabras técnicas que conocían) y en 1977 The Hype; en marzo de 1978 eligieron «U2» de una lista de seis nombres que les pasó Steve Averill (The Radiators from Space): fue el que menos les disgustaba.",
+ "fuente": "Fuente: American Songwriter, «Behind the Band Name: U2» (2022); Wikipedia (U2)",
+ "url_fuente": "https://americansongwriter.com/behind-the-band-name-u2/",
+ "seed": 211,
+ "bpm": 138,
+ "tono": 42,
+ "escenas": [
+  {
+   "t0": 0.0,
+   "dur": 3.0,
+   "els": [
+    {
+     "s": "¿SABÍAS",
+     "f": "anton",
+     "size": 190,
+     "y": 820,
+     "slam": true
+    },
+    {
+     "s": "QUE...?",
+     "f": "anton",
+     "size": 190,
+     "y": 1020,
+     "c": "red",
+     "slam": true,
+     "d": 0.35
+    }
+   ]
+  },
+  {
+   "t0": 3.0,
+   "dur": 3.6,
+   "els": [
+    {
+     "s": "Dublín, 1976. Antes de ser",
+     "f": "type",
+     "size": 50,
+     "y": 640
+    },
+    {
+     "s": "U2",
+     "f": "anton",
+     "size": 190,
+     "y": 830,
+     "slam": true,
+     "bar": 600,
+     "d": 0.6
+    },
+    {
+     "s": "tuvieron otros dos nombres",
+     "f": "oswb",
+     "size": 50,
+     "y": 1020,
+     "c": "dim",
+     "d": 1.2
+    }
+   ]
+  },
+  {
+   "t0": 6.6,
+   "dur": 3.8,
+   "els": [
+    {
+     "s": "Primero se llamaron",
+     "f": "type",
+     "size": 52,
+     "y": 640
+    },
+    {
+     "s": "FEEDBACK",
+     "f": "anton",
+     "size": 180,
+     "y": 830,
+     "c": "red",
+     "slam": true,
+     "d": 0.6
+    },
+    {
+     "s": "una de las pocas palabras técnicas",
+     "f": "oswb",
+     "size": 48,
+     "y": 1010,
+     "d": 1.2
+    },
+    {
+     "s": "que conocían",
+     "f": "oswb",
+     "size": 48,
+     "y": 1075,
+     "d": 1.4
+    }
+   ]
+  },
+  {
+   "t0": 10.4,
+   "dur": 3.6,
+   "els": [
+    {
+     "s": "En 1977 pasaron a ser",
+     "f": "type",
+     "size": 52,
+     "y": 640
+    },
+    {
+     "s": "THE HYPE",
+     "f": "anton",
+     "size": 180,
+     "y": 830,
+     "slam": true,
+     "d": 0.6
+    },
+    {
+     "s": "(después admitieron que era poco original)",
+     "f": "oswb",
+     "size": 42,
+     "y": 1020,
+     "c": "dim",
+     "d": 1.2
+    }
+   ]
+  },
+  {
+   "t0": 14.0,
+   "dur": 4.0,
+   "els": [
+    {
+     "s": "Marzo 1978. De 6 nombres",
+     "f": "type",
+     "size": 46,
+     "y": 620
+    },
+    {
+     "s": "que les propuso Steve Averill,",
+     "f": "type",
+     "size": 46,
+     "y": 685,
+     "d": 0.3
+    },
+    {
+     "s": "U2 FUE EL QUE",
+     "f": "anton",
+     "size": 130,
+     "y": 840,
+     "slam": true,
+     "d": 0.8
+    },
+    {
+     "s": "MENOS ODIABAN",
+     "f": "anton",
+     "size": 130,
+     "y": 990,
+     "c": "red",
+     "slam": true,
+     "d": 1.1
+    },
+    {
+     "s": "y se quedaron con ese",
+     "f": "oswb",
+     "size": 52,
+     "y": 1130,
+     "d": 1.6
+    }
+   ]
+  }
+ ]
+}
