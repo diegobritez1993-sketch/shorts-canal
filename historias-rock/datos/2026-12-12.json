@@ -1,0 +1,36 @@
+{
+ "tema": "Pantera (Arlington, Texas) empezó como banda glam: entre 1983 y 1988 sacó 4 discos por su propio sello (Metal Magic Records) y los vendía ella misma; los tres primeros los cantó Terry Glaze y en «Power Metal» (1988) ya estaba Phil Anselmo; recién en 1990 llegó «Cowboys from Hell».",
+ "fuente": "Fuente: American Songwriter, «Ever Listen to Pantera's Glam Albums?»; Louder, «Metal Detector: Pantera»",
+ "url_fuente": "https://americansongwriter.com/ever-listen-to-panteras-glam-albums-despite-the-unintentional-humor-they-have-their-moments",
+ "seed": 1212,
+ "bpm": 152,
+ "tono": 40,
+ "escenas": [
+  {"t0": 0.0, "dur": 3.0, "els": [
+    {"s": "POCOS", "f": "anton", "size": 190, "y": 820, "slam": true},
+    {"s": "LO SABEN", "f": "anton", "size": 190, "y": 1020, "c": "red", "slam": true, "d": 0.35}
+  ]},
+  {"t0": 3.0, "dur": 3.6, "els": [
+    {"s": "Arlington, Texas. Antes del groove,", "f": "type", "size": 46, "y": 640},
+    {"s": "PANTERA", "f": "anton", "size": 190, "y": 830, "slam": true, "bar": 600, "d": 0.6},
+    {"s": "era una banda glam", "f": "oswb", "size": 56, "y": 1045, "c": "red", "d": 1.2}
+  ]},
+  {"t0": 6.6, "dur": 3.8, "els": [
+    {"s": "Entre 1983 y 1988 sacaron", "f": "type", "size": 50, "y": 640},
+    {"s": "4 DISCOS", "f": "anton", "size": 180, "y": 830, "c": "red", "slam": true, "d": 0.6},
+    {"s": "en su propio sello", "f": "oswb", "size": 50, "y": 1010, "d": 1.2},
+    {"s": "y los vendían ellos mismos", "f": "oswb", "size": 50, "y": 1075, "d": 1.4}
+  ]},
+  {"t0": 10.4, "dur": 3.6, "els": [
+    {"s": "Los tres primeros los cantó", "f": "type", "size": 50, "y": 640},
+    {"s": "TERRY GLAZE", "f": "anton", "size": 150, "y": 830, "slam": true, "d": 0.6},
+    {"s": "Phil Anselmo llegó para «Power Metal» (1988)", "f": "oswb", "size": 42, "y": 1020, "c": "dim", "d": 1.2}
+  ]},
+  {"t0": 14.0, "dur": 4.0, "els": [
+    {"s": "Recién en 1990 salió", "f": "type", "size": 50, "y": 640},
+    {"s": "COWBOYS", "f": "anton", "size": 160, "y": 820, "slam": true, "d": 0.6},
+    {"s": "FROM HELL", "f": "anton", "size": 160, "y": 990, "c": "red", "slam": true, "d": 0.9},
+    {"s": "y nació el Pantera que conocés", "f": "oswb", "size": 50, "y": 1140, "d": 1.5}
+  ]}
+ ]
+}
