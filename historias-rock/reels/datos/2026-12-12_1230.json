@@ -1,0 +1,222 @@
+{
+ "tema": "Dee Snider (Twisted Sister) declaró ante una comisión del Senado de EE.UU. el 19/9/1985 contra la PMRC de Tipper Gore, junto a Frank Zappa y John Denver; «We're Not Gonna Take It» estaba en la lista «Filthy Fifteen» (violencia); llegó con jeans ajustados, botas de víbora y delineado; dijo que «Under the Blade» trataba de la operación de garganta de su guitarrista; resultado: acuerdo PMRC-RIAA por el sticker «Parental Advisory»",
+ "fuente": "Fuentes: Ultimate Classic Rock · Louder",
+ "url_fuente": "https://ultimateclassicrock.com/rockers-testify-pmrc/",
+ "seed": 1281,
+ "bpm": 150,
+ "tono": 42,
+ "footer_y": 1360,
+ "escenas": [
+  {
+   "t0": 0.0,
+   "dur": 3.4,
+   "els": [
+    {
+     "s": "¿UN METALERO",
+     "f": "anton",
+     "size": 150,
+     "y": 700,
+     "slam": true
+    },
+    {
+     "s": "DECLARANDO",
+     "f": "anton",
+     "size": 150,
+     "y": 870,
+     "slam": true,
+     "d": 0.3
+    },
+    {
+     "s": "EN EL SENADO?",
+     "f": "anton",
+     "size": 150,
+     "y": 1050,
+     "slam": true,
+     "c": "red",
+     "d": 0.6
+    }
+   ]
+  },
+  {
+   "t0": 3.4,
+   "dur": 4.8,
+   "els": [
+    {
+     "s": "Washington, 19 de septiembre de 1985",
+     "f": "type",
+     "size": 44,
+     "y": 660
+    },
+    {
+     "s": "DEE SNIDER",
+     "f": "anton",
+     "size": 170,
+     "y": 840,
+     "slam": true,
+     "c": "red",
+     "d": 0.4,
+     "bar": 700
+    },
+    {
+     "s": "el cantante de Twisted Sister",
+     "f": "oswb",
+     "size": 52,
+     "y": 1030,
+     "d": 1.0
+    },
+    {
+     "s": "junto a Frank Zappa y John Denver",
+     "f": "oswb",
+     "size": 46,
+     "y": 1110,
+     "d": 1.4
+    }
+   ]
+  },
+  {
+   "t0": 8.2,
+   "dur": 5.0,
+   "els": [
+    {
+     "s": "La PMRC de Tipper Gore hizo una lista:",
+     "f": "type",
+     "size": 42,
+     "y": 640
+    },
+    {
+     "s": "FILTHY",
+     "f": "anton",
+     "size": 170,
+     "y": 810,
+     "slam": true,
+     "d": 0.4
+    },
+    {
+     "s": "FIFTEEN",
+     "f": "anton",
+     "size": 170,
+     "y": 990,
+     "slam": true,
+     "c": "red",
+     "d": 0.7
+    },
+    {
+     "s": "«We're Not Gonna Take It», por «violencia»",
+     "f": "oswb",
+     "size": 40,
+     "y": 1170,
+     "d": 1.3
+    }
+   ]
+  },
+  {
+   "t0": 13.2,
+   "dur": 5.0,
+   "els": [
+    {
+     "s": "Jeans, botas de víbora y delineado",
+     "f": "type",
+     "size": 44,
+     "y": 640
+    },
+    {
+     "s": "LO ACUSABAN",
+     "f": "anton",
+     "size": 140,
+     "y": 800,
+     "slam": true,
+     "d": 0.4
+    },
+    {
+     "s": "POR UN TEMA",
+     "f": "anton",
+     "size": 140,
+     "y": 950,
+     "slam": true,
+     "c": "red",
+     "d": 0.7
+    },
+    {
+     "s": "«Under the Blade»: decían que era sadomasoquista",
+     "f": "oswb",
+     "size": 36,
+     "y": 1110,
+     "d": 1.3
+    }
+   ]
+  },
+  {
+   "t0": 18.2,
+   "dur": 4.8,
+   "els": [
+    {
+     "s": "Su respuesta: hablaba de",
+     "f": "type",
+     "size": 50,
+     "y": 640
+    },
+    {
+     "s": "UNA CIRUGÍA",
+     "f": "anton",
+     "size": 150,
+     "y": 800,
+     "slam": true,
+     "d": 0.4
+    },
+    {
+     "s": "DE GARGANTA",
+     "f": "anton",
+     "size": 150,
+     "y": 960,
+     "slam": true,
+     "c": "red",
+     "d": 0.7,
+     "bar": 760
+    },
+    {
+     "s": "la de su guitarrista",
+     "f": "oswb",
+     "size": 52,
+     "y": 1150,
+     "d": 1.3
+    }
+   ]
+  },
+  {
+   "t0": 23.0,
+   "dur": 5.2,
+   "els": [
+    {
+     "s": "El acuerdo final con las discográficas:",
+     "f": "oswb",
+     "size": 44,
+     "y": 640
+    },
+    {
+     "s": "PARENTAL",
+     "f": "anton",
+     "size": 170,
+     "y": 800,
+     "slam": true,
+     "d": 0.4
+    },
+    {
+     "s": "ADVISORY",
+     "f": "anton",
+     "size": 170,
+     "y": 980,
+     "slam": true,
+     "c": "red",
+     "d": 0.7
+    },
+    {
+     "s": "¿Lo sabías? Contame abajo",
+     "f": "type",
+     "size": 50,
+     "y": 1160,
+     "d": 1.5
+    }
+   ]
+  }
+ ]
+}

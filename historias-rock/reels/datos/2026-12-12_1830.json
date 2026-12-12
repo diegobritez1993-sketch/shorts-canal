@@ -1,0 +1,217 @@
+{
+ "tema": "Top: 3 bandas del rock/metal suizo (por año de inicio): Krokus (Solothurn, 1975, Chris von Rohr y Tommy Kiefer; nombre por un campo de flores crocus visto desde un tren; «Headhunter» 1983, oro en EE.UU., #25 Billboard 200, coros de Rob Halford en «Ready to Burn»), Celtic Frost (Zúrich, junio 1984, Thomas Gabriel Fischer y Martin Eric Ain, tras Hellhammer; «Morbid Tales» 1984; tapa de «To Mega Therion» 1985 de H.R. Giger), Gotthard (Lugano, Steve Lee y Leo Leoni; nombre por el macizo de San Gotardo; debut «Gotthard» 9/3/1992 producido por Chris von Rohr de Krokus, platino en Suiza)",
+ "fuente": "Fuentes: Wikipedia (Krokus; Celtic Frost; Gotthard)",
+ "url_fuente": "https://en.wikipedia.org/wiki/Krokus_(band)",
+ "seed": 1282,
+ "bpm": 158,
+ "tono": 40,
+ "footer_y": 1360,
+ "escenas": [
+  {
+   "t0": 0.0,
+   "dur": 3.8,
+   "els": [
+    {
+     "s": "3 BANDAS",
+     "f": "anton",
+     "size": 190,
+     "y": 660,
+     "slam": true
+    },
+    {
+     "s": "DEL ROCK SUIZO",
+     "f": "anton",
+     "size": 120,
+     "y": 840,
+     "slam": true,
+     "c": "red",
+     "d": 0.35
+    },
+    {
+     "s": "PARA EMPEZAR",
+     "f": "anton",
+     "size": 110,
+     "y": 980,
+     "slam": true,
+     "d": 0.6
+    },
+    {
+     "s": "de los Alpes al mundo",
+     "f": "type",
+     "size": 44,
+     "y": 1130,
+     "d": 1.2
+    }
+   ]
+  },
+  {
+   "t0": 3.8,
+   "dur": 6.8,
+   "els": [
+    {
+     "s": "#1 · Solothurn, 1975",
+     "f": "type",
+     "size": 50,
+     "y": 640
+    },
+    {
+     "s": "KROKUS",
+     "f": "anton",
+     "size": 200,
+     "y": 800,
+     "slam": true,
+     "c": "red",
+     "d": 0.35,
+     "bar": 600
+    },
+    {
+     "s": "nombre: un campo de flores visto desde un tren",
+     "f": "oswb",
+     "size": 36,
+     "y": 1030,
+     "d": 1.0
+    },
+    {
+     "s": "«Headhunter» (1983): disco de oro en EE.UU.",
+     "f": "oswb",
+     "size": 38,
+     "y": 1105,
+     "d": 1.4
+    },
+    {
+     "s": "con coros de Rob Halford en un tema",
+     "f": "type",
+     "size": 34,
+     "y": 1185,
+     "c": "dim",
+     "d": 2.0
+    }
+   ]
+  },
+  {
+   "t0": 10.6,
+   "dur": 6.6,
+   "els": [
+    {
+     "s": "#2 · Zúrich, 1984",
+     "f": "type",
+     "size": 50,
+     "y": 640
+    },
+    {
+     "s": "CELTIC FROST",
+     "f": "anton",
+     "size": 140,
+     "y": 800,
+     "slam": true,
+     "c": "red",
+     "d": 0.35,
+     "bar": 780
+    },
+    {
+     "s": "nació de las cenizas de Hellhammer",
+     "f": "oswb",
+     "size": 42,
+     "y": 1010,
+     "d": 1.0
+    },
+    {
+     "s": "debut: «Morbid Tales» (1984)",
+     "f": "oswb",
+     "size": 42,
+     "y": 1085,
+     "d": 1.4
+    },
+    {
+     "s": "una tapa suya la pintó H.R. Giger",
+     "f": "type",
+     "size": 34,
+     "y": 1165,
+     "c": "dim",
+     "d": 2.0
+    }
+   ]
+  },
+  {
+   "t0": 17.2,
+   "dur": 6.6,
+   "els": [
+    {
+     "s": "#3 · Lugano, Ticino",
+     "f": "type",
+     "size": 50,
+     "y": 640
+    },
+    {
+     "s": "GOTTHARD",
+     "f": "anton",
+     "size": 190,
+     "y": 800,
+     "slam": true,
+     "c": "red",
+     "d": 0.35,
+     "bar": 680
+    },
+    {
+     "s": "nombre: el macizo de San Gotardo",
+     "f": "oswb",
+     "size": 42,
+     "y": 1030,
+     "d": 1.0
+    },
+    {
+     "s": "debut: «Gotthard» (1992), platino",
+     "f": "oswb",
+     "size": 42,
+     "y": 1105,
+     "d": 1.4
+    },
+    {
+     "s": "lo produjo Chris von Rohr, de Krokus",
+     "f": "type",
+     "size": 34,
+     "y": 1185,
+     "c": "dim",
+     "d": 2.0
+    }
+   ]
+  },
+  {
+   "t0": 23.8,
+   "dur": 5.4,
+   "els": [
+    {
+     "s": "Por año de inicio, no ranking",
+     "f": "type",
+     "size": 46,
+     "y": 640,
+     "c": "dim"
+    },
+    {
+     "s": "¿CUÁL",
+     "f": "anton",
+     "size": 180,
+     "y": 790,
+     "slam": true,
+     "d": 0.3
+    },
+    {
+     "s": "AGREGARÍAS?",
+     "f": "anton",
+     "size": 160,
+     "y": 980,
+     "slam": true,
+     "c": "red",
+     "d": 0.6
+    },
+    {
+     "s": "Contame abajo",
+     "f": "type",
+     "size": 52,
+     "y": 1170,
+     "d": 1.4
+    }
+   ]
+  }
+ ]
+}
