@@ -1,0 +1,222 @@
+{
+ "tema": "The Kinks, «You Really Got Me» (Ray Davies; salió el 4/8/1964 en Pye): Dave Davies, frustrado con el sonido, cortó el cono del parlante de su amplificador chico Elpico («little green») con una hojita de afeitar Gillette (él dice que tenía 16); ese sonido rasgado quedó en el tema; #1 en Reino Unido (2 semanas) y #7 Billboard Hot 100; la crítica lo señala como molde del hard rock y el heavy metal",
+ "fuente": "Fuentes: Guitar Player · Wikipedia («You Really Got Me»)",
+ "url_fuente": "https://www.guitarplayer.com/guitarists/dave-davies-on-the-speaker-slashing-skills-that-thrilled-townshend-beck-page",
+ "seed": 1283,
+ "bpm": 146,
+ "tono": 43,
+ "footer_y": 1360,
+ "escenas": [
+  {
+   "t0": 0.0,
+   "dur": 3.4,
+   "els": [
+    {
+     "s": "¿UNA HOJITA",
+     "f": "anton",
+     "size": 150,
+     "y": 700,
+     "slam": true
+    },
+    {
+     "s": "DE AFEITAR",
+     "f": "anton",
+     "size": 150,
+     "y": 870,
+     "slam": true,
+     "d": 0.3
+    },
+    {
+     "s": "CREÓ UN SONIDO?",
+     "f": "anton",
+     "size": 130,
+     "y": 1040,
+     "slam": true,
+     "c": "red",
+     "d": 0.6
+    }
+   ]
+  },
+  {
+   "t0": 3.4,
+   "dur": 4.8,
+   "els": [
+    {
+     "s": "Londres, 1964",
+     "f": "type",
+     "size": 50,
+     "y": 660
+    },
+    {
+     "s": "THE KINKS",
+     "f": "anton",
+     "size": 180,
+     "y": 840,
+     "slam": true,
+     "c": "red",
+     "d": 0.4,
+     "bar": 760
+    },
+    {
+     "s": "el guitarrista: Dave Davies",
+     "f": "oswb",
+     "size": 50,
+     "y": 1030,
+     "d": 1.0
+    },
+    {
+     "s": "tenía 16 años, según él",
+     "f": "oswb",
+     "size": 46,
+     "y": 1110,
+     "d": 1.4
+    }
+   ]
+  },
+  {
+   "t0": 8.2,
+   "dur": 5.0,
+   "els": [
+    {
+     "s": "Odiaba el sonido limpio de su equipo:",
+     "f": "type",
+     "size": 40,
+     "y": 640
+    },
+    {
+     "s": "UN AMPLI",
+     "f": "anton",
+     "size": 170,
+     "y": 810,
+     "slam": true,
+     "d": 0.4
+    },
+    {
+     "s": "CHIQUITO",
+     "f": "anton",
+     "size": 170,
+     "y": 990,
+     "slam": true,
+     "c": "red",
+     "d": 0.7
+    },
+    {
+     "s": "un Elpico verde, «little green»",
+     "f": "oswb",
+     "size": 44,
+     "y": 1170,
+     "d": 1.3
+    }
+   ]
+  },
+  {
+   "t0": 13.2,
+   "dur": 5.0,
+   "els": [
+    {
+     "s": "Agarró una Gillette y...",
+     "f": "type",
+     "size": 48,
+     "y": 640
+    },
+    {
+     "s": "TAJEÓ",
+     "f": "anton",
+     "size": 180,
+     "y": 810,
+     "slam": true,
+     "d": 0.4
+    },
+    {
+     "s": "EL PARLANTE",
+     "f": "anton",
+     "size": 160,
+     "y": 990,
+     "slam": true,
+     "c": "red",
+     "d": 0.7,
+     "bar": 820
+    },
+    {
+     "s": "cortes del centro al borde del cono",
+     "f": "oswb",
+     "size": 44,
+     "y": 1170,
+     "d": 1.3
+    }
+   ]
+  },
+  {
+   "t0": 18.2,
+   "dur": 4.8,
+   "els": [
+    {
+     "s": "Ese sonido rasgado quedó grabado en",
+     "f": "type",
+     "size": 40,
+     "y": 640
+    },
+    {
+     "s": "«YOU REALLY",
+     "f": "anton",
+     "size": 140,
+     "y": 800,
+     "slam": true,
+     "d": 0.4
+    },
+    {
+     "s": "GOT ME»",
+     "f": "anton",
+     "size": 160,
+     "y": 960,
+     "slam": true,
+     "c": "red",
+     "d": 0.7
+    },
+    {
+     "s": "#1 en Reino Unido · #7 en EE.UU. (1964)",
+     "f": "oswb",
+     "size": 40,
+     "y": 1150,
+     "d": 1.3
+    }
+   ]
+  },
+  {
+   "t0": 23.0,
+   "dur": 5.2,
+   "els": [
+    {
+     "s": "Para la crítica, un molde de",
+     "f": "oswb",
+     "size": 46,
+     "y": 640
+    },
+    {
+     "s": "HARD ROCK",
+     "f": "anton",
+     "size": 170,
+     "y": 800,
+     "slam": true,
+     "d": 0.4
+    },
+    {
+     "s": "Y HEAVY",
+     "f": "anton",
+     "size": 170,
+     "y": 980,
+     "slam": true,
+     "c": "red",
+     "d": 0.7
+    },
+    {
+     "s": "¿Lo sabías? Contame abajo",
+     "f": "type",
+     "size": 50,
+     "y": 1160,
+     "d": 1.5
+    }
+   ]
+  }
+ ]
+}

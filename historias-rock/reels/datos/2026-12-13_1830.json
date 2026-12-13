@@ -1,0 +1,217 @@
+{
+ "tema": "Top: 3 bandas del metal brasileño (por año de inicio): Viper (São Paulo, 1985; primer show 8/4/1985 con Andre Matos de 13 años; debut «Soldiers of Sunrise» 1987, todos adolescentes), Krisiun (Ijuí, Rio Grande do Sul, 1990; hermanos Alex Camargo, Moyses y Max Kolesne; death metal; debut «Black Force Domain» 1995), Angra (São Paulo, 1991; Andre Matos, Rafael Bittencourt y Kiko Loureiro; nombre de una diosa del fuego; debut «Angels Cry» 1993)",
+ "fuente": "Fuentes: Wikipedia (Viper; Krisiun; Andre Matos) · Metal Storm (Angra)",
+ "url_fuente": "https://en.wikipedia.org/wiki/Krisiun",
+ "seed": 1284,
+ "bpm": 160,
+ "tono": 39,
+ "footer_y": 1360,
+ "escenas": [
+  {
+   "t0": 0.0,
+   "dur": 3.8,
+   "els": [
+    {
+     "s": "3 BANDAS",
+     "f": "anton",
+     "size": 190,
+     "y": 660,
+     "slam": true
+    },
+    {
+     "s": "DEL METAL BRASILEÑO",
+     "f": "anton",
+     "size": 110,
+     "y": 840,
+     "slam": true,
+     "c": "red",
+     "d": 0.35
+    },
+    {
+     "s": "PARA EMPEZAR",
+     "f": "anton",
+     "size": 110,
+     "y": 980,
+     "slam": true,
+     "d": 0.6
+    },
+    {
+     "s": "más allá de Sepultura",
+     "f": "type",
+     "size": 44,
+     "y": 1130,
+     "d": 1.2
+    }
+   ]
+  },
+  {
+   "t0": 3.8,
+   "dur": 6.8,
+   "els": [
+    {
+     "s": "#1 · São Paulo, 1985",
+     "f": "type",
+     "size": 50,
+     "y": 640
+    },
+    {
+     "s": "VIPER",
+     "f": "anton",
+     "size": 200,
+     "y": 800,
+     "slam": true,
+     "c": "red",
+     "d": 0.35,
+     "bar": 520
+    },
+    {
+     "s": "primer show: su cantante tenía 13 años",
+     "f": "oswb",
+     "size": 38,
+     "y": 1030,
+     "d": 1.0
+    },
+    {
+     "s": "debut: «Soldiers of Sunrise» (1987)",
+     "f": "oswb",
+     "size": 40,
+     "y": 1105,
+     "d": 1.4
+    },
+    {
+     "s": "el cantante: Andre Matos",
+     "f": "type",
+     "size": 34,
+     "y": 1185,
+     "c": "dim",
+     "d": 2.0
+    }
+   ]
+  },
+  {
+   "t0": 10.6,
+   "dur": 6.6,
+   "els": [
+    {
+     "s": "#2 · Ijuí, Rio Grande do Sul, 1990",
+     "f": "type",
+     "size": 42,
+     "y": 640
+    },
+    {
+     "s": "KRISIUN",
+     "f": "anton",
+     "size": 200,
+     "y": 800,
+     "slam": true,
+     "c": "red",
+     "d": 0.35,
+     "bar": 640
+    },
+    {
+     "s": "tres hermanos haciendo death metal",
+     "f": "oswb",
+     "size": 42,
+     "y": 1030,
+     "d": 1.0
+    },
+    {
+     "s": "debut: «Black Force Domain» (1995)",
+     "f": "oswb",
+     "size": 40,
+     "y": 1105,
+     "d": 1.4
+    },
+    {
+     "s": "Alex Camargo, Moyses y Max Kolesne",
+     "f": "type",
+     "size": 34,
+     "y": 1185,
+     "c": "dim",
+     "d": 2.0
+    }
+   ]
+  },
+  {
+   "t0": 17.2,
+   "dur": 6.6,
+   "els": [
+    {
+     "s": "#3 · São Paulo, 1991",
+     "f": "type",
+     "size": 50,
+     "y": 640
+    },
+    {
+     "s": "ANGRA",
+     "f": "anton",
+     "size": 200,
+     "y": 800,
+     "slam": true,
+     "c": "red",
+     "d": 0.35,
+     "bar": 520
+    },
+    {
+     "s": "nombre: una diosa del fuego",
+     "f": "oswb",
+     "size": 42,
+     "y": 1030,
+     "d": 1.0
+    },
+    {
+     "s": "debut: «Angels Cry» (1993)",
+     "f": "oswb",
+     "size": 42,
+     "y": 1105,
+     "d": 1.4
+    },
+    {
+     "s": "¿quién la fundó? Andre Matos, el de Viper",
+     "f": "type",
+     "size": 34,
+     "y": 1185,
+     "c": "dim",
+     "d": 2.0
+    }
+   ]
+  },
+  {
+   "t0": 23.8,
+   "dur": 5.4,
+   "els": [
+    {
+     "s": "Por año de inicio, no ranking",
+     "f": "type",
+     "size": 46,
+     "y": 640,
+     "c": "dim"
+    },
+    {
+     "s": "¿CUÁL",
+     "f": "anton",
+     "size": 180,
+     "y": 790,
+     "slam": true,
+     "d": 0.3
+    },
+    {
+     "s": "AGREGARÍAS?",
+     "f": "anton",
+     "size": 160,
+     "y": 980,
+     "slam": true,
+     "c": "red",
+     "d": 0.6
+    },
+    {
+     "s": "Contame abajo",
+     "f": "type",
+     "size": 52,
+     "y": 1170,
+     "d": 1.4
+    }
+   ]
+  }
+ ]
+}
