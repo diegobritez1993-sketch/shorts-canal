@@ -1,0 +1,36 @@
+{
+ "tema": "Led Zeppelin debutó en 1968 en Dinamarca como The New Yardbirds (primer show 7/9/1968, Gladsaxe). Según Jimmy Page, el nombre salió de una broma de Keith Moon (The Who): la banda iba a caer «como un globo de plomo» (lead balloon). El mánager Peter Grant sacó la «a» de «Lead» para que no lo pronunciaran «liid».",
+ "fuente": "Fuente: Rolling Stone, «How Led Zeppelin Came to Be»; Far Out, «Why is Led Zeppelin's band name spelt without an 'A'?» (2024)",
+ "url_fuente": "https://www.rollingstone.com/music/music-features/how-led-zeppelin-formed-718697/",
+ "seed": 1213,
+ "bpm": 138,
+ "tono": 43,
+ "escenas": [
+  {"t0": 0.0, "dur": 3.0, "els": [
+    {"s": "¿SABÍAS", "f": "anton", "size": 190, "y": 820, "slam": true},
+    {"s": "QUE...?", "f": "anton", "size": 190, "y": 1020, "c": "red", "slam": true, "d": 0.35}
+  ]},
+  {"t0": 3.0, "dur": 3.6, "els": [
+    {"s": "En 1968 debutaron en Dinamarca como", "f": "type", "size": 44, "y": 640},
+    {"s": "THE NEW", "f": "anton", "size": 170, "y": 820, "slam": true, "d": 0.6},
+    {"s": "YARDBIRDS", "f": "anton", "size": 170, "y": 990, "c": "red", "slam": true, "d": 0.9}
+  ]},
+  {"t0": 6.6, "dur": 3.8, "els": [
+    {"s": "Según Jimmy Page, Keith Moon bromeó:", "f": "type", "size": 44, "y": 640},
+    {"s": "VAN A CAER", "f": "anton", "size": 170, "y": 830, "slam": true, "d": 0.6},
+    {"s": "como un globo de plomo", "f": "oswb", "size": 60, "y": 1010, "c": "red", "d": 1.2},
+    {"s": "(en inglés, «lead balloon» = un fracaso)", "f": "oswb", "size": 42, "y": 1085, "c": "dim", "d": 1.5}
+  ]},
+  {"t0": 10.4, "dur": 3.4, "els": [
+    {"s": "Cambiaron globo por zepelín:", "f": "type", "size": 50, "y": 640},
+    {"s": "LEAD", "f": "anton", "size": 180, "y": 820, "slam": true, "d": 0.6},
+    {"s": "ZEPPELIN", "f": "anton", "size": 180, "y": 1000, "c": "red", "slam": true, "d": 0.9}
+  ]},
+  {"t0": 13.8, "dur": 4.0, "els": [
+    {"s": "¿Y la «a»? El mánager", "f": "type", "size": 50, "y": 640},
+    {"s": "PETER GRANT", "f": "anton", "size": 150, "y": 820, "slam": true, "d": 0.6},
+    {"s": "la sacó para que nadie dijera «liid»", "f": "oswb", "size": 50, "y": 1000, "d": 1.2},
+    {"s": "y quedó LED ZEPPELIN", "f": "oswb", "size": 60, "y": 1080, "c": "red", "d": 1.6}
+  ]}
+ ]
+}
