@@ -53,7 +53,7 @@
 | 2026-12-12 | 21:00 | Short | Tus puntos con otro nombre: moneda de temporada (TikFinity) | publicados/s38_moneda_temporada.mp4 |
 | 2026-12-13 | 21:00 | Short | Meta de suscriptores para cerrar el año (TikFinity) | publicados/s39_meta_subs.mp4 |
 | 2026-12-14 | 21:00 | Short | Una meta que suben los regalos: Objetivos personalizados (TikFinity PRO) | publicados/s40_objetivos_personalizados.mp4 |
-| 2026-12-15 | 18:30 | Largo | ¿POCOS VIEWERS en tu live de TikTok? 6 trucos de TikFinity para que tu público participe (2026) | publicados/tikfinity_live_chico.mp4 |
+| 2026-12-15 | 18:30 | Largo | ¿POCOS VIEWERS en tu live de TikTok? 6 trucos de TikFinity (2026) | publicados/tikfinity_live_chico.mp4 |
 | 2026-12-15 | 21:00 | Short | Una meta de ESPECTADORES para tu live chico (TikFinity) | publicados/s41_meta_viewers.mp4 |
 | 2026-12-16 | 21:00 | Short | Que tu público COMPARTA tu live: meta de shares + puntos (TikFinity) | publicados/s42_compartir.mp4 |
 | 2026-12-17 | 21:00 | Short | Agradecé en pantalla a tu último seguidor (TikFinity Últimos X) | publicados/s43_ultimos_x.mp4 |
