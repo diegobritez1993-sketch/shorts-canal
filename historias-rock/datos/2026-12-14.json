@@ -1,0 +1,35 @@
+{
+ "tema": "Lordi, banda finlandesa de heavy/hard rock con máscaras de monstruo, ganó Eurovisión 2006 en Atenas (final 20/5/2006) con «Hard Rock Hallelujah»: primera victoria de Finlandia en la historia del concurso, con 292 puntos, récord en ese momento (lo superó Alexander Rybak en 2009).",
+ "fuente": "Fuente: Ministerio de RR.EE. de Finlandia, «Lordi's Hard Rock Hallelujah brought Finland its first ever Eurovision win» (2006)",
+ "url_fuente": "https://finlandabroad.fi/web/geneve/current-affairs/-/asset_publisher/h5w4iTUJhNne/content/lordin-hard-rock-halleluja-toi-suomelle-ensimmaisen-euroviisuvoiton/384951",
+ "seed": 1214,
+ "bpm": 152,
+ "tono": 40,
+ "escenas": [
+  {"t0": 0.0, "dur": 3.0, "els": [
+    {"s": "DATO", "f": "anton", "size": 190, "y": 820, "slam": true},
+    {"s": "ROCKERO", "f": "anton", "size": 190, "y": 1020, "c": "red", "slam": true, "d": 0.35}
+  ]},
+  {"t0": 3.0, "dur": 3.6, "els": [
+    {"s": "En Eurovisión 2006 (Atenas) ganó", "f": "type", "size": 46, "y": 640},
+    {"s": "UNA BANDA", "f": "anton", "size": 170, "y": 820, "slam": true, "d": 0.6},
+    {"s": "DE MONSTRUOS", "f": "anton", "size": 150, "y": 990, "c": "red", "slam": true, "d": 0.9}
+  ]},
+  {"t0": 6.6, "dur": 3.6, "els": [
+    {"s": "Heavy finlandés con máscaras:", "f": "type", "size": 48, "y": 640},
+    {"s": "LORDI", "f": "anton", "size": 190, "y": 830, "slam": true, "d": 0.6},
+    {"s": "«Hard Rock Hallelujah»", "f": "oswb", "size": 62, "y": 1010, "c": "red", "d": 1.2}
+  ]},
+  {"t0": 10.2, "dur": 3.6, "els": [
+    {"s": "Fue la primera victoria de", "f": "type", "size": 50, "y": 640},
+    {"s": "FINLANDIA", "f": "anton", "size": 180, "y": 830, "slam": true, "d": 0.6},
+    {"s": "en toda la historia de Eurovisión", "f": "oswb", "size": 52, "y": 1010, "c": "red", "d": 1.2}
+  ]},
+  {"t0": 13.8, "dur": 3.8, "els": [
+    {"s": "Y con un récord para la época:", "f": "type", "size": 48, "y": 640},
+    {"s": "292 PUNTOS", "f": "anton", "size": 160, "y": 830, "slam": true, "d": 0.6},
+    {"s": "20 de mayo de 2006", "f": "oswb", "size": 60, "y": 1010, "c": "red", "d": 1.2},
+    {"s": "(lo superó recién Alexander Rybak en 2009)", "f": "oswb", "size": 40, "y": 1085, "c": "dim", "d": 1.5}
+  ]}
+ ]
+}
