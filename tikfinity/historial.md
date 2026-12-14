@@ -53,6 +53,10 @@
 | 2026-12-12 | 21:00 | Short | Tus puntos con otro nombre: moneda de temporada (TikFinity) | publicados/s38_moneda_temporada.mp4 |
 | 2026-12-13 | 21:00 | Short | Meta de suscriptores para cerrar el año (TikFinity) | publicados/s39_meta_subs.mp4 |
 | 2026-12-14 | 21:00 | Short | Una meta que suben los regalos: Objetivos personalizados (TikFinity PRO) | publicados/s40_objetivos_personalizados.mp4 |
+| 2026-12-15 | 18:30 | Largo | ¿POCOS VIEWERS en tu live de TikTok? 6 trucos de TikFinity para que tu público participe (2026) | publicados/tikfinity_live_chico.mp4 |
+| 2026-12-15 | 21:00 | Short | Una meta de ESPECTADORES para tu live chico (TikFinity) | publicados/s41_meta_viewers.mp4 |
+| 2026-12-16 | 21:00 | Short | Que tu público COMPARTA tu live: meta de shares + puntos (TikFinity) | publicados/s42_compartir.mp4 |
+| 2026-12-17 | 21:00 | Short | Agradecé en pantalla a tu último seguidor (TikFinity Últimos X) | publicados/s43_ultimos_x.mp4 |
 
 Temas ya cubiertos: configuración general, conexión/offline, puntos y niveles, bono suscriptores,
 OBS, Streamer.bot, Minecraft, superposiciones, metas (likes, follows, shares, viewers, subs),
@@ -65,5 +69,6 @@ gratis vs PRO (límites plan gratis 100 TTS/5 alertas/5 acciones, etiquetas PRO,
 superposiciones/overlays (Galería, Regalo Overlays: Top Gift/Top Streak/Gift Counter, Últimos X, gráficas, OBS Docks, Navegador de regalos, Copy URL/Test/Personalizar, pegar en OBS y LIVE Studio, overlay borroso o chiquito),
 tour del menú para principiantes (barra de íconos: Comenzar, Configuración, Superposiciones, rayo Acciones y Eventos, Sonidos, Charlar=Chat, Agujas=Puntos; Buscar, Conectar, Migrar ahora; menú Inicio y Transacciones; Tutoriales en video; Restablecer Puntos e Import/Export Settings; Galería y metas; ayuda Discord),
 especial Año Nuevo / live temático (meta de likes con título de fiesta, sorteo con meta de follows, meta Nuevos suscriptores PRO con título propio, moneda de temporada en Sistema de Puntos, Objetivos personalizados PRO controlados por Acciones y Eventos, Regalo Overlays y Últimos X),
+live chico / pocos viewers (meta Viewer Count chica con título propio, meta de Shares con premio en el título, puntos por compartir y por minuto de chat, Últimos X y Número de seguidores para agradecer, Canales en directo para sacar ideas, sorteo chico con meta de follows),
 checklist antes del live (usuario sin @, Acceso Rápido habilitado, capturar audio en OBS con Captura de audio de aplicación y en LIVE Studio ocultando la fuente, Probar Conexión OBS, Test de metas/overlays, live primero y después Conectar, cartel offline).
-Próximo número de Short: s41. Próximo episodio largo: ep.12 (long12.py, prefijo l12_). Ep.11 scripts en motor/ (long11.py, l11_audio.py, shorts11.py, thumb11.py, sheet_s11.py; hojas de contacto: sheet.py long4 out.png / sheet_s.py nombres).
+Próximo número de Short: s44. Próximo episodio largo: ep.13 (long13.py, prefijo l13_). Ep.12 scripts en motor/ (long12.py, l12_audio.py, shorts12.py, thumb12.py, sheet_s12.py; hojas de contacto: sheet.py long4 out.png / sheet_s.py nombres).
