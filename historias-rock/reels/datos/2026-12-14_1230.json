@@ -1,0 +1,221 @@
+{
+ "tema": "Serú Girán (Charly García, David Lebón, Oscar Moro y Pedro Aznar; Buenos Aires, 1978): la banda se gestó en Búzios (Brasil) en 1978, donde Charly inventó un idioma propio; «Serú Girán» es una palabra inventada que no figura en ningún diccionario (igual que «Seminare» y «Eiti Leda», que en ese idioma era la Coca-Cola); Charly había propuesto llamarla «Bicicleta» y el resto lo rechazó; 30/12/1980 en La Rural, más de 60.000 personas",
+ "fuente": "Fuentes: rock.com.ar («Esenciales: Eiti Leda») · La Capital · Wikipedia (Serú Girán)",
+ "url_fuente": "https://rock.com.ar/esenciales/esenciales-eiti-leda",
+ "seed": 1290,
+ "bpm": 148,
+ "tono": 41,
+ "footer_y": 1360,
+ "escenas": [
+  {
+   "t0": 0.0,
+   "dur": 3.4,
+   "els": [
+    {
+     "s": "¿QUÉ SIGNIFICA",
+     "f": "anton",
+     "size": 130,
+     "y": 700,
+     "slam": true
+    },
+    {
+     "s": "SERÚ",
+     "f": "anton",
+     "size": 200,
+     "y": 880,
+     "d": 0.3,
+     "slam": true,
+     "c": "red"
+    },
+    {
+     "s": "GIRÁN?",
+     "f": "anton",
+     "size": 200,
+     "y": 1080,
+     "d": 0.6,
+     "slam": true,
+     "c": "red"
+    }
+   ]
+  },
+  {
+   "t0": 3.4,
+   "dur": 4.6,
+   "els": [
+    {
+     "s": "1978, Búzios, Brasil",
+     "f": "type",
+     "size": 54,
+     "y": 680
+    },
+    {
+     "s": "CHARLY GARCÍA",
+     "f": "anton",
+     "size": 130,
+     "y": 850,
+     "d": 0.4,
+     "slam": true,
+     "bar": 620
+    },
+    {
+     "s": "se fue con David Lebón",
+     "f": "oswb",
+     "size": 58,
+     "y": 1020,
+     "d": 1.0
+    },
+    {
+     "s": "a componer un disco nuevo",
+     "f": "oswb",
+     "size": 58,
+     "y": 1100,
+     "d": 1.3
+    }
+   ]
+  },
+  {
+   "t0": 8.0,
+   "dur": 4.6,
+   "els": [
+    {
+     "s": "Allá inventó",
+     "f": "type",
+     "size": 56,
+     "y": 680
+    },
+    {
+     "s": "UN IDIOMA",
+     "f": "anton",
+     "size": 170,
+     "y": 850,
+     "d": 0.4,
+     "slam": true
+    },
+    {
+     "s": "PROPIO",
+     "f": "anton",
+     "size": 170,
+     "y": 1030,
+     "d": 0.7,
+     "slam": true,
+     "c": "red"
+    }
+   ]
+  },
+  {
+   "t0": 12.6,
+   "dur": 4.8,
+   "els": [
+    {
+     "s": "«Serú Girán» es",
+     "f": "type",
+     "size": 56,
+     "y": 660
+    },
+    {
+     "s": "UNA PALABRA",
+     "f": "anton",
+     "size": 150,
+     "y": 830,
+     "d": 0.4,
+     "slam": true
+    },
+    {
+     "s": "INVENTADA",
+     "f": "anton",
+     "size": 170,
+     "y": 1000,
+     "d": 0.7,
+     "slam": true,
+     "c": "red",
+     "bar": 600
+    },
+    {
+     "s": "no está en ningún diccionario",
+     "f": "oswb",
+     "size": 50,
+     "y": 1185,
+     "d": 1.4
+    }
+   ]
+  },
+  {
+   "t0": 17.4,
+   "dur": 4.8,
+   "els": [
+    {
+     "s": "Y en ese idioma...",
+     "f": "type",
+     "size": 56,
+     "y": 660
+    },
+    {
+     "s": "EITI LEDA",
+     "f": "anton",
+     "size": 160,
+     "y": 830,
+     "d": 0.4,
+     "slam": true
+    },
+    {
+     "s": "era la Coca-Cola",
+     "f": "oswb",
+     "size": 64,
+     "y": 1000,
+     "d": 1.1
+    },
+    {
+     "s": "(Charly antes había propuesto «Bicicleta»)",
+     "f": "type",
+     "size": 36,
+     "y": 1110,
+     "d": 1.7,
+     "c": "dim"
+    }
+   ]
+  },
+  {
+   "t0": 22.2,
+   "dur": 5.6,
+   "els": [
+    {
+     "s": "30/12/1980, La Rural",
+     "f": "type",
+     "size": 56,
+     "y": 640
+    },
+    {
+     "s": "+60.000",
+     "f": "anton",
+     "size": 200,
+     "y": 820,
+     "d": 0.4,
+     "slam": true,
+     "c": "red"
+    },
+    {
+     "s": "PERSONAS",
+     "f": "anton",
+     "size": 120,
+     "y": 1000,
+     "d": 0.7,
+     "slam": true
+    },
+    {
+     "s": "cantando palabras inventadas",
+     "f": "oswb",
+     "size": 50,
+     "y": 1110,
+     "d": 1.2
+    },
+    {
+     "s": "¿Lo sabías? Contame abajo",
+     "f": "type",
+     "size": 50,
+     "y": 1220,
+     "d": 1.9
+    }
+   ]
+  }
+ ]
+}
