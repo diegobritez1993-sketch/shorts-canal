@@ -1,0 +1,36 @@
+{
+ "tema": "Loudness, banda japonesa de heavy metal formada en 1981 (Akira Takasaki, Minoru Niihara, Munetaka Higuchi), grabó «Thunder in the East» en Sound City (Los Ángeles) con el productor Max Norman; salió el 21/1/1985 (Atco en EE.UU.) y llegó al puesto #74 del Billboard 200. No se dice 'primera banda japonesa' (dato sin cita sólida).",
+ "fuente": "Fuente: Limelight Magazine, «The Cassette Chronicles» (2025); Wikipedia",
+ "url_fuente": "https://limelightmagazine.com/2025/03/20/cassettechronicles264loudness/",
+ "seed": 1215,
+ "bpm": 146,
+ "tono": 42,
+ "escenas": [
+  {"t0": 0.0, "dur": 3.0, "els": [
+    {"s": "POCOS", "f": "anton", "size": 190, "y": 820, "slam": true},
+    {"s": "LO SABEN", "f": "anton", "size": 190, "y": 1020, "c": "red", "slam": true, "d": 0.35}
+  ]},
+  {"t0": 3.0, "dur": 3.6, "els": [
+    {"s": "Heavy metal de Japón, desde 1981:", "f": "type", "size": 46, "y": 640},
+    {"s": "LOUDNESS", "f": "anton", "size": 180, "y": 830, "slam": true, "d": 0.6},
+    {"s": "guitarra: Akira Takasaki", "f": "oswb", "size": 58, "y": 1010, "c": "red", "d": 1.2}
+  ]},
+  {"t0": 6.6, "dur": 3.6, "els": [
+    {"s": "En 1985 sacaron un disco grabado en", "f": "type", "size": 44, "y": 640},
+    {"s": "LOS ÁNGELES", "f": "anton", "size": 160, "y": 830, "slam": true, "d": 0.6},
+    {"s": "«Thunder in the East»", "f": "oswb", "size": 62, "y": 1010, "c": "red", "d": 1.2},
+    {"s": "(Sound City, con el productor Max Norman)", "f": "oswb", "size": 40, "y": 1085, "c": "dim", "d": 1.5}
+  ]},
+  {"t0": 10.2, "dur": 3.6, "els": [
+    {"s": "Y se metió en el ranking de discos de", "f": "type", "size": 44, "y": 640},
+    {"s": "BILLBOARD", "f": "anton", "size": 180, "y": 830, "slam": true, "d": 0.6},
+    {"s": "en Estados Unidos", "f": "oswb", "size": 60, "y": 1010, "c": "red", "d": 1.2}
+  ]},
+  {"t0": 13.8, "dur": 3.8, "els": [
+    {"s": "Llegó hasta el puesto", "f": "type", "size": 50, "y": 640},
+    {"s": "#74", "f": "anton", "size": 190, "y": 830, "slam": true, "d": 0.6},
+    {"s": "Billboard 200 · 1985", "f": "oswb", "size": 60, "y": 1010, "c": "red", "d": 1.2},
+    {"s": "(metal japonés en el mapa de EE.UU.)", "f": "oswb", "size": 40, "y": 1085, "c": "dim", "d": 1.5}
+  ]}
+ ]
+}
