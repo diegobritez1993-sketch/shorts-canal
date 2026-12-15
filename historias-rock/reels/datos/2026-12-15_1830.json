@@ -1,0 +1,44 @@
+{
+ "tema": "Top: 3 bandas del rock paraguayo de los 80 y 90 (por año de inicio): Rhpositivo (empezó en 1982 como The Apples / Apple Rock; en 1987 pasó a RH+Positivo, «la sangre otorga la fuerza y la vida»; fines de 1988 maxi single «Brebajes»), Deliverans (1.er show 27/9/1988 en el patio del colegio San José; nombre por la dedicatoria «Deliverance in Asuncion» de Wayne Hussey, The Mission; teloneros de The Cure, Jockey Club, 9/4/2013), Revolber (Presidente Franco, Alto Paraná, 1999; debut «Kasero, Sucio y Barato» 1999; último show 1/12/2018 en el Salto del Monday)",
+ "fuente": "Fuente: La Nación PY, Gran Diario Domingo (Mario Rubén Velázquez, 2020-2021)",
+ "url_fuente": "https://www.lanacion.com.py/gran-diario-domingo/2021/04/11/los-90-deliverance-o-la-generacion-que-buscaba-la-liberacion/",
+ "seed": 1293,
+ "bpm": 156,
+ "tono": 39,
+ "footer_y": 1360,
+ "escenas": [
+  {"t0": 0.0, "dur": 3.8, "els": [
+    {"s": "3 BANDAS", "f": "anton", "size": 190, "y": 660, "slam": true},
+    {"s": "DEL ROCK PARAGUAYO", "f": "anton", "size": 110, "y": 840, "d": 0.35, "slam": true, "c": "red"},
+    {"s": "DE LOS 80 Y 90", "f": "anton", "size": 110, "y": 980, "d": 0.6, "slam": true},
+    {"s": "que tenés que conocer", "f": "type", "size": 44, "y": 1130, "d": 1.2}
+  ]},
+  {"t0": 3.8, "dur": 6.6, "els": [
+    {"s": "#1 · arrancó en 1982", "f": "type", "size": 50, "y": 640},
+    {"s": "RHPOSITIVO", "f": "anton", "size": 170, "y": 800, "d": 0.35, "slam": true, "c": "red", "bar": 640},
+    {"s": "empezó como The Apples", "f": "oswb", "size": 44, "y": 1030, "d": 1.0},
+    {"s": "en 1987: «la sangre da fuerza y vida»", "f": "oswb", "size": 40, "y": 1105, "d": 1.4},
+    {"s": "maxi single «Brebajes» (fines de 1988)", "f": "type", "size": 34, "y": 1185, "d": 2.0, "c": "dim"}
+  ]},
+  {"t0": 10.4, "dur": 6.8, "els": [
+    {"s": "#2 · primer show: 27/9/1988", "f": "type", "size": 46, "y": 640},
+    {"s": "DELIVERANS", "f": "anton", "size": 170, "y": 800, "d": 0.35, "slam": true, "c": "red", "bar": 640},
+    {"s": "el nombre se lo dio Wayne Hussey", "f": "oswb", "size": 42, "y": 1030, "d": 1.0},
+    {"s": "(The Mission): «Deliverance in Asunción»", "f": "oswb", "size": 38, "y": 1105, "d": 1.4},
+    {"s": "en 2013 abrieron el show de The Cure", "f": "type", "size": 34, "y": 1185, "d": 2.0, "c": "dim"}
+  ]},
+  {"t0": 17.2, "dur": 6.6, "els": [
+    {"s": "#3 · Presidente Franco, 1999", "f": "type", "size": 46, "y": 640},
+    {"s": "REVOLBER", "f": "anton", "size": 190, "y": 800, "d": 0.35, "slam": true, "c": "red", "bar": 600},
+    {"s": "debut: «Kasero, Sucio y Barato» (1999)", "f": "oswb", "size": 40, "y": 1030, "d": 1.0},
+    {"s": "casi 20 años, 5 discos, 2 documentales", "f": "oswb", "size": 42, "y": 1105, "d": 1.4},
+    {"s": "último show: Salto del Monday, 1/12/2018", "f": "type", "size": 34, "y": 1185, "d": 2.0, "c": "dim"}
+  ]},
+  {"t0": 23.8, "dur": 5.4, "els": [
+    {"s": "Por año de inicio, no ranking", "f": "type", "size": 46, "y": 640, "c": "dim"},
+    {"s": "¿CUÁL", "f": "anton", "size": 180, "y": 790, "d": 0.3, "slam": true},
+    {"s": "AGREGARÍAS?", "f": "anton", "size": 160, "y": 980, "d": 0.6, "slam": true, "c": "red"},
+    {"s": "Contame abajo", "f": "type", "size": 52, "y": 1170, "d": 1.4}
+  ]}
+ ]
+}
