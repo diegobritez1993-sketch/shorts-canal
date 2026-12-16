@@ -1,0 +1,43 @@
+{
+ "tema": "Top: 3 bandas del metal griego (por año de inicio): Septicflesh (Atenas, marzo 1990; hermanos Spiros y Christos Antoniou + Sotiris Vayenas; LP debut «Mystic Places of Dawn» 1994; 28/9/2024 primera banda de metal en tocar en el Odeón de Herodes Ático, bajo la Acrópolis, con la Orquesta Estatal de Atenas), Nightfall (Atenas, 1991, Efthimis Karadimas; debut «Parade into Centuries» 1992 por el sello francés Holy Records), Firewind (Tesalónica, 1998, proyecto de Gus G a partir de su demo «Nocturnal Symphony»; debut «Between Heaven and Hell» 2002; Gus G fue guitarrista de Ozzy Osbourne, disco «Scream» 2010)",
+ "fuente": "Fuentes: Wikipedia (Septicflesh, Nightfall, Firewind) · Greek Reporter (2024)",
+ "url_fuente": "https://greekreporter.com/2024/09/25/greek-metal-band-septicflesh-symphonic-orchestra-acropolis-athens/",
+ "seed": 1295,
+ "bpm": 150,
+ "tono": 40,
+ "footer_y": 1360,
+ "escenas": [
+  {"t0": 0.0, "dur": 3.8, "els": [
+    {"s": "3 BANDAS", "f": "anton", "size": 190, "y": 660, "slam": true},
+    {"s": "DEL METAL GRIEGO", "f": "anton", "size": 120, "y": 850, "d": 0.35, "slam": true, "c": "red"},
+    {"s": "que tenés que conocer", "f": "type", "size": 48, "y": 1030, "d": 1.0}
+  ]},
+  {"t0": 3.8, "dur": 6.8, "els": [
+    {"s": "#1 · Atenas, marzo de 1990", "f": "type", "size": 46, "y": 640},
+    {"s": "SEPTICFLESH", "f": "anton", "size": 160, "y": 800, "d": 0.35, "slam": true, "c": "red", "bar": 700},
+    {"s": "los hermanos Spiros y Christos Antoniou", "f": "oswb", "size": 40, "y": 1030, "d": 1.0},
+    {"s": "2024: primera banda de metal en el Odeón", "f": "oswb", "size": 40, "y": 1105, "d": 1.4},
+    {"s": "de Herodes Ático, bajo la Acrópolis, con orquesta", "f": "type", "size": 32, "y": 1185, "d": 2.0, "c": "dim"}
+  ]},
+  {"t0": 10.6, "dur": 6.6, "els": [
+    {"s": "#2 · Atenas, 1991", "f": "type", "size": 50, "y": 640},
+    {"s": "NIGHTFALL", "f": "anton", "size": 180, "y": 800, "d": 0.35, "slam": true, "c": "red", "bar": 620},
+    {"s": "fundada por Efthimis Karadimas", "f": "oswb", "size": 44, "y": 1030, "d": 1.0},
+    {"s": "debut: «Parade into Centuries» (1992)", "f": "oswb", "size": 42, "y": 1105, "d": 1.4},
+    {"s": "editado por un sello francés: Holy Records", "f": "type", "size": 34, "y": 1185, "d": 2.0, "c": "dim"}
+  ]},
+  {"t0": 17.2, "dur": 6.6, "els": [
+    {"s": "#3 · Tesalónica, 1998", "f": "type", "size": 50, "y": 640},
+    {"s": "FIREWIND", "f": "anton", "size": 190, "y": 800, "d": 0.35, "slam": true, "c": "red", "bar": 620},
+    {"s": "nació como proyecto del guitarrista Gus G", "f": "oswb", "size": 40, "y": 1030, "d": 1.0},
+    {"s": "debut: «Between Heaven and Hell» (2002)", "f": "oswb", "size": 40, "y": 1105, "d": 1.4},
+    {"s": "Gus G tocó con Ozzy Osbourne («Scream», 2010)", "f": "type", "size": 32, "y": 1185, "d": 2.0, "c": "dim"}
+  ]},
+  {"t0": 23.8, "dur": 5.4, "els": [
+    {"s": "Por año de inicio, no ranking", "f": "type", "size": 46, "y": 640, "c": "dim"},
+    {"s": "¿CUÁL", "f": "anton", "size": 180, "y": 790, "d": 0.3, "slam": true},
+    {"s": "AGREGARÍAS?", "f": "anton", "size": 160, "y": 980, "d": 0.6, "slam": true, "c": "red"},
+    {"s": "Contame abajo", "f": "type", "size": 52, "y": 1170, "d": 1.4}
+  ]}
+ ]
+}
