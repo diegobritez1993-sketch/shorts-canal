@@ -1,0 +1,36 @@
+{
+ "tema": "The Clash (punk, Londres, 1976): probaron nombres como «Weak Heartdrops» y «Psychotic Negatives»; el bajista Paul Simonon propuso «The Clash» porque la palabra 'clash' (choque) se repetía en los diarios, llenos de huelgas y choques entre huelguistas y policía; la banda y el mánager Bernard Rhodes aceptaron. Primer show: 4/7/1976, Black Swan (Sheffield), teloneros de los Sex Pistols.",
+ "fuente": "Fuente: American Songwriter, «The Activist Meaning Behind the Band Name The Clash» (2023)",
+ "url_fuente": "https://americansongwriter.com/the-activist-meaning-behind-the-band-name-the-clash",
+ "seed": 1216,
+ "bpm": 158,
+ "tono": 40,
+ "escenas": [
+  {"t0": 0.0, "dur": 3.0, "els": [
+    {"s": "DATO", "f": "anton", "size": 190, "y": 820, "slam": true},
+    {"s": "ROCKERO", "f": "anton", "size": 190, "y": 1020, "c": "red", "slam": true, "d": 0.35}
+  ]},
+  {"t0": 3.0, "dur": 3.6, "els": [
+    {"s": "Punk de Londres, 1976. Antes probaron:", "f": "type", "size": 44, "y": 640},
+    {"s": "Weak Heartdrops", "f": "oswb", "size": 78, "y": 830, "d": 0.6},
+    {"s": "Psychotic Negatives", "f": "oswb", "size": 78, "y": 950, "c": "red", "d": 1.1}
+  ]},
+  {"t0": 6.6, "dur": 3.6, "els": [
+    {"s": "El bajista Paul Simonon leía los diarios", "f": "type", "size": 42, "y": 640},
+    {"s": "y una palabra se repetía:", "f": "type", "size": 42, "y": 700, "d": 0.4},
+    {"s": "CLASH", "f": "anton", "size": 190, "y": 880, "slam": true, "d": 0.9},
+    {"s": "huelgas y choques con la policía", "f": "oswb", "size": 54, "y": 1060, "c": "red", "d": 1.4}
+  ]},
+  {"t0": 10.2, "dur": 3.4, "els": [
+    {"s": "La propuso y todos dijeron que sí:", "f": "type", "size": 46, "y": 640},
+    {"s": "THE CLASH", "f": "anton", "size": 180, "y": 830, "slam": true, "d": 0.6},
+    {"s": "clash = choque", "f": "oswb", "size": 62, "y": 1010, "c": "red", "d": 1.2}
+  ]},
+  {"t0": 13.6, "dur": 3.8, "els": [
+    {"s": "Primer show: 4 de julio de 1976", "f": "type", "size": 48, "y": 640},
+    {"s": "SHEFFIELD", "f": "anton", "size": 180, "y": 830, "slam": true, "d": 0.6},
+    {"s": "teloneros de los Sex Pistols", "f": "oswb", "size": 58, "y": 1010, "c": "red", "d": 1.2},
+    {"s": "(en el pub Black Swan)", "f": "oswb", "size": 40, "y": 1085, "c": "dim", "d": 1.5}
+  ]}
+ ]
+}
