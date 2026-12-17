@@ -1,0 +1,47 @@
+{
+ "tema": "Kirk Hammett fundó Exodus en 1979 (16 años; nombre por la novela de Leon Uris); el 1/4/1983 (Día de los Inocentes en EE.UU.) lo llamó Mark Whitaker (sonidista/manager de Metallica) mientras estaba en el baño; voló de San Francisco a Newark y audicionó el 11/4/1983 en Nueva York, el mismo día que echaron a Dave Mustaine; quedó en el acto. Tenía 20 años; Gary Holt dice que Hammett le enseñó a tocar",
+ "fuente": "Fuentes: Louder, Loudwire, Ultimate Classic Rock",
+ "url_fuente": "https://www.loudersound.com/features/kirk-hammett-interview-the-day-i-joined-metallica",
+ "seed": 1296,
+ "bpm": 140,
+ "tono": 42,
+ "footer_y": 1360,
+ "escenas": [
+  {"t0": 0.0, "dur": 3.8, "els": [
+    {"s": "¿UNA BROMA", "f": "anton", "size": 180, "y": 690, "slam": true, "c": "red"},
+    {"s": "DEL 1° DE", "f": "anton", "size": 140, "y": 880, "d": 0.3, "slam": true},
+    {"s": "ABRIL?", "f": "anton", "size": 190, "y": 1050, "d": 0.6, "slam": true, "c": "red"}
+  ]},
+  {"t0": 3.8, "dur": 4.6, "els": [
+    {"s": "1979. Con 16 años, Kirk Hammett", "f": "type", "size": 46, "y": 660},
+    {"s": "FUNDA", "f": "anton", "size": 170, "y": 830, "d": 0.4, "slam": true},
+    {"s": "EXODUS", "f": "anton", "size": 190, "y": 1010, "d": 0.7, "slam": true, "c": "red", "bar": 600},
+    {"s": "thrash de la Bahía de San Francisco", "f": "oswb", "size": 44, "y": 1195, "d": 1.3}
+  ]},
+  {"t0": 8.4, "dur": 4.8, "els": [
+    {"s": "1° de abril de 1983, Día de los Inocentes", "f": "type", "size": 40, "y": 660},
+    {"s": "LO LLAMAN", "f": "anton", "size": 170, "y": 840, "d": 0.4, "slam": true},
+    {"s": "DE METALLICA", "f": "anton", "size": 140, "y": 1020, "d": 0.7, "slam": true, "c": "red"},
+    {"s": "y él estaba... sentado en el inodoro", "f": "oswb", "size": 46, "y": 1185, "d": 1.3}
+  ]},
+  {"t0": 13.2, "dur": 4.8, "els": [
+    {"s": "Viaja de San Francisco a Nueva York", "f": "type", "size": 44, "y": 660},
+    {"s": "11 DE ABRIL", "f": "anton", "size": 170, "y": 840, "d": 0.4, "slam": true},
+    {"s": "AUDICIÓN", "f": "anton", "size": 180, "y": 1020, "d": 0.7, "slam": true, "c": "red", "bar": 640},
+    {"s": "y queda adentro en el acto", "f": "oswb", "size": 50, "y": 1195, "d": 1.3}
+  ]},
+  {"t0": 18.0, "dur": 4.8, "els": [
+    {"s": "Ese mismo día, Metallica", "f": "type", "size": 50, "y": 660},
+    {"s": "ECHA A", "f": "anton", "size": 180, "y": 840, "d": 0.4, "slam": true},
+    {"s": "MUSTAINE", "f": "anton", "size": 190, "y": 1020, "d": 0.7, "slam": true, "c": "red"},
+    {"s": "(que después fundó Megadeth)", "f": "oswb", "size": 46, "y": 1195, "d": 1.3}
+  ]},
+  {"t0": 22.8, "dur": 5.6, "els": [
+    {"s": "La llamada no era broma:", "f": "type", "size": 50, "y": 640},
+    {"s": "TENÍA", "f": "anton", "size": 170, "y": 800, "d": 0.4, "slam": true},
+    {"s": "20 AÑOS", "f": "anton", "size": 190, "y": 970, "d": 0.7, "slam": true, "c": "red"},
+    {"s": "y sigue en Metallica hasta hoy", "f": "type", "size": 42, "y": 1145, "d": 1.2, "c": "dim"},
+    {"s": "¿Lo sabías? Contame abajo", "f": "type", "size": 50, "y": 1235, "d": 1.9}
+  ]}
+ ]
+}

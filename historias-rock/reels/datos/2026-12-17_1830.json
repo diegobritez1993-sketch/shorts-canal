@@ -1,0 +1,43 @@
+{
+ "tema": "Top: 3 bandas del punk argentino (por año de inicio): Los Violadores (Buenos Aires, 1980; bajo la dictadura a veces tocaban como «Los Voladores»; debut «Los Violadores» 1983, sello Umbral, prod. Michel Peyronel, hit «Represión»), Attaque 77 (Buenos Aires, 1987; amigos que tocaban sobre todo temas de Ramones; debut «Dulce Navidad» 1989, Radio Trípoli; primer gran hit «Hacelo por mí», 1990), 2 Minutos (Valentín Alsina, 1987; debut «Valentín Alsina» 1994 por el nombre de su barrio; 1995 primera banda punk argentina de gira por EE.UU., tocaron en CBGB)",
+ "fuente": "Fuentes: Wikipedia (Los Violadores, Attaque 77, 2 Minutos) · rock.com.ar · La Izquierda Diario",
+ "url_fuente": "https://en.wikipedia.org/wiki/Los_Violadores",
+ "seed": 1297,
+ "bpm": 160,
+ "tono": 39,
+ "footer_y": 1360,
+ "escenas": [
+  {"t0": 0.0, "dur": 3.8, "els": [
+    {"s": "3 BANDAS", "f": "anton", "size": 190, "y": 660, "slam": true},
+    {"s": "DEL PUNK ARGENTINO", "f": "anton", "size": 110, "y": 850, "d": 0.35, "slam": true, "c": "red"},
+    {"s": "que tenés que conocer", "f": "type", "size": 48, "y": 1030, "d": 1.0}
+  ]},
+  {"t0": 3.8, "dur": 6.8, "els": [
+    {"s": "#1 · Buenos Aires, 1980", "f": "type", "size": 48, "y": 640},
+    {"s": "LOS VIOLADORES", "f": "anton", "size": 130, "y": 800, "d": 0.35, "slam": true, "c": "red", "bar": 760},
+    {"s": "en dictadura a veces eran «Los Voladores»", "f": "oswb", "size": 40, "y": 1030, "d": 1.0},
+    {"s": "debut: «Los Violadores» (1983)", "f": "oswb", "size": 42, "y": 1105, "d": 1.4},
+    {"s": "su primer hit: «Represión»", "f": "type", "size": 36, "y": 1185, "d": 2.0, "c": "dim"}
+  ]},
+  {"t0": 10.6, "dur": 6.6, "els": [
+    {"s": "#2 · Buenos Aires, 1987", "f": "type", "size": 48, "y": 640},
+    {"s": "ATTAQUE 77", "f": "anton", "size": 170, "y": 800, "d": 0.35, "slam": true, "c": "red", "bar": 680},
+    {"s": "arrancaron tocando temas de Ramones", "f": "oswb", "size": 42, "y": 1030, "d": 1.0},
+    {"s": "debut: «Dulce Navidad» (1989)", "f": "oswb", "size": 42, "y": 1105, "d": 1.4},
+    {"s": "primer gran hit: «Hacelo por mí» (1990)", "f": "type", "size": 34, "y": 1185, "d": 2.0, "c": "dim"}
+  ]},
+  {"t0": 17.2, "dur": 6.6, "els": [
+    {"s": "#3 · Valentín Alsina, 1987", "f": "type", "size": 46, "y": 640},
+    {"s": "2 MINUTOS", "f": "anton", "size": 180, "y": 800, "d": 0.35, "slam": true, "c": "red", "bar": 660},
+    {"s": "debut: «Valentín Alsina» (1994)", "f": "oswb", "size": 42, "y": 1030, "d": 1.0},
+    {"s": "1995: gira por EE.UU. y show en CBGB", "f": "oswb", "size": 42, "y": 1105, "d": 1.4},
+    {"s": "el mítico club punk de Nueva York", "f": "type", "size": 32, "y": 1185, "d": 2.0, "c": "dim"}
+  ]},
+  {"t0": 23.8, "dur": 5.4, "els": [
+    {"s": "Por año de inicio, no ranking", "f": "type", "size": 46, "y": 640, "c": "dim"},
+    {"s": "¿CUÁL", "f": "anton", "size": 180, "y": 790, "d": 0.3, "slam": true},
+    {"s": "AGREGARÍAS?", "f": "anton", "size": 160, "y": 980, "d": 0.6, "slam": true, "c": "red"},
+    {"s": "Contame abajo", "f": "type", "size": 52, "y": 1170, "d": 1.4}
+  ]}
+ ]
+}
