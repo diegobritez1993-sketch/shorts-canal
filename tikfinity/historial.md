@@ -57,6 +57,11 @@
 | 2026-12-15 | 21:00 | Short | Una meta de ESPECTADORES para tu live chico (TikFinity) | publicados/s41_meta_viewers.mp4 |
 | 2026-12-16 | 21:00 | Short | Que tu público COMPARTA tu live: meta de shares + puntos (TikFinity) | publicados/s42_compartir.mp4 |
 | 2026-12-17 | 21:00 | Short | Agradecé en pantalla a tu último seguidor (TikFinity Últimos X) | publicados/s43_ultimos_x.mp4 |
+| 2026-12-18 | 18:30 | Largo | TikFinity + MINECRAFT: que tu público controle tu juego (mod, plugin y conexión) 2026 | publicados/tikfinity_minecraft.mp4 |
+| 2026-12-18 | 21:00 | Short | ¿Tu servidor de Minecraft sirve para TikFinity? | publicados/s44_mc_servidor.mp4 |
+| 2026-12-19 | 21:00 | Short | ¿Jugás Minecraft solo? Conectalo a TikFinity con el mod | publicados/s45_mc_mod.mp4 |
+| 2026-12-20 | 21:00 | Short | ¿Minecraft no conecta a TikFinity? Lo que dice la FAQ | publicados/s46_mc_faq.mp4 |
+| 2026-12-21 | 21:00 | Short | Regalos que invocan mobs en tu Minecraft (TikFinity) | publicados/s47_mc_regalos.mp4 |
 
 Temas ya cubiertos: configuración general, conexión/offline, puntos y niveles, bono suscriptores,
 OBS, Streamer.bot, Minecraft, superposiciones, metas (likes, follows, shares, viewers, subs),
@@ -70,5 +75,6 @@ superposiciones/overlays (Galería, Regalo Overlays: Top Gift/Top Streak/Gift Co
 tour del menú para principiantes (barra de íconos: Comenzar, Configuración, Superposiciones, rayo Acciones y Eventos, Sonidos, Charlar=Chat, Agujas=Puntos; Buscar, Conectar, Migrar ahora; menú Inicio y Transacciones; Tutoriales en video; Restablecer Puntos e Import/Export Settings; Galería y metas; ayuda Discord),
 especial Año Nuevo / live temático (meta de likes con título de fiesta, sorteo con meta de follows, meta Nuevos suscriptores PRO con título propio, moneda de temporada en Sistema de Puntos, Objetivos personalizados PRO controlados por Acciones y Eventos, Regalo Overlays y Últimos X),
 live chico / pocos viewers (meta Viewer Count chica con título propio, meta de Shares con premio en el título, puntos por compartir y por minuto de chat, Últimos X y Número de seguidores para agradecer, Canales en directo para sacar ideas, sorteo chico con meta de follows),
+Minecraft a fondo (dónde está Conexión con Minecraft, Ejecutar Comando de Minecraft en Acciones, mod Fabric solo un jugador con Fabric API + Cloth Config, plugin ServerTap en Bukkit/Spigot/PaperMC, nombre de jugador y @a, key del config.yml, IP/puerto 4567/Probar Conexión, FAQ de Minecraft),
 checklist antes del live (usuario sin @, Acceso Rápido habilitado, capturar audio en OBS con Captura de audio de aplicación y en LIVE Studio ocultando la fuente, Probar Conexión OBS, Test de metas/overlays, live primero y después Conectar, cartel offline).
-Próximo número de Short: s44. Próximo episodio largo: ep.13 (long13.py, prefijo l13_). Ep.12 scripts en motor/ (long12.py, l12_audio.py, shorts12.py, thumb12.py, sheet_s12.py; hojas de contacto: sheet.py long4 out.png / sheet_s.py nombres).
+Próximo número de Short: s48. Próximo episodio largo: ep.14 (long14.py, prefijo l14_). Ep.13 scripts en motor/ (long13.py, l13_audio.py, shorts13.py, thumb13.py, sheet_s13.py; hojas de contacto: sheet.py long4 out.png / sheet_s.py nombres).
