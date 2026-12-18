@@ -1,0 +1,34 @@
+{
+ "tema": "Rick Allen, baterista de Def Leppard, perdió el brazo izquierdo en un accidente con su Corvette cerca de Sheffield (31/12/1984); volvió a tocar con una batería adaptada (el redoblante lo dispara con el pie que antes usaba para el hi-hat) y reapareció ante el público grande en Monsters of Rock, Castle Donington, 16/8/1986; lloró con la ovación. «Hysteria» salió en 1987.",
+ "fuente": "Fuente: Louder, «The story behind Rick Allen's triumphant comeback» (2023); Ultimate Classic Rock (2014)",
+ "url_fuente": "https://www.loudersound.com/features/def-leppard-rick-allen-donington-1986",
+ "seed": 1218,
+ "bpm": 148,
+ "tono": 40,
+ "escenas": [
+  {"t0": 0.0, "dur": 3.0, "els": [
+    {"s": "POCOS", "f": "anton", "size": 190, "y": 820, "slam": true},
+    {"s": "LO SABEN", "f": "anton", "size": 190, "y": 1020, "c": "red", "slam": true, "d": 0.35}
+  ]},
+  {"t0": 3.0, "dur": 3.8, "els": [
+    {"s": "31 de diciembre de 1984, cerca de Sheffield.", "f": "type", "size": 40, "y": 640},
+    {"s": "El baterista de Def Leppard choca su auto:", "f": "type", "size": 40, "y": 700, "d": 0.4},
+    {"s": "RICK ALLEN", "f": "anton", "size": 170, "y": 860, "slam": true, "d": 0.9}
+  ]},
+  {"t0": 6.8, "dur": 3.4, "els": [
+    {"s": "En el accidente pierde", "f": "type", "size": 46, "y": 640},
+    {"s": "EL BRAZO", "f": "anton", "size": 180, "y": 800, "slam": true, "d": 0.6},
+    {"s": "IZQUIERDO", "f": "anton", "size": 170, "y": 990, "c": "red", "slam": true, "d": 1.0}
+  ]},
+  {"t0": 10.2, "dur": 3.8, "els": [
+    {"s": "No largó la batería: con un equipo adaptado,", "f": "type", "size": 40, "y": 640},
+    {"s": "el redoblante lo toca", "f": "type", "size": 40, "y": 700, "d": 0.4},
+    {"s": "CON EL PIE", "f": "anton", "size": 175, "y": 860, "slam": true, "d": 0.9}
+  ]},
+  {"t0": 14.0, "dur": 3.8, "els": [
+    {"s": "Monsters of Rock, Donington, 16/8/1986:", "f": "type", "size": 42, "y": 640},
+    {"s": "VUELVE", "f": "anton", "size": 190, "y": 820, "slam": true, "d": 0.6},
+    {"s": "y llora con la ovación del público", "f": "oswb", "size": 56, "y": 1020, "c": "red", "d": 1.2}
+  ]}
+ ]
+}
