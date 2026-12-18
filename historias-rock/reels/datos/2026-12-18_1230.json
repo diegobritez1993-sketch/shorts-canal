@@ -1,0 +1,223 @@
+{
+ "tema": "Ozzy Osbourne y el murciélago: Veterans Memorial Auditorium, Des Moines (Iowa), 20/1/1982, gira «Diary of a Madman»; un fan de 17 años (Mark Neal) tiró un murciélago al escenario; Ozzy creyó que era de goma y le mordió la cabeza; esa noche fue al hospital y empezó una serie de vacunas antirrábicas que siguió el resto de la gira; a Letterman le dijo que «fue un accidente»",
+ "fuente": "Fuentes: History.com · American Songwriter",
+ "url_fuente": "https://www.history.com/this-day-in-history/january-20/ozzy-osbourne-bites-bat-head",
+ "seed": 1298,
+ "bpm": 150,
+ "tono": 40,
+ "footer_y": 1360,
+ "escenas": [
+  {
+   "t0": 0.0,
+   "dur": 3.8,
+   "els": [
+    {
+     "s": "¿UN",
+     "f": "anton",
+     "size": 180,
+     "y": 690,
+     "slam": true
+    },
+    {
+     "s": "MURCIÉLAGO",
+     "f": "anton",
+     "size": 170,
+     "y": 870,
+     "d": 0.3,
+     "slam": true,
+     "c": "red"
+    },
+    {
+     "s": "DE GOMA?",
+     "f": "anton",
+     "size": 180,
+     "y": 1050,
+     "d": 0.6,
+     "slam": true
+    }
+   ]
+  },
+  {
+   "t0": 3.8,
+   "dur": 4.6,
+   "els": [
+    {
+     "s": "20 de enero de 1982, Des Moines (Iowa)",
+     "f": "type",
+     "size": 40,
+     "y": 660
+    },
+    {
+     "s": "OZZY",
+     "f": "anton",
+     "size": 190,
+     "y": 830,
+     "d": 0.4,
+     "slam": true,
+     "c": "red"
+    },
+    {
+     "s": "EN VIVO",
+     "f": "anton",
+     "size": 170,
+     "y": 1010,
+     "d": 0.7,
+     "slam": true,
+     "bar": 560
+    },
+    {
+     "s": "gira «Diary of a Madman»",
+     "f": "oswb",
+     "size": 46,
+     "y": 1195,
+     "d": 1.3
+    }
+   ]
+  },
+  {
+   "t0": 8.4,
+   "dur": 4.8,
+   "els": [
+    {
+     "s": "Un fan de 17 años le tira al escenario",
+     "f": "type",
+     "size": 40,
+     "y": 660
+    },
+    {
+     "s": "UN",
+     "f": "anton",
+     "size": 170,
+     "y": 840,
+     "d": 0.4,
+     "slam": true
+    },
+    {
+     "s": "MURCIÉLAGO",
+     "f": "anton",
+     "size": 170,
+     "y": 1020,
+     "d": 0.7,
+     "slam": true,
+     "c": "red"
+    },
+    {
+     "s": "y Ozzy pensó que era de juguete",
+     "f": "oswb",
+     "size": 46,
+     "y": 1190,
+     "d": 1.3
+    }
+   ]
+  },
+  {
+   "t0": 13.2,
+   "dur": 4.8,
+   "els": [
+    {
+     "s": "Para dar show, entonces...",
+     "f": "type",
+     "size": 48,
+     "y": 660
+    },
+    {
+     "s": "LE MUERDE",
+     "f": "anton",
+     "size": 170,
+     "y": 840,
+     "d": 0.4,
+     "slam": true
+    },
+    {
+     "s": "LA CABEZA",
+     "f": "anton",
+     "size": 170,
+     "y": 1020,
+     "d": 0.7,
+     "slam": true,
+     "c": "red",
+     "bar": 700
+    },
+    {
+     "s": "y no: era un murciélago de verdad",
+     "f": "oswb",
+     "size": 46,
+     "y": 1195,
+     "d": 1.3
+    }
+   ]
+  },
+  {
+   "t0": 18.0,
+   "dur": 4.8,
+   "els": [
+    {
+     "s": "Esa misma noche, al hospital:",
+     "f": "type",
+     "size": 46,
+     "y": 660
+    },
+    {
+     "s": "VACUNAS",
+     "f": "anton",
+     "size": 180,
+     "y": 840,
+     "d": 0.4,
+     "slam": true
+    },
+    {
+     "s": "ANTIRRÁBICAS",
+     "f": "anton",
+     "size": 140,
+     "y": 1020,
+     "d": 0.7,
+     "slam": true,
+     "c": "red"
+    },
+    {
+     "s": "y siguió con ellas el resto de la gira",
+     "f": "oswb",
+     "size": 44,
+     "y": 1190,
+     "d": 1.3
+    }
+   ]
+  },
+  {
+   "t0": 22.8,
+   "dur": 5.6,
+   "els": [
+    {
+     "s": "Años después, a David Letterman:",
+     "f": "type",
+     "size": 44,
+     "y": 640
+    },
+    {
+     "s": "«FUE UN",
+     "f": "anton",
+     "size": 170,
+     "y": 800,
+     "d": 0.4,
+     "slam": true
+    },
+    {
+     "s": "ACCIDENTE»",
+     "f": "anton",
+     "size": 170,
+     "y": 970,
+     "d": 0.7,
+     "slam": true,
+     "c": "red"
+    },
+    {
+     "s": "¿Lo sabías? Contame abajo",
+     "f": "type",
+     "size": 50,
+     "y": 1200,
+     "d": 1.6
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,213 @@
+{
+ "tema": "Top: 3 bandas del rock venezolano (selección): Sentimiento Muerto (Caracas, años 80, post-punk; debut «El amor ya no existe» 1987, producido por Fito Páez), Desorden Público (Caracas, 1985, Horacio Blanco y Caplís Chacín; nombre que se burla de los camiones de «Orden Público» de la Guardia Nacional; debut 1988, CBS), Zapato 3 (Caracas, Fernando Batoni y Javier Avellaneda; nombre por Ringo Starr diciendo en un documental que podrían haberse llamado «silla» o «zapato»; teloneros del primer gran show de Soda Stereo en Venezuela, Poliedro de Caracas, 1990)",
+ "fuente": "Fuentes: Wikipedia (Rock de Venezuela, Desorden Público, Zapato 3) · Buenamusica",
+ "url_fuente": "https://es.wikipedia.org/wiki/Rock_de_Venezuela",
+ "seed": 1299,
+ "bpm": 155,
+ "tono": 43,
+ "footer_y": 1360,
+ "escenas": [
+  {
+   "t0": 0.0,
+   "dur": 3.8,
+   "els": [
+    {
+     "s": "3 BANDAS",
+     "f": "anton",
+     "size": 190,
+     "y": 660,
+     "slam": true
+    },
+    {
+     "s": "DEL ROCK VENEZOLANO",
+     "f": "anton",
+     "size": 105,
+     "y": 850,
+     "d": 0.35,
+     "slam": true,
+     "c": "red"
+    },
+    {
+     "s": "que tenés que conocer",
+     "f": "type",
+     "size": 48,
+     "y": 1030,
+     "d": 1.0
+    }
+   ]
+  },
+  {
+   "t0": 3.8,
+   "dur": 6.8,
+   "els": [
+    {
+     "s": "#1 · Caracas, post-punk de los 80",
+     "f": "type",
+     "size": 42,
+     "y": 640
+    },
+    {
+     "s": "SENTIMIENTO",
+     "f": "anton",
+     "size": 150,
+     "y": 790,
+     "d": 0.35,
+     "slam": true,
+     "c": "red"
+    },
+    {
+     "s": "MUERTO",
+     "f": "anton",
+     "size": 150,
+     "y": 950,
+     "d": 0.6,
+     "slam": true,
+     "c": "red",
+     "bar": 480
+    },
+    {
+     "s": "debut: «El amor ya no existe» (1987)",
+     "f": "oswb",
+     "size": 40,
+     "y": 1110,
+     "d": 1.2
+    },
+    {
+     "s": "producido por Fito Páez",
+     "f": "type",
+     "size": 40,
+     "y": 1190,
+     "d": 2.0,
+     "c": "dim"
+    }
+   ]
+  },
+  {
+   "t0": 10.6,
+   "dur": 6.6,
+   "els": [
+    {
+     "s": "#2 · Caracas, 1985 · ska",
+     "f": "type",
+     "size": 46,
+     "y": 640
+    },
+    {
+     "s": "DESORDEN",
+     "f": "anton",
+     "size": 150,
+     "y": 780,
+     "d": 0.35,
+     "slam": true,
+     "c": "red"
+    },
+    {
+     "s": "PÚBLICO",
+     "f": "anton",
+     "size": 150,
+     "y": 970,
+     "d": 0.6,
+     "slam": true,
+     "c": "red",
+     "bar": 480
+    },
+    {
+     "s": "se burla de los camiones de «Orden Público»",
+     "f": "oswb",
+     "size": 36,
+     "y": 1125,
+     "d": 1.2
+    },
+    {
+     "s": "de la Guardia Nacional · debut en 1988",
+     "f": "type",
+     "size": 36,
+     "y": 1195,
+     "d": 2.0,
+     "c": "dim"
+    }
+   ]
+  },
+  {
+   "t0": 17.2,
+   "dur": 6.6,
+   "els": [
+    {
+     "s": "#3 · Caracas, rock de los 80",
+     "f": "type",
+     "size": 44,
+     "y": 640
+    },
+    {
+     "s": "ZAPATO 3",
+     "f": "anton",
+     "size": 180,
+     "y": 800,
+     "d": 0.35,
+     "slam": true,
+     "c": "red",
+     "bar": 620
+    },
+    {
+     "s": "nombre inspirado en una frase de Ringo Starr",
+     "f": "oswb",
+     "size": 36,
+     "y": 1030,
+     "d": 1.0
+    },
+    {
+     "s": "1990: teloneros de Soda Stereo",
+     "f": "oswb",
+     "size": 42,
+     "y": 1105,
+     "d": 1.4
+    },
+    {
+     "s": "en el Poliedro de Caracas",
+     "f": "type",
+     "size": 36,
+     "y": 1185,
+     "d": 2.0,
+     "c": "dim"
+    }
+   ]
+  },
+  {
+   "t0": 23.8,
+   "dur": 5.4,
+   "els": [
+    {
+     "s": "Una selección, no un ranking",
+     "f": "type",
+     "size": 46,
+     "y": 640,
+     "c": "dim"
+    },
+    {
+     "s": "¿CUÁL",
+     "f": "anton",
+     "size": 180,
+     "y": 790,
+     "d": 0.3,
+     "slam": true
+    },
+    {
+     "s": "AGREGARÍAS?",
+     "f": "anton",
+     "size": 160,
+     "y": 980,
+     "d": 0.6,
+     "slam": true,
+     "c": "red"
+    },
+    {
+     "s": "Contame abajo",
+     "f": "type",
+     "size": 52,
+     "y": 1170,
+     "d": 1.4
+    }
+   ]
+  }
+ ]
+}
