@@ -1,0 +1,211 @@
+{
+ "tema": "Top: 3 bandas del rock cubano (por año de inicio): Síntesis (1976, unión de Mike Porcel con integrantes del cuarteto vocal Tema 4, entre ellos Carlos Alfonso; debut «En busca de una nueva flor» 1978), Zeus (heavy metal, desde 1988; empezó a ensayar en el Patio de María, La Habana), Porno para Ricardo (La Habana, 1998, punk; una de las últimas bandas surgidas del Patio de María)",
+ "fuente": "Fuentes: OnCuba (2014, 2016) · The World/PRI (2014) · Wikipedia",
+ "url_fuente": "https://oncubanews.com/cultura/musica/sintesis-cuatro-decadas-de-laboratorio-sonoro",
+ "seed": 1302,
+ "bpm": 150,
+ "tono": 44,
+ "footer_y": 1360,
+ "escenas": [
+  {
+   "t0": 0.0,
+   "dur": 3.8,
+   "els": [
+    {
+     "s": "3 BANDAS",
+     "f": "anton",
+     "size": 190,
+     "y": 660,
+     "slam": true
+    },
+    {
+     "s": "DEL ROCK CUBANO",
+     "f": "anton",
+     "size": 120,
+     "y": 850,
+     "d": 0.35,
+     "slam": true,
+     "c": "red"
+    },
+    {
+     "s": "que tenés que conocer",
+     "f": "type",
+     "size": 48,
+     "y": 1030,
+     "d": 1.0
+    }
+   ]
+  },
+  {
+   "t0": 3.8,
+   "dur": 6.6,
+   "els": [
+    {
+     "s": "#1 · Cuba, 1976 · rock y fusión",
+     "f": "type",
+     "size": 42,
+     "y": 640
+    },
+    {
+     "s": "SÍNTESIS",
+     "f": "anton",
+     "size": 180,
+     "y": 800,
+     "d": 0.35,
+     "slam": true,
+     "c": "red",
+     "bar": 600
+    },
+    {
+     "s": "Mike Porcel + integrantes del cuarteto Tema 4",
+     "f": "oswb",
+     "size": 34,
+     "y": 1030,
+     "d": 1.0
+    },
+    {
+     "s": "debut: «En busca de una nueva flor»",
+     "f": "oswb",
+     "size": 40,
+     "y": 1105,
+     "d": 1.4
+    },
+    {
+     "s": "(1978)",
+     "f": "type",
+     "size": 40,
+     "y": 1185,
+     "d": 2.0,
+     "c": "dim"
+    }
+   ]
+  },
+  {
+   "t0": 10.4,
+   "dur": 6.6,
+   "els": [
+    {
+     "s": "#2 · La Habana, 1988 · heavy metal",
+     "f": "type",
+     "size": 40,
+     "y": 640
+    },
+    {
+     "s": "ZEUS",
+     "f": "anton",
+     "size": 200,
+     "y": 800,
+     "d": 0.35,
+     "slam": true,
+     "c": "red",
+     "bar": 420
+    },
+    {
+     "s": "empezaron a ensayar en 1988",
+     "f": "oswb",
+     "size": 42,
+     "y": 1030,
+     "d": 1.0
+    },
+    {
+     "s": "en el Patio de María",
+     "f": "oswb",
+     "size": 42,
+     "y": 1105,
+     "d": 1.4
+    },
+    {
+     "s": "un centro cultural de La Habana",
+     "f": "type",
+     "size": 36,
+     "y": 1185,
+     "d": 2.0,
+     "c": "dim"
+    }
+   ]
+  },
+  {
+   "t0": 17.0,
+   "dur": 6.6,
+   "els": [
+    {
+     "s": "#3 · La Habana, 1998 · punk",
+     "f": "type",
+     "size": 44,
+     "y": 640
+    },
+    {
+     "s": "PORNO PARA",
+     "f": "anton",
+     "size": 150,
+     "y": 790,
+     "d": 0.35,
+     "slam": true,
+     "c": "red"
+    },
+    {
+     "s": "RICARDO",
+     "f": "anton",
+     "size": 150,
+     "y": 960,
+     "d": 0.6,
+     "slam": true,
+     "c": "red",
+     "bar": 480
+    },
+    {
+     "s": "una de las últimas bandas",
+     "f": "oswb",
+     "size": 42,
+     "y": 1110,
+     "d": 1.2
+    },
+    {
+     "s": "salidas del Patio de María",
+     "f": "type",
+     "size": 38,
+     "y": 1190,
+     "d": 2.0,
+     "c": "dim"
+    }
+   ]
+  },
+  {
+   "t0": 23.6,
+   "dur": 5.4,
+   "els": [
+    {
+     "s": "Una selección, no un ranking",
+     "f": "type",
+     "size": 46,
+     "y": 640,
+     "c": "dim"
+    },
+    {
+     "s": "¿CUÁL",
+     "f": "anton",
+     "size": 180,
+     "y": 790,
+     "d": 0.3,
+     "slam": true
+    },
+    {
+     "s": "AGREGARÍAS?",
+     "f": "anton",
+     "size": 160,
+     "y": 980,
+     "d": 0.6,
+     "slam": true,
+     "c": "red"
+    },
+    {
+     "s": "Contame abajo",
+     "f": "type",
+     "size": 52,
+     "y": 1170,
+     "d": 1.4
+    }
+   ]
+  }
+ ]
+}

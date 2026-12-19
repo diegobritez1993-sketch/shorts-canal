@@ -1,0 +1,223 @@
+{
+ "tema": "Slayer, «Reign in Blood» (20/10/1986, Def Jam): 10 temas en menos de 29 minutos (28:55), producido por Rick Rubin; Columbia (distribuidora de Def Jam) se negó a distribuirlo por «Angel of Death»/el arte; lo distribuyó Geffen, pero sin poner su logo en el disco; disco de oro RIAA en 1992",
+ "fuente": "Fuentes: Loudwire (2022) · Wikipedia (Reign in Blood)",
+ "url_fuente": "https://loudwire.com/slayer-reign-in-blood-facts/",
+ "seed": 1301,
+ "bpm": 160,
+ "tono": 41,
+ "footer_y": 1360,
+ "escenas": [
+  {
+   "t0": 0.0,
+   "dur": 3.8,
+   "els": [
+    {
+     "s": "¿UN DISCO",
+     "f": "anton",
+     "size": 170,
+     "y": 690,
+     "slam": true
+    },
+    {
+     "s": "QUE NADIE",
+     "f": "anton",
+     "size": 170,
+     "y": 870,
+     "d": 0.3,
+     "slam": true,
+     "c": "red"
+    },
+    {
+     "s": "QUERÍA?",
+     "f": "anton",
+     "size": 180,
+     "y": 1050,
+     "d": 0.6,
+     "slam": true
+    }
+   ]
+  },
+  {
+   "t0": 3.8,
+   "dur": 4.8,
+   "els": [
+    {
+     "s": "Sale el 20 de octubre de 1986",
+     "f": "type",
+     "size": 42,
+     "y": 660
+    },
+    {
+     "s": "SLAYER",
+     "f": "anton",
+     "size": 190,
+     "y": 830,
+     "d": 0.4,
+     "slam": true,
+     "c": "red"
+    },
+    {
+     "s": "REIGN IN BLOOD",
+     "f": "anton",
+     "size": 120,
+     "y": 1000,
+     "d": 0.7,
+     "slam": true,
+     "bar": 640
+    },
+    {
+     "s": "producido por Rick Rubin para Def Jam",
+     "f": "oswb",
+     "size": 42,
+     "y": 1170,
+     "d": 1.3
+    }
+   ]
+  },
+  {
+   "t0": 8.6,
+   "dur": 4.8,
+   "els": [
+    {
+     "s": "Diez temas en total y dura...",
+     "f": "type",
+     "size": 42,
+     "y": 660
+    },
+    {
+     "s": "MENOS DE",
+     "f": "anton",
+     "size": 170,
+     "y": 840,
+     "d": 0.4,
+     "slam": true
+    },
+    {
+     "s": "29 MINUTOS",
+     "f": "anton",
+     "size": 170,
+     "y": 1020,
+     "d": 0.7,
+     "slam": true,
+     "c": "red"
+    },
+    {
+     "s": "28:55 de thrash sin respiro",
+     "f": "oswb",
+     "size": 46,
+     "y": 1190,
+     "d": 1.3
+    }
+   ]
+  },
+  {
+   "t0": 13.4,
+   "dur": 4.8,
+   "els": [
+    {
+     "s": "Pero Columbia, que distribuía a Def Jam...",
+     "f": "type",
+     "size": 36,
+     "y": 660
+    },
+    {
+     "s": "SE NEGÓ",
+     "f": "anton",
+     "size": 180,
+     "y": 840,
+     "d": 0.4,
+     "slam": true,
+     "c": "red"
+    },
+    {
+     "s": "A SACARLO",
+     "f": "anton",
+     "size": 170,
+     "y": 1020,
+     "d": 0.7,
+     "slam": true,
+     "bar": 640
+    },
+    {
+     "s": "por las letras y el arte del disco",
+     "f": "oswb",
+     "size": 44,
+     "y": 1190,
+     "d": 1.3
+    }
+   ]
+  },
+  {
+   "t0": 18.2,
+   "dur": 4.8,
+   "els": [
+    {
+     "s": "Al final lo distribuyó otra compañía:",
+     "f": "type",
+     "size": 40,
+     "y": 660
+    },
+    {
+     "s": "GEFFEN",
+     "f": "anton",
+     "size": 190,
+     "y": 840,
+     "d": 0.4,
+     "slam": true
+    },
+    {
+     "s": "SIN SU LOGO",
+     "f": "anton",
+     "size": 160,
+     "y": 1020,
+     "d": 0.7,
+     "slam": true,
+     "c": "red"
+    },
+    {
+     "s": "no puso su marca en el disco",
+     "f": "oswb",
+     "size": 46,
+     "y": 1190,
+     "d": 1.3
+    }
+   ]
+  },
+  {
+   "t0": 23.0,
+   "dur": 5.6,
+   "els": [
+    {
+     "s": "Y en 1992, en Estados Unidos:",
+     "f": "type",
+     "size": 44,
+     "y": 640
+    },
+    {
+     "s": "DISCO",
+     "f": "anton",
+     "size": 170,
+     "y": 800,
+     "d": 0.4,
+     "slam": true
+    },
+    {
+     "s": "DE ORO",
+     "f": "anton",
+     "size": 170,
+     "y": 970,
+     "d": 0.7,
+     "slam": true,
+     "c": "red"
+    },
+    {
+     "s": "¿Lo sabías? Contame abajo",
+     "f": "type",
+     "size": 50,
+     "y": 1200,
+     "d": 1.6
+    }
+   ]
+  }
+ ]
+}
