@@ -1,0 +1,43 @@
+{
+ "tema": "Top: 3 bandas del rock irlandés (por año de inicio): Taste (Cork, agosto 1966, Rory Gallagher; teloneros de la despedida de Cream, nov. 1968; Isla de Wight 1970), Thin Lizzy (Dublín, 1969, Phil Lynott y Brian Downey; nombre por el robot «Tin Lizzie» de la revista The Dandy; «Whiskey in the Jar» #6 Reino Unido, feb. 1973), The Cranberries (Limerick, 1989, como The Cranberry Saw Us; Dolores O'Riordan entró a mediados de 1990; «Linger» #8 Billboard Hot 100)",
+ "fuente": "Fuentes: Wikipedia (Taste; Thin Lizzy; The Cranberries)",
+ "url_fuente": "https://en.wikipedia.org/wiki/Thin_Lizzy",
+ "seed": 1312,
+ "bpm": 150,
+ "tono": 43,
+ "footer_y": 1360,
+ "escenas": [
+  {"t0": 0.0, "dur": 3.8, "els": [
+   {"s": "3 BANDAS", "f": "anton", "size": 190, "y": 660, "slam": true},
+   {"s": "DEL ROCK IRLANDÉS", "f": "anton", "size": 110, "y": 850, "d": 0.35, "slam": true, "c": "red"},
+   {"s": "que tenés que conocer", "f": "type", "size": 48, "y": 1030, "d": 1.0}
+  ]},
+  {"t0": 3.8, "dur": 6.6, "els": [
+   {"s": "#1 · Cork, 1966 · blues rock", "f": "type", "size": 44, "y": 640},
+   {"s": "TASTE", "f": "anton", "size": 200, "y": 800, "d": 0.35, "slam": true, "c": "red", "bar": 480},
+   {"s": "el trío de Rory Gallagher", "f": "oswb", "size": 42, "y": 1030, "d": 1.0},
+   {"s": "teloneros de la despedida de Cream", "f": "oswb", "size": 40, "y": 1105, "d": 1.4},
+   {"s": "(noviembre de 1968)", "f": "type", "size": 40, "y": 1185, "d": 2.0, "c": "dim"}
+  ]},
+  {"t0": 10.4, "dur": 6.6, "els": [
+   {"s": "#2 · Dublín, 1969 · hard rock", "f": "type", "size": 44, "y": 640},
+   {"s": "THIN LIZZY", "f": "anton", "size": 170, "y": 800, "d": 0.35, "slam": true, "c": "red", "bar": 620},
+   {"s": "Phil Lynott y Brian Downey", "f": "oswb", "size": 42, "y": 1030, "d": 1.0},
+   {"s": "nombre: un robot de la revista The Dandy", "f": "oswb", "size": 38, "y": 1105, "d": 1.4},
+   {"s": "«Whiskey in the Jar»: #6 en UK (1973)", "f": "type", "size": 36, "y": 1185, "d": 2.0, "c": "dim"}
+  ]},
+  {"t0": 17.0, "dur": 6.6, "els": [
+   {"s": "#3 · Limerick, 1989 · rock alternativo", "f": "type", "size": 38, "y": 640},
+   {"s": "THE", "f": "anton", "size": 130, "y": 770, "d": 0.35, "slam": true},
+   {"s": "CRANBERRIES", "f": "anton", "size": 150, "y": 920, "d": 0.6, "slam": true, "c": "red", "bar": 700},
+   {"s": "empezaron como The Cranberry Saw Us", "f": "oswb", "size": 40, "y": 1100, "d": 1.2},
+   {"s": "Dolores O'Riordan entró en 1990", "f": "type", "size": 38, "y": 1185, "d": 2.0, "c": "dim"}
+  ]},
+  {"t0": 23.6, "dur": 5.4, "els": [
+   {"s": "Una selección, no un ranking", "f": "type", "size": 46, "y": 640, "c": "dim"},
+   {"s": "¿CUÁL", "f": "anton", "size": 180, "y": 790, "d": 0.3, "slam": true},
+   {"s": "AGREGARÍAS?", "f": "anton", "size": 160, "y": 980, "d": 0.6, "slam": true, "c": "red"},
+   {"s": "Contame abajo", "f": "type", "size": 52, "y": 1170, "d": 1.4}
+  ]}
+ ]
+}
