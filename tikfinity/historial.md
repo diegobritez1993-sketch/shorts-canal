@@ -62,6 +62,10 @@
 | 2026-12-19 | 21:00 | Short | ¿Jugás Minecraft solo? Conectalo a TikFinity con el mod | publicados/s45_mc_mod.mp4 |
 | 2026-12-20 | 21:00 | Short | ¿Minecraft no conecta a TikFinity? Lo que dice la FAQ | publicados/s46_mc_faq.mp4 |
 | 2026-12-21 | 21:00 | Short | Regalos que invocan mobs en tu Minecraft (TikFinity) | publicados/s47_mc_regalos.mp4 |
+| 2026-12-22 | 18:30 | Largo | Que los REGALOS cambien tu ESCENA de OBS: automatizá tu live con TikFinity (2026) | publicados/tikfinity_live_automatico.mp4 |
+| 2026-12-22 | 21:00 | Short | Un regalo y cambia la escena de OBS (TikFinity) | publicados/s48_escena_obs.mp4 |
+| 2026-12-23 | 21:00 | Short | ¿Llegaste a la meta? Que se festeje sola (TikFinity) | publicados/s49_meta_accion.mp4 |
+| 2026-12-24 | 21:00 | Short | Live de Nochebuena: un regalo activa tu decoración (TikFinity) | publicados/s50_nochebuena.mp4 |
 
 Temas ya cubiertos: configuración general, conexión/offline, puntos y niveles, bono suscriptores,
 OBS, Streamer.bot, Minecraft, superposiciones, metas (likes, follows, shares, viewers, subs),
@@ -76,5 +80,6 @@ tour del menú para principiantes (barra de íconos: Comenzar, Configuración, S
 especial Año Nuevo / live temático (meta de likes con título de fiesta, sorteo con meta de follows, meta Nuevos suscriptores PRO con título propio, moneda de temporada en Sistema de Puntos, Objetivos personalizados PRO controlados por Acciones y Eventos, Regalo Overlays y Últimos X),
 live chico / pocos viewers (meta Viewer Count chica con título propio, meta de Shares con premio en el título, puntos por compartir y por minuto de chat, Últimos X y Número de seguidores para agradecer, Canales en directo para sacar ideas, sorteo chico con meta de follows),
 Minecraft a fondo (dónde está Conexión con Minecraft, Ejecutar Comando de Minecraft en Acciones, mod Fabric solo un jugador con Fabric API + Cloth Config, plugin ServerTap en Bukkit/Spigot/PaperMC, nombre de jugador y @a, key del config.yml, IP/puerto 4567/Probar Conexión, FAQ de Minecraft),
+live automático (Cambiar Escena / Activar Fuente de OBS por regalos, Acciones de Streamer.bot desde TikFinity, Voicemod y simulación de teclas como acciones, «Acción al alcanzar» de las metas, fuente navideña por regalo),
 checklist antes del live (usuario sin @, Acceso Rápido habilitado, capturar audio en OBS con Captura de audio de aplicación y en LIVE Studio ocultando la fuente, Probar Conexión OBS, Test de metas/overlays, live primero y después Conectar, cartel offline).
-Próximo número de Short: s48. Próximo episodio largo: ep.14 (long14.py, prefijo l14_). Ep.13 scripts en motor/ (long13.py, l13_audio.py, shorts13.py, thumb13.py, sheet_s13.py; hojas de contacto: sheet.py long4 out.png / sheet_s.py nombres).
+Próximo número de Short: s51. Próximo episodio largo: ep.15 (long15.py, prefijo l15_). Ep.14 scripts en motor/ (long14.py, l14_audio.py, shorts14.py, thumb14.py, sheet_s14.py; hojas de contacto: sheet.py long14 out.png / sheet_s14.py nombres).
