@@ -1,0 +1,35 @@
+{
+ "tema": "Vox Dei (Quilmes, 1967; Ricardo Soulé, Willy Quiroga, Yodi Godoy, Rubén Basoalto) grabó en 1970 un disco basado en la Biblia, con unas 150 horas de estudio; la Iglesia los convocó para saber qué se traían entre manos y terminó alentando a los jóvenes a escucharlo. «La Biblia», disco doble, salió el 15/3/1971.",
+ "fuente": "Fuente: Diario Río Negro, «50 años de La Biblia, la obra absoluta de Vox Dei» (2021)",
+ "url_fuente": "https://www.rionegro.com.ar/50-anos-de-la-biblia-la-obra-absoluta-de-vox-dei-1735601/",
+ "seed": 1221,
+ "bpm": 132,
+ "tono": 42,
+ "escenas": [
+  {"t0": 0.0, "dur": 3.0, "els": [
+    {"s": "POCOS", "f": "anton", "size": 190, "y": 820, "slam": true},
+    {"s": "LO SABEN", "f": "anton", "size": 190, "y": 1020, "c": "red", "slam": true, "d": 0.35}
+  ]},
+  {"t0": 3.0, "dur": 3.5, "els": [
+    {"s": "Argentina, 1970. Una banda", "f": "type", "size": 46, "y": 640},
+    {"s": "de rock de Quilmes:", "f": "type", "size": 46, "y": 705, "d": 0.4},
+    {"s": "VOX DEI", "f": "anton", "size": 190, "y": 880, "slam": true, "d": 0.9}
+  ]},
+  {"t0": 6.5, "dur": 3.6, "els": [
+    {"s": "Pasó unas 150 horas de estudio", "f": "type", "size": 44, "y": 640},
+    {"s": "para llevar al rock", "f": "type", "size": 44, "y": 700, "d": 0.4},
+    {"s": "LA BIBLIA", "f": "anton", "size": 180, "y": 880, "c": "red", "slam": true, "d": 0.9}
+  ]},
+  {"t0": 10.1, "dur": 3.8, "els": [
+    {"s": "La Iglesia se enteró y los llamó", "f": "type", "size": 44, "y": 640},
+    {"s": "para saber qué tramaban.", "f": "type", "size": 44, "y": 700, "d": 0.4},
+    {"s": "¿CENSURA?", "f": "anton", "size": 180, "y": 880, "slam": true, "d": 1.0}
+  ]},
+  {"t0": 13.9, "dur": 4.1, "els": [
+    {"s": "Al revés: alentó a los jóvenes", "f": "type", "size": 44, "y": 640},
+    {"s": "a escuchar el disco.", "f": "type", "size": 44, "y": 700, "d": 0.4},
+    {"s": "1971", "f": "anton", "size": 190, "y": 870, "c": "red", "slam": true, "d": 0.9},
+    {"s": "sale «La Biblia», disco doble", "f": "oswb", "size": 54, "y": 1050, "d": 1.4}
+  ]}
+ ]
+}
