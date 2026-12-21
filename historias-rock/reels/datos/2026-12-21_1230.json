@@ -1,0 +1,221 @@
+{
+ "tema": "Boston: Tom Scholz, ingeniero de Polaroid, grabó casi todo el disco debut (1976) en el sótano de su casa de Watertown (Massachusetts) mientras Epic creía que se hacía en Los Ángeles; el productor John Boylan fue cómplice; las voces se grabaron en Los Ángeles; 17 platinos en EE.UU.",
+ "fuente": "Fuentes: Louder (entrevista a Tom Scholz) · Far Out · Wikipedia (Boston, álbum)",
+ "url_fuente": "https://www.loudersound.com/features/boston-tom-scholz-first-album-interview",
+ "seed": 1321,
+ "bpm": 140,
+ "tono": 41,
+ "footer_y": 1360,
+ "escenas": [
+  {
+   "t0": 0,
+   "dur": 3.8,
+   "els": [
+    {
+     "s": "¿UN DISCO",
+     "f": "anton",
+     "size": 170,
+     "y": 690,
+     "slam": true
+    },
+    {
+     "s": "DE SÓTANO",
+     "f": "anton",
+     "size": 170,
+     "y": 870,
+     "d": 0.3,
+     "slam": true,
+     "c": "red"
+    },
+    {
+     "s": "ENGAÑÓ A UN SELLO?",
+     "f": "anton",
+     "size": 110,
+     "y": 1040,
+     "d": 0.6,
+     "slam": true
+    }
+   ]
+  },
+  {
+   "t0": 3.8,
+   "dur": 4.8,
+   "els": [
+    {
+     "s": "Massachusetts, años 70",
+     "f": "type",
+     "size": 44,
+     "y": 640
+    },
+    {
+     "s": "TOM SCHOLZ",
+     "f": "anton",
+     "size": 165,
+     "y": 810,
+     "d": 0.4,
+     "slam": true,
+     "c": "red",
+     "bar": 620
+    },
+    {
+     "s": "ingeniero en Polaroid",
+     "f": "oswb",
+     "size": 48,
+     "y": 1030,
+     "d": 1.0
+    },
+    {
+     "s": "con su sueldo pagaba sus demos",
+     "f": "oswb",
+     "size": 44,
+     "y": 1110,
+     "d": 1.5
+    }
+   ]
+  },
+  {
+   "t0": 8.6,
+   "dur": 4.8,
+   "els": [
+    {
+     "s": "Epic lo fichó, pero quería grabar en...",
+     "f": "type",
+     "size": 38,
+     "y": 660
+    },
+    {
+     "s": "LOS",
+     "f": "anton",
+     "size": 160,
+     "y": 820,
+     "d": 0.4,
+     "slam": true
+    },
+    {
+     "s": "ÁNGELES",
+     "f": "anton",
+     "size": 190,
+     "y": 1000,
+     "d": 0.7,
+     "slam": true,
+     "c": "red"
+    },
+    {
+     "s": "con un productor profesional",
+     "f": "oswb",
+     "size": 46,
+     "y": 1190,
+     "d": 1.3
+    }
+   ]
+  },
+  {
+   "t0": 13.4,
+   "dur": 5.0,
+   "els": [
+    {
+     "s": "El productor John Boylan le propuso:",
+     "f": "type",
+     "size": 40,
+     "y": 640
+    },
+    {
+     "s": "GRABÁ EN",
+     "f": "anton",
+     "size": 160,
+     "y": 800,
+     "d": 0.4,
+     "slam": true
+    },
+    {
+     "s": "TU SÓTANO",
+     "f": "anton",
+     "size": 180,
+     "y": 980,
+     "d": 0.7,
+     "slam": true,
+     "c": "red",
+     "bar": 600
+    },
+    {
+     "s": "y no se lo contamos a nadie",
+     "f": "oswb",
+     "size": 48,
+     "y": 1190,
+     "d": 1.4
+    }
+   ]
+  },
+  {
+   "t0": 18.4,
+   "dur": 5.0,
+   "els": [
+    {
+     "s": "La banda viajó a Los Ángeles...",
+     "f": "type",
+     "size": 42,
+     "y": 640
+    },
+    {
+     "s": "DE SEÑUELO",
+     "f": "anton",
+     "size": 170,
+     "y": 820,
+     "d": 0.4,
+     "slam": true,
+     "c": "red"
+    },
+    {
+     "s": "allá grabaron un tema y las voces;",
+     "f": "oswb",
+     "size": 44,
+     "y": 1010,
+     "d": 1.2
+    },
+    {
+     "s": "casi todo lo demás salió del sótano",
+     "f": "oswb",
+     "size": 44,
+     "y": 1085,
+     "d": 1.6
+    }
+   ]
+  },
+  {
+   "t0": 23.4,
+   "dur": 5.8,
+   "els": [
+    {
+     "s": "«Boston» · agosto de 1976",
+     "f": "type",
+     "size": 46,
+     "y": 630
+    },
+    {
+     "s": "17 PLATINOS",
+     "f": "anton",
+     "size": 165,
+     "y": 800,
+     "d": 0.4,
+     "slam": true,
+     "c": "red",
+     "bar": 640
+    },
+    {
+     "s": "solo en Estados Unidos",
+     "f": "oswb",
+     "size": 48,
+     "y": 1010,
+     "d": 1.0
+    },
+    {
+     "s": "¿Lo sabías? Contame abajo",
+     "f": "type",
+     "size": 50,
+     "y": 1170,
+     "d": 1.8
+    }
+   ]
+  }
+ ]
+}

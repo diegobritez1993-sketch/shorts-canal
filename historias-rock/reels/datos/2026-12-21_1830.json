@@ -1,0 +1,209 @@
+{
+ "tema": "Top: 3 bandas del rock francés (por año de inicio): Magma (París, 1969), Trust (París, 1977), Gojira (Ondres, 1996)",
+ "fuente": "Fuentes: Wikipedia (Magma; Trust; Antisocial; Gojira)",
+ "url_fuente": "https://en.wikipedia.org/wiki/Gojira_(band)",
+ "seed": 1322,
+ "bpm": 155,
+ "tono": 39,
+ "footer_y": 1360,
+ "escenas": [
+  {
+   "t0": 0,
+   "dur": 3.8,
+   "els": [
+    {
+     "s": "3 BANDAS",
+     "f": "anton",
+     "size": 190,
+     "y": 660,
+     "slam": true
+    },
+    {
+     "s": "DEL ROCK FRANCÉS",
+     "f": "anton",
+     "size": 115,
+     "y": 850,
+     "d": 0.35,
+     "slam": true,
+     "c": "red"
+    },
+    {
+     "s": "que tenés que conocer",
+     "f": "type",
+     "size": 48,
+     "y": 1030,
+     "d": 1.0
+    }
+   ]
+  },
+  {
+   "t0": 3.8,
+   "dur": 6.6,
+   "els": [
+    {
+     "s": "#1 · París, 1969 · progresivo",
+     "f": "type",
+     "size": 44,
+     "y": 640
+    },
+    {
+     "s": "MAGMA",
+     "f": "anton",
+     "size": 200,
+     "y": 800,
+     "d": 0.35,
+     "slam": true,
+     "c": "red",
+     "bar": 520
+    },
+    {
+     "s": "su baterista, Christian Vander,",
+     "f": "oswb",
+     "size": 44,
+     "y": 1030,
+     "d": 1.0
+    },
+    {
+     "s": "inventó un idioma: el kobaïano",
+     "f": "oswb",
+     "size": 44,
+     "y": 1105,
+     "d": 1.4
+    },
+    {
+     "s": "y cantan casi todo en esa lengua",
+     "f": "type",
+     "size": 40,
+     "y": 1185,
+     "d": 2.0,
+     "c": "dim"
+    }
+   ]
+  },
+  {
+   "t0": 10.4,
+   "dur": 6.6,
+   "els": [
+    {
+     "s": "#2 · París, 1977 · hard rock",
+     "f": "type",
+     "size": 44,
+     "y": 640
+    },
+    {
+     "s": "TRUST",
+     "f": "anton",
+     "size": 200,
+     "y": 800,
+     "d": 0.35,
+     "slam": true,
+     "c": "red",
+     "bar": 480
+    },
+    {
+     "s": "su himno: «Antisocial» (1980)",
+     "f": "oswb",
+     "size": 46,
+     "y": 1030,
+     "d": 1.0
+    },
+    {
+     "s": "Anthrax lo versionó en 1988",
+     "f": "oswb",
+     "size": 44,
+     "y": 1105,
+     "d": 1.4
+    },
+    {
+     "s": "Nicko McBrain tocó acá antes de Maiden",
+     "f": "type",
+     "size": 36,
+     "y": 1185,
+     "d": 2.0,
+     "c": "dim"
+    }
+   ]
+  },
+  {
+   "t0": 17.0,
+   "dur": 6.6,
+   "els": [
+    {
+     "s": "#3 · Ondres, 1996 · metal",
+     "f": "type",
+     "size": 44,
+     "y": 640
+    },
+    {
+     "s": "GOJIRA",
+     "f": "anton",
+     "size": 200,
+     "y": 800,
+     "d": 0.35,
+     "slam": true,
+     "c": "red",
+     "bar": 520
+    },
+    {
+     "s": "hasta 2001 se llamó Godzilla",
+     "f": "oswb",
+     "size": 46,
+     "y": 1030,
+     "d": 1.0
+    },
+    {
+     "s": "París 2024: primera banda de metal",
+     "f": "oswb",
+     "size": 42,
+     "y": 1105,
+     "d": 1.4
+    },
+    {
+     "s": "en la apertura de unos Juegos Olímpicos",
+     "f": "type",
+     "size": 36,
+     "y": 1185,
+     "d": 2.0,
+     "c": "dim"
+    }
+   ]
+  },
+  {
+   "t0": 23.6,
+   "dur": 5.4,
+   "els": [
+    {
+     "s": "Una selección, no un ranking",
+     "f": "type",
+     "size": 46,
+     "y": 640,
+     "c": "dim"
+    },
+    {
+     "s": "¿CUÁL",
+     "f": "anton",
+     "size": 180,
+     "y": 790,
+     "d": 0.3,
+     "slam": true
+    },
+    {
+     "s": "AGREGARÍAS?",
+     "f": "anton",
+     "size": 160,
+     "y": 980,
+     "d": 0.6,
+     "slam": true,
+     "c": "red"
+    },
+    {
+     "s": "Contame abajo",
+     "f": "type",
+     "size": 52,
+     "y": 1170,
+     "d": 1.4
+    }
+   ]
+  }
+ ]
+}
