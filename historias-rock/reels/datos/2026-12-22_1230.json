@@ -1,0 +1,229 @@
+{
+ "tema": "Malvinas 1982: con la guerra, la dictadura prohibió pasar música en inglés en las radios; el rock nacional ganó aire; Festival de la Solidaridad Latinoamericana (16/5/1982, Obras Sanitarias, ~60.000 personas, entrada con donaciones para los soldados); Virus y Los Violadores no participaron; LPs de rock argentino: 37 (1981) → 63 (1982)",
+ "fuente": "Fuentes: AP/Infobae (2022) · La Capital MdP",
+ "url_fuente": "https://www.infobae.com/historias/2022/05/27/hace-40-anos-la-guerra-malvinas-falkland-transformo-el-rock-latino/",
+ "seed": 1323,
+ "bpm": 140,
+ "tono": 42,
+ "footer_y": 1360,
+ "escenas": [
+  {
+   "t0": 0,
+   "dur": 3.8,
+   "els": [
+    {
+     "s": "¿UNA GUERRA",
+     "f": "anton",
+     "size": 170,
+     "y": 690,
+     "slam": true
+    },
+    {
+     "s": "SILENCIÓ",
+     "f": "anton",
+     "size": 170,
+     "y": 870,
+     "d": 0.3,
+     "slam": true,
+     "c": "red"
+    },
+    {
+     "s": "AL ROCK EN INGLÉS?",
+     "f": "anton",
+     "size": 110,
+     "y": 1040,
+     "d": 0.6,
+     "slam": true
+    }
+   ]
+  },
+  {
+   "t0": 3.8,
+   "dur": 4.8,
+   "els": [
+    {
+     "s": "Argentina, abril de 1982",
+     "f": "type",
+     "size": 44,
+     "y": 640
+    },
+    {
+     "s": "MALVINAS",
+     "f": "anton",
+     "size": 175,
+     "y": 810,
+     "d": 0.4,
+     "slam": true,
+     "c": "red",
+     "bar": 640
+    },
+    {
+     "s": "empieza la guerra",
+     "f": "oswb",
+     "size": 48,
+     "y": 1030,
+     "d": 1.0
+    },
+    {
+     "s": "con el Reino Unido",
+     "f": "oswb",
+     "size": 48,
+     "y": 1110,
+     "d": 1.5
+    }
+   ]
+  },
+  {
+   "t0": 8.6,
+   "dur": 4.8,
+   "els": [
+    {
+     "s": "La dictadura ordena a las radios:",
+     "f": "type",
+     "size": 40,
+     "y": 640
+    },
+    {
+     "s": "NADA EN",
+     "f": "anton",
+     "size": 165,
+     "y": 810,
+     "d": 0.4,
+     "slam": true
+    },
+    {
+     "s": "INGLÉS",
+     "f": "anton",
+     "size": 190,
+     "y": 990,
+     "d": 0.7,
+     "slam": true,
+     "c": "red"
+    },
+    {
+     "s": "ni una canción cantada en inglés",
+     "f": "oswb",
+     "size": 44,
+     "y": 1190,
+     "d": 1.3
+    }
+   ]
+  },
+  {
+   "t0": 13.4,
+   "dur": 4.8,
+   "els": [
+    {
+     "s": "¿Y qué pasaban entonces?",
+     "f": "type",
+     "size": 44,
+     "y": 640
+    },
+    {
+     "s": "ROCK",
+     "f": "anton",
+     "size": 170,
+     "y": 810,
+     "d": 0.4,
+     "slam": true
+    },
+    {
+     "s": "NACIONAL",
+     "f": "anton",
+     "size": 180,
+     "y": 990,
+     "d": 0.7,
+     "slam": true,
+     "c": "red",
+     "bar": 620
+    },
+    {
+     "s": "discos de rock argentino: 37 en 1981, 63 en 1982",
+     "f": "oswb",
+     "size": 36,
+     "y": 1190,
+     "d": 1.3
+    }
+   ]
+  },
+  {
+   "t0": 18.2,
+   "dur": 5.2,
+   "els": [
+    {
+     "s": "16 de mayo de 1982 · Obras",
+     "f": "type",
+     "size": 42,
+     "y": 640
+    },
+    {
+     "s": "60.000",
+     "f": "anton",
+     "size": 190,
+     "y": 820,
+     "d": 0.4,
+     "slam": true,
+     "c": "red"
+    },
+    {
+     "s": "en el Festival de la Solidaridad;",
+     "f": "oswb",
+     "size": 42,
+     "y": 1010,
+     "d": 1.1
+    },
+    {
+     "s": "la entrada: donaciones para los soldados",
+     "f": "oswb",
+     "size": 42,
+     "y": 1085,
+     "d": 1.5
+    },
+    {
+     "s": "Virus y Los Violadores no fueron",
+     "f": "type",
+     "size": 38,
+     "y": 1165,
+     "c": "dim",
+     "d": 2.0
+    }
+   ]
+  },
+  {
+   "t0": 23.4,
+   "dur": 5.8,
+   "els": [
+    {
+     "s": "Un capítulo que todavía se discute",
+     "f": "type",
+     "size": 42,
+     "y": 630
+    },
+    {
+     "s": "RADIO",
+     "f": "anton",
+     "size": 170,
+     "y": 800,
+     "d": 0.4,
+     "slam": true
+    },
+    {
+     "s": "EN CASTELLANO",
+     "f": "anton",
+     "size": 120,
+     "y": 975,
+     "d": 0.7,
+     "slam": true,
+     "c": "red"
+    },
+    {
+     "s": "¿Lo sabías? Contame abajo",
+     "f": "type",
+     "size": 50,
+     "y": 1170,
+     "d": 1.6
+    }
+   ]
+  }
+ ]
+}

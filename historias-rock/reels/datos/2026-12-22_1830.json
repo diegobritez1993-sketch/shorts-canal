@@ -1,0 +1,210 @@
+{
+ "tema": "Top: 3 bandas del rock ruso/soviético (por año de inicio): Mashina Vremeni (Moscú, 1969; nombre en plural imitando a Beatles/Stones; primeros discos grabados de forma ilegal, primer LP oficial 1986), Kino (Leningrado, 1981; antes «Garin y los Hiperboloides»; «Gruppa krovi» 1988), Aria (Moscú, 1985; «el Iron Maiden ruso»; debut «Mania Velichiya» 1985)",
+ "fuente": "Fuentes: Wikipedia (Mashina Vremeni; Kino; Aria)",
+ "url_fuente": "https://en.wikipedia.org/wiki/Kino_(band)",
+ "seed": 1324,
+ "bpm": 150,
+ "tono": 40,
+ "footer_y": 1360,
+ "escenas": [
+  {
+   "t0": 0,
+   "dur": 3.8,
+   "els": [
+    {
+     "s": "3 BANDAS",
+     "f": "anton",
+     "size": 190,
+     "y": 660,
+     "slam": true
+    },
+    {
+     "s": "DEL ROCK RUSO",
+     "f": "anton",
+     "size": 125,
+     "y": 850,
+     "d": 0.35,
+     "slam": true,
+     "c": "red"
+    },
+    {
+     "s": "que sonaron en plena URSS",
+     "f": "type",
+     "size": 48,
+     "y": 1030,
+     "d": 1.0
+    }
+   ]
+  },
+  {
+   "t0": 3.8,
+   "dur": 6.6,
+   "els": [
+    {
+     "s": "#1 · Moscú, 1969 · rock",
+     "f": "type",
+     "size": 44,
+     "y": 640
+    },
+    {
+     "s": "MASHINA",
+     "f": "anton",
+     "size": 190,
+     "y": 790,
+     "d": 0.35,
+     "slam": true,
+     "c": "red"
+    },
+    {
+     "s": "VREMENI",
+     "f": "anton",
+     "size": 150,
+     "y": 960,
+     "d": 0.6,
+     "slam": true,
+     "bar": 520
+    },
+    {
+     "s": "«Máquina del Tiempo»",
+     "f": "oswb",
+     "size": 46,
+     "y": 1110,
+     "d": 1.2
+    },
+    {
+     "s": "sus primeros discos circularon ilegalmente",
+     "f": "type",
+     "size": 34,
+     "y": 1190,
+     "c": "dim",
+     "d": 1.8
+    }
+   ]
+  },
+  {
+   "t0": 10.4,
+   "dur": 6.6,
+   "els": [
+    {
+     "s": "#2 · Leningrado, 1981 · post-punk",
+     "f": "type",
+     "size": 42,
+     "y": 640
+    },
+    {
+     "s": "KINO",
+     "f": "anton",
+     "size": 210,
+     "y": 800,
+     "d": 0.35,
+     "slam": true,
+     "c": "red",
+     "bar": 440
+    },
+    {
+     "s": "antes: «Garin y los Hiperboloides»",
+     "f": "oswb",
+     "size": 42,
+     "y": 1030,
+     "d": 1.0
+    },
+    {
+     "s": "su cantante: Viktor Tsoi",
+     "f": "oswb",
+     "size": 44,
+     "y": 1105,
+     "d": 1.4
+    },
+    {
+     "s": "pico de fama: «Gruppa krovi» (1988)",
+     "f": "type",
+     "size": 38,
+     "y": 1185,
+     "c": "dim",
+     "d": 2.0
+    }
+   ]
+  },
+  {
+   "t0": 17.0,
+   "dur": 6.6,
+   "els": [
+    {
+     "s": "#3 · Moscú, 1985 · heavy metal",
+     "f": "type",
+     "size": 42,
+     "y": 640
+    },
+    {
+     "s": "ARIA",
+     "f": "anton",
+     "size": 210,
+     "y": 800,
+     "d": 0.35,
+     "slam": true,
+     "c": "red",
+     "bar": 440
+    },
+    {
+     "s": "debut: «Mania Velichiya» (1985)",
+     "f": "oswb",
+     "size": 44,
+     "y": 1030,
+     "d": 1.0
+    },
+    {
+     "s": "la prensa la llamó",
+     "f": "oswb",
+     "size": 44,
+     "y": 1105,
+     "d": 1.4
+    },
+    {
+     "s": "«el Iron Maiden ruso»",
+     "f": "type",
+     "size": 40,
+     "y": 1185,
+     "c": "dim",
+     "d": 2.0
+    }
+   ]
+  },
+  {
+   "t0": 23.6,
+   "dur": 5.4,
+   "els": [
+    {
+     "s": "Una selección, no un ranking",
+     "f": "type",
+     "size": 46,
+     "y": 640,
+     "c": "dim"
+    },
+    {
+     "s": "¿CUÁL",
+     "f": "anton",
+     "size": 180,
+     "y": 790,
+     "d": 0.3,
+     "slam": true
+    },
+    {
+     "s": "AGREGARÍAS?",
+     "f": "anton",
+     "size": 160,
+     "y": 980,
+     "d": 0.6,
+     "slam": true,
+     "c": "red"
+    },
+    {
+     "s": "Contame abajo",
+     "f": "type",
+     "size": 52,
+     "y": 1170,
+     "d": 1.4
+    }
+   ]
+  }
+ ]
+}
