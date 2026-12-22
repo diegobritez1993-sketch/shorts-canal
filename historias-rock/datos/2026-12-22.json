@@ -1,0 +1,150 @@
+{
+ "tema": "«Christmas Eve/Sarajevo 12/24» salió primero en 1995 en «Dead Winter Dead», disco de la banda de heavy metal Savatage; mezcla «God Rest Ye Merry, Gentlemen» y «Carol of the Bells» y está inspirada en el chelista Vedran Smailović, que tocaba entre las ruinas de Sarajevo durante la guerra de Bosnia. En 1996 Paul O'Neill, Jon Oliva y Robert Kinkel la llevaron al debut de la Trans-Siberian Orchestra, «Christmas Eve and Other Stories». 3x platino RIAA.",
+ "fuente": "Fuente: Wikipedia, «Christmas Eve/Sarajevo 12/24»; Songfacts",
+ "url_fuente": "https://en.wikipedia.org/wiki/Christmas_Eve/Sarajevo_12/24",
+ "seed": 1222,
+ "bpm": 150,
+ "tono": 40,
+ "escenas": [
+  {
+   "t0": 0.0,
+   "dur": 3.0,
+   "els": [
+    {
+     "s": "¿SABÍAS",
+     "f": "anton",
+     "size": 190,
+     "y": 820,
+     "slam": true
+    },
+    {
+     "s": "QUE...?",
+     "f": "anton",
+     "size": 190,
+     "y": 1020,
+     "c": "red",
+     "slam": true,
+     "d": 0.35
+    }
+   ]
+  },
+  {
+   "t0": 3.0,
+   "dur": 3.6,
+   "els": [
+    {
+     "s": "«Christmas Eve/Sarajevo 12/24»,",
+     "f": "type",
+     "size": 46,
+     "y": 640
+    },
+    {
+     "s": "el villancico rockero, nació en",
+     "f": "type",
+     "size": 46,
+     "y": 705,
+     "d": 0.4
+    },
+    {
+     "s": "EL METAL",
+     "f": "anton",
+     "size": 190,
+     "y": 880,
+     "c": "red",
+     "slam": true,
+     "d": 1.0
+    }
+   ]
+  },
+  {
+   "t0": 6.6,
+   "dur": 3.6,
+   "els": [
+    {
+     "s": "1995: la banda de heavy metal",
+     "f": "type",
+     "size": 46,
+     "y": 640
+    },
+    {
+     "s": "lo grabó en «Dead Winter Dead»",
+     "f": "type",
+     "size": 46,
+     "y": 705,
+     "d": 0.4
+    },
+    {
+     "s": "SAVATAGE",
+     "f": "anton",
+     "size": 180,
+     "y": 880,
+     "slam": true,
+     "d": 1.0
+    }
+   ]
+  },
+  {
+   "t0": 10.2,
+   "dur": 3.8,
+   "els": [
+    {
+     "s": "Lo inspiró un chelista que tocaba",
+     "f": "type",
+     "size": 44,
+     "y": 640
+    },
+    {
+     "s": "entre las ruinas de la guerra en",
+     "f": "type",
+     "size": 44,
+     "y": 700,
+     "d": 0.4
+    },
+    {
+     "s": "SARAJEVO",
+     "f": "anton",
+     "size": 180,
+     "y": 880,
+     "c": "red",
+     "slam": true,
+     "d": 1.0
+    }
+   ]
+  },
+  {
+   "t0": 14.0,
+   "dur": 4.0,
+   "els": [
+    {
+     "s": "Al año siguiente lo relanzó",
+     "f": "type",
+     "size": 44,
+     "y": 640
+    },
+    {
+     "s": "un proyecto nuevo de sus autores:",
+     "f": "type",
+     "size": 44,
+     "y": 700,
+     "d": 0.4
+    },
+    {
+     "s": "1996",
+     "f": "anton",
+     "size": 190,
+     "y": 870,
+     "c": "red",
+     "slam": true,
+     "d": 0.9
+    },
+    {
+     "s": "nace la Trans-Siberian Orchestra",
+     "f": "oswb",
+     "size": 54,
+     "y": 1050,
+     "d": 1.4
+    }
+   ]
+  }
+ ]
+}
