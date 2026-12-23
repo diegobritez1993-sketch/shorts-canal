@@ -1,0 +1,37 @@
+{
+ "tema": "Los Shakers (Montevideo, 1964; Hugo y Osvaldo Fattoruso, Roberto «Pelín» Capobianco, Carlos «Caio» Vila) armaron su banda a imagen de los Beatles y cantaban en inglés; triunfaron en la Argentina con «Break It All» («Rompan todo», tema propio en inglés). Su obra maestra, «La conferencia secreta del Toto's Bar», está inspirada en «Sgt. Pepper's» (año no mencionado: las fuentes dicen 1968 o 1969).",
+ "fuente": "Fuente: NPR, «Shakers And Mockers: Uruguay's Place In Latin Rock History» (2011); rock.com.ar",
+ "url_fuente": "https://www.npr.org/sections/altlatino/2011/07/25/137627714/shakers-and-mockers-uruguays-place-in-latin-rock-history",
+ "seed": 1223,
+ "bpm": 144,
+ "tono": 43,
+ "escenas": [
+  {"t0": 0.0, "dur": 3.0, "els": [
+    {"s": "DATO", "f": "anton", "size": 190, "y": 820, "slam": true},
+    {"s": "ROCKERO", "f": "anton", "size": 190, "y": 1020, "c": "red", "slam": true, "d": 0.35}
+  ]},
+  {"t0": 3.0, "dur": 3.6, "els": [
+    {"s": "Montevideo, 1964. Los hermanos", "f": "type", "size": 44, "y": 640},
+    {"s": "Fattoruso arman su banda:", "f": "type", "size": 44, "y": 700, "d": 0.4},
+    {"s": "SHAKERS", "f": "anton", "size": 190, "y": 880, "slam": true, "d": 1.0},
+    {"s": "(Los Shakers, Uruguay)", "f": "oswb", "size": 52, "y": 1060, "c": "dim", "d": 1.4}
+  ]},
+  {"t0": 6.6, "dur": 3.6, "els": [
+    {"s": "Querían ser los Beatles de casa", "f": "type", "size": 44, "y": 640},
+    {"s": "y cantaban sus temas", "f": "type", "size": 44, "y": 700, "d": 0.4},
+    {"s": "EN INGLÉS", "f": "anton", "size": 180, "y": 880, "c": "red", "slam": true, "d": 1.0}
+  ]},
+  {"t0": 10.2, "dur": 3.8, "els": [
+    {"s": "En la Argentina pegaron fuerte", "f": "type", "size": 44, "y": 640},
+    {"s": "con un tema propio en inglés:", "f": "type", "size": 44, "y": 700, "d": 0.4},
+    {"s": "BREAK IT ALL", "f": "anton", "size": 150, "y": 880, "slam": true, "d": 1.0},
+    {"s": "(«Rompan todo»)", "f": "oswb", "size": 54, "y": 1050, "c": "dim", "d": 1.4}
+  ]},
+  {"t0": 14.0, "dur": 4.0, "els": [
+    {"s": "Su obra maestra, inspirada en", "f": "type", "size": 44, "y": 640},
+    {"s": "«Sgt. Pepper's», se llamó", "f": "type", "size": 44, "y": 700, "d": 0.4},
+    {"s": "TOTO'S BAR", "f": "anton", "size": 170, "y": 880, "c": "red", "slam": true, "d": 0.9},
+    {"s": "«La conferencia secreta del Toto's Bar»", "f": "oswb", "size": 46, "y": 1050, "d": 1.4}
+  ]}
+ ]
+}
