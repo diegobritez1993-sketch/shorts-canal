@@ -1,0 +1,230 @@
+{
+ "tema": "Sex Pistols en «Today» (Thames TV, Londres, 1/12/1976): reemplazaron a Queen porque Freddie Mercury tenía dolor de muelas (EMI los ofreció a último momento); Bill Grundy los provocó y hubo insultos en vivo; tapa del Daily Mirror 2/12: «The Filth and the Fury!»; Grundy suspendido 2 semanas; se cancelaron shows",
+ "fuente": "Fuentes: Louder · Ultimate Classic Rock · Wikipedia (Bill Grundy)",
+ "url_fuente": "https://www.loudersound.com/features/what-really-happened-when-the-sex-pistols-appeared-on-the-bill-grundy-show",
+ "seed": 1325,
+ "bpm": 150,
+ "tono": 41,
+ "footer_y": 1360,
+ "escenas": [
+  {
+   "t0": 0,
+   "dur": 3.8,
+   "els": [
+    {
+     "s": "¿UN DOLOR",
+     "f": "anton",
+     "size": 170,
+     "y": 690,
+     "slam": true
+    },
+    {
+     "s": "DE MUELAS",
+     "f": "anton",
+     "size": 170,
+     "y": 870,
+     "d": 0.3,
+     "slam": true,
+     "c": "red"
+    },
+    {
+     "s": "lanzó a los Sex Pistols?",
+     "f": "type",
+     "size": 52,
+     "y": 1050,
+     "d": 0.9
+    }
+   ]
+  },
+  {
+   "t0": 3.8,
+   "dur": 4.8,
+   "els": [
+    {
+     "s": "Londres, 1 de diciembre de 1976",
+     "f": "type",
+     "size": 42,
+     "y": 640
+    },
+    {
+     "s": "QUEEN",
+     "f": "anton",
+     "size": 190,
+     "y": 810,
+     "d": 0.4,
+     "slam": true,
+     "c": "red",
+     "bar": 520
+    },
+    {
+     "s": "tenía que ir al programa «Today»",
+     "f": "oswb",
+     "size": 46,
+     "y": 1030,
+     "d": 1.0
+    },
+    {
+     "s": "pero Freddie Mercury tenía dolor de muelas",
+     "f": "type",
+     "size": 36,
+     "y": 1110,
+     "c": "dim",
+     "d": 1.6
+    }
+   ]
+  },
+  {
+   "t0": 8.6,
+   "dur": 4.8,
+   "els": [
+    {
+     "s": "EMI manda a su banda nueva:",
+     "f": "type",
+     "size": 44,
+     "y": 640
+    },
+    {
+     "s": "SEX",
+     "f": "anton",
+     "size": 190,
+     "y": 810,
+     "d": 0.4,
+     "slam": true
+    },
+    {
+     "s": "PISTOLS",
+     "f": "anton",
+     "size": 190,
+     "y": 990,
+     "d": 0.7,
+     "slam": true,
+     "c": "red"
+    },
+    {
+     "s": "reemplazo de último momento",
+     "f": "oswb",
+     "size": 46,
+     "y": 1190,
+     "d": 1.3
+    }
+   ]
+  },
+  {
+   "t0": 13.4,
+   "dur": 4.8,
+   "els": [
+    {
+     "s": "El conductor Bill Grundy los provoca",
+     "f": "type",
+     "size": 40,
+     "y": 640
+    },
+    {
+     "s": "INSULTOS",
+     "f": "anton",
+     "size": 180,
+     "y": 810,
+     "d": 0.4,
+     "slam": true
+    },
+    {
+     "s": "EN VIVO",
+     "f": "anton",
+     "size": 180,
+     "y": 990,
+     "d": 0.7,
+     "slam": true,
+     "c": "red",
+     "bar": 560
+    },
+    {
+     "s": "en la tele de toda Londres",
+     "f": "oswb",
+     "size": 44,
+     "y": 1190,
+     "d": 1.3
+    }
+   ]
+  },
+  {
+   "t0": 18.2,
+   "dur": 5.2,
+   "els": [
+    {
+     "s": "Al otro día, tapa del Daily Mirror:",
+     "f": "type",
+     "size": 40,
+     "y": 640
+    },
+    {
+     "s": "«THE FILTH",
+     "f": "anton",
+     "size": 150,
+     "y": 810,
+     "d": 0.4,
+     "slam": true
+    },
+    {
+     "s": "AND THE FURY!»",
+     "f": "anton",
+     "size": 120,
+     "y": 975,
+     "d": 0.7,
+     "slam": true,
+     "c": "red"
+    },
+    {
+     "s": "Grundy: 2 semanas suspendido",
+     "f": "oswb",
+     "size": 44,
+     "y": 1110,
+     "d": 1.3
+    },
+    {
+     "s": "y se cancelaron shows de la gira",
+     "f": "type",
+     "size": 38,
+     "y": 1185,
+     "c": "dim",
+     "d": 1.9
+    }
+   ]
+  },
+  {
+   "t0": 23.4,
+   "dur": 5.6,
+   "els": [
+    {
+     "s": "De un dolor de muelas a la tapa",
+     "f": "type",
+     "size": 44,
+     "y": 630
+    },
+    {
+     "s": "EL PUNK",
+     "f": "anton",
+     "size": 180,
+     "y": 800,
+     "d": 0.4,
+     "slam": true
+    },
+    {
+     "s": "EN LAS TAPAS",
+     "f": "anton",
+     "size": 120,
+     "y": 975,
+     "d": 0.7,
+     "slam": true,
+     "c": "red"
+    },
+    {
+     "s": "¿Lo sabías? Contame abajo",
+     "f": "type",
+     "size": 50,
+     "y": 1170,
+     "d": 1.6
+    }
+   ]
+  }
+ ]
+}
