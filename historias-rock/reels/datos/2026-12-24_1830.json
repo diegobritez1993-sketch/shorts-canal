@@ -1,0 +1,211 @@
+{
+ "tema": "Top: 3 bandas de Portugal (por año de inicio): Xutos & Pontapés (Lisboa; 1.er show 13/1/1979 en Alunos de Apolo, 4 temas en 7 minutos; moneda de 5 € del Banco de Portugal en 2024), Ornatos Violeta (Porto, 1991; «O Monstro Precisa de Amigos» 1999, con Gordon Gano de Violent Femmes en «Capitão Romance»), Moonspell (Brandoa, Amadora, 1989 como Morbid God; «Wolfheart» 1995, Century Media; «Memorial» 2006, 1.ª banda de metal portuguesa con disco de oro)",
+ "fuente": "Fuentes: Correio da Manhã · DN · Infopédia · Wikipedia (Moonspell)",
+ "url_fuente": "https://en.wikipedia.org/wiki/Moonspell",
+ "seed": 1328,
+ "bpm": 155,
+ "tono": 42,
+ "footer_y": 1360,
+ "escenas": [
+  {
+   "t0": 0,
+   "dur": 3.8,
+   "els": [
+    {
+     "s": "3 BANDAS",
+     "f": "anton",
+     "size": 190,
+     "y": 660,
+     "slam": true
+    },
+    {
+     "s": "DE PORTUGAL",
+     "f": "anton",
+     "size": 150,
+     "y": 850,
+     "d": 0.35,
+     "slam": true,
+     "c": "red"
+    },
+    {
+     "s": "del rock al metal gótico",
+     "f": "type",
+     "size": 48,
+     "y": 1030,
+     "d": 1.0
+    }
+   ]
+  },
+  {
+   "t0": 3.8,
+   "dur": 6.6,
+   "els": [
+    {
+     "s": "#1 · Lisboa, 1979 · rock",
+     "f": "type",
+     "size": 42,
+     "y": 640
+    },
+    {
+     "s": "XUTOS &",
+     "f": "anton",
+     "size": 170,
+     "y": 790,
+     "d": 0.35,
+     "slam": true,
+     "c": "red"
+    },
+    {
+     "s": "PONTAPÉS",
+     "f": "anton",
+     "size": 150,
+     "y": 950,
+     "d": 0.6,
+     "slam": true,
+     "bar": 560
+    },
+    {
+     "s": "1.er show (13/1/1979): 4 temas en 7 minutos",
+     "f": "oswb",
+     "size": 38,
+     "y": 1110,
+     "d": 1.2
+    },
+    {
+     "s": "en 2024 tuvieron su moneda de 5 €",
+     "f": "type",
+     "size": 36,
+     "y": 1185,
+     "c": "dim",
+     "d": 1.9
+    }
+   ]
+  },
+  {
+   "t0": 10.4,
+   "dur": 6.6,
+   "els": [
+    {
+     "s": "#2 · Porto, 1991 · rock alternativo",
+     "f": "type",
+     "size": 40,
+     "y": 640
+    },
+    {
+     "s": "ORNATOS",
+     "f": "anton",
+     "size": 170,
+     "y": 790,
+     "d": 0.35,
+     "slam": true,
+     "c": "red"
+    },
+    {
+     "s": "VIOLETA",
+     "f": "anton",
+     "size": 150,
+     "y": 950,
+     "d": 0.6,
+     "slam": true,
+     "bar": 480
+    },
+    {
+     "s": "«O Monstro Precisa de Amigos» (1999)",
+     "f": "oswb",
+     "size": 40,
+     "y": 1110,
+     "d": 1.2
+    },
+    {
+     "s": "con Gordon Gano (Violent Femmes) como invitado",
+     "f": "type",
+     "size": 32,
+     "y": 1185,
+     "c": "dim",
+     "d": 1.9
+    }
+   ]
+  },
+  {
+   "t0": 17.0,
+   "dur": 6.6,
+   "els": [
+    {
+     "s": "#3 · Amadora · metal gótico",
+     "f": "type",
+     "size": 42,
+     "y": 640
+    },
+    {
+     "s": "MOONSPELL",
+     "f": "anton",
+     "size": 160,
+     "y": 800,
+     "d": 0.35,
+     "slam": true,
+     "c": "red",
+     "bar": 620
+    },
+    {
+     "s": "nació en 1989 como Morbid God",
+     "f": "oswb",
+     "size": 42,
+     "y": 1030,
+     "d": 1.0
+    },
+    {
+     "s": "debut «Wolfheart» (1995)",
+     "f": "oswb",
+     "size": 42,
+     "y": 1105,
+     "d": 1.4
+    },
+    {
+     "s": "2006: 1.ª banda de metal portuguesa con disco de oro",
+     "f": "type",
+     "size": 30,
+     "y": 1185,
+     "c": "dim",
+     "d": 2.0
+    }
+   ]
+  },
+  {
+   "t0": 23.6,
+   "dur": 5.4,
+   "els": [
+    {
+     "s": "Una selección, no un ranking",
+     "f": "type",
+     "size": 46,
+     "y": 640,
+     "c": "dim"
+    },
+    {
+     "s": "¿CUÁL",
+     "f": "anton",
+     "size": 180,
+     "y": 790,
+     "d": 0.3,
+     "slam": true
+    },
+    {
+     "s": "AGREGARÍAS?",
+     "f": "anton",
+     "size": 160,
+     "y": 980,
+     "d": 0.6,
+     "slam": true,
+     "c": "red"
+    },
+    {
+     "s": "Contame abajo",
+     "f": "type",
+     "size": 52,
+     "y": 1170,
+     "d": 1.4
+    }
+   ]
+  }
+ ]
+}

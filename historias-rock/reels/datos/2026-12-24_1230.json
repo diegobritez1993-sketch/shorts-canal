@@ -1,0 +1,231 @@
+{
+ "tema": "Christopher Lee (91 años) y el metal navideño: debutó en el metal con «Charlemagne: By the Sword and the Cross» (2010); en Navidad de 2013 «Jingle Hell» (versión metal de «Jingle Bells», con la soprano Li Li) entró al #22 del ranking Hot Singles Sales de Billboard; músico vivo de más edad en entrar a los charts (récord anterior: Tony Bennett, 85)",
+ "fuente": "Fuentes: Blabbermouth (2013) · Loudwire (2013)",
+ "url_fuente": "https://blabbermouth.net/news/christopher-lee-lands-on-billboard-hot-singles-sales-chart-with-heavy-metal-take-on-jingle-bells",
+ "seed": 1327,
+ "bpm": 150,
+ "tono": 40,
+ "footer_y": 1360,
+ "escenas": [
+  {
+   "t0": 0,
+   "dur": 3.8,
+   "els": [
+    {
+     "s": "¿UN ACTOR",
+     "f": "anton",
+     "size": 170,
+     "y": 690,
+     "slam": true
+    },
+    {
+     "s": "DE 91 AÑOS",
+     "f": "anton",
+     "size": 170,
+     "y": 870,
+     "d": 0.3,
+     "slam": true,
+     "c": "red"
+    },
+    {
+     "s": "en Billboard con metal navideño?",
+     "f": "type",
+     "size": 46,
+     "y": 1050,
+     "d": 0.9
+    }
+   ]
+  },
+  {
+   "t0": 3.8,
+   "dur": 4.8,
+   "els": [
+    {
+     "s": "El Drácula y el Saruman del cine:",
+     "f": "type",
+     "size": 42,
+     "y": 640
+    },
+    {
+     "s": "CHRISTOPHER",
+     "f": "anton",
+     "size": 140,
+     "y": 800,
+     "d": 0.4,
+     "slam": true
+    },
+    {
+     "s": "LEE",
+     "f": "anton",
+     "size": 190,
+     "y": 960,
+     "d": 0.7,
+     "slam": true,
+     "c": "red",
+     "bar": 300
+    },
+    {
+     "s": "actor británico, nacido en 1922",
+     "f": "oswb",
+     "size": 44,
+     "y": 1170,
+     "d": 1.3
+    }
+   ]
+  },
+  {
+   "t0": 8.6,
+   "dur": 4.8,
+   "els": [
+    {
+     "s": "2010: su primer disco de metal",
+     "f": "type",
+     "size": 44,
+     "y": 640
+    },
+    {
+     "s": "CHARLEMAGNE",
+     "f": "anton",
+     "size": 140,
+     "y": 810,
+     "d": 0.4,
+     "slam": true,
+     "c": "red",
+     "bar": 620
+    },
+    {
+     "s": "«By the Sword and the Cross»",
+     "f": "oswb",
+     "size": 46,
+     "y": 1010,
+     "d": 1.0
+    },
+    {
+     "s": "metal sinfónico sobre Carlomagno",
+     "f": "type",
+     "size": 38,
+     "y": 1090,
+     "c": "dim",
+     "d": 1.6
+    }
+   ]
+  },
+  {
+   "t0": 13.4,
+   "dur": 4.8,
+   "els": [
+    {
+     "s": "Navidad de 2013, a los 91 años:",
+     "f": "type",
+     "size": 42,
+     "y": 640
+    },
+    {
+     "s": "JINGLE",
+     "f": "anton",
+     "size": 190,
+     "y": 810,
+     "d": 0.4,
+     "slam": true
+    },
+    {
+     "s": "HELL",
+     "f": "anton",
+     "size": 190,
+     "y": 990,
+     "d": 0.7,
+     "slam": true,
+     "c": "red"
+    },
+    {
+     "s": "«Jingle Bells» en versión metal",
+     "f": "oswb",
+     "size": 44,
+     "y": 1190,
+     "d": 1.3
+    },
+    {
+     "s": "con la soprano Li Li",
+     "f": "type",
+     "size": 36,
+     "y": 1260,
+     "c": "dim",
+     "d": 1.8
+    }
+   ]
+  },
+  {
+   "t0": 18.2,
+   "dur": 5.2,
+   "els": [
+    {
+     "s": "Ranking de ventas de singles de Billboard:",
+     "f": "type",
+     "size": 36,
+     "y": 640
+    },
+    {
+     "s": "PUESTO 22",
+     "f": "anton",
+     "size": 170,
+     "y": 810,
+     "d": 0.4,
+     "slam": true,
+     "c": "red",
+     "bar": 600
+    },
+    {
+     "s": "el músico vivo de más edad en entrar",
+     "f": "oswb",
+     "size": 40,
+     "y": 1020,
+     "d": 1.0
+    },
+    {
+     "s": "récord anterior: Tony Bennett, a los 85",
+     "f": "type",
+     "size": 36,
+     "y": 1100,
+     "c": "dim",
+     "d": 1.6
+    }
+   ]
+  },
+  {
+   "t0": 23.4,
+   "dur": 5.6,
+   "els": [
+    {
+     "s": "Nunca es tarde para el metal",
+     "f": "type",
+     "size": 46,
+     "y": 630
+    },
+    {
+     "s": "FELIZ",
+     "f": "anton",
+     "size": 180,
+     "y": 800,
+     "d": 0.4,
+     "slam": true
+    },
+    {
+     "s": "NAVIDAD METALERA",
+     "f": "anton",
+     "size": 110,
+     "y": 975,
+     "d": 0.7,
+     "slam": true,
+     "c": "red"
+    },
+    {
+     "s": "¿Lo sabías? Contame abajo",
+     "f": "type",
+     "size": 50,
+     "y": 1170,
+     "d": 1.6
+    }
+   ]
+  }
+ ]
+}
