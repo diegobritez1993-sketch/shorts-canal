@@ -1,0 +1,37 @@
+{
+ "tema": "«Peace on Earth/Little Drummer Boy»: David Bowie y Bing Crosby lo grabaron el 11/9/1977 en ATV Elstree Studios (Borehamwood, Inglaterra) para el especial navideño de Crosby. Bowie dijo que odiaba «Little Drummer Boy» y pidió cantar otra cosa; Ian Fraser, Larry Grossman y Buz Kohan escribieron «Peace on Earth» en el piano del sótano en cerca de una hora, como contracanto. Crosby murió el 14/10/1977; el especial salió en la tele británica (ITV) el 24/12/1977. Como single (RCA, nov. 1982) llegó al #3 del Reino Unido.",
+ "fuente": "Fuente: Ultimate Classic Rock, «When David Bowie and Bing Crosby Rang in the Holidays» (2017); Wikipedia",
+ "url_fuente": "https://ultimateclassicrock.com/david-bowie-bing-crosby-little-drummer-boy/",
+ "seed": 1224,
+ "bpm": 132,
+ "tono": 41,
+ "escenas": [
+  {"t0": 0.0, "dur": 3.0, "els": [
+    {"s": "POCOS", "f": "anton", "size": 190, "y": 820, "slam": true},
+    {"s": "LO SABEN", "f": "anton", "size": 190, "y": 1020, "c": "red", "slam": true, "d": 0.35}
+  ]},
+  {"t0": 3.0, "dur": 3.6, "els": [
+    {"s": "Inglaterra, septiembre de 1977.", "f": "type", "size": 44, "y": 640},
+    {"s": "Un especial navideño junta a", "f": "type", "size": 44, "y": 700, "d": 0.4},
+    {"s": "BOWIE", "f": "anton", "size": 190, "y": 880, "slam": true, "d": 1.0},
+    {"s": "y Bing Crosby", "f": "oswb", "size": 56, "y": 1060, "c": "dim", "d": 1.4}
+  ]},
+  {"t0": 6.6, "dur": 3.6, "els": [
+    {"s": "Pero Bowie dijo que odiaba", "f": "type", "size": 44, "y": 640},
+    {"s": "«Little Drummer Boy» y pidió", "f": "type", "size": 44, "y": 700, "d": 0.4},
+    {"s": "OTRA COSA", "f": "anton", "size": 160, "y": 880, "c": "red", "slam": true, "d": 1.0}
+  ]},
+  {"t0": 10.2, "dur": 3.8, "els": [
+    {"s": "Los autores del show escribieron", "f": "type", "size": 44, "y": 640},
+    {"s": "un contracanto en el sótano en", "f": "type", "size": 44, "y": 700, "d": 0.4},
+    {"s": "UNA HORA", "f": "anton", "size": 180, "y": 880, "slam": true, "d": 1.0},
+    {"s": "(«Peace on Earth»)", "f": "oswb", "size": 54, "y": 1050, "c": "dim", "d": 1.4}
+  ]},
+  {"t0": 14.0, "dur": 4.0, "els": [
+    {"s": "Salió en la tele británica", "f": "type", "size": 44, "y": 640},
+    {"s": "un 24 de diciembre: hace", "f": "type", "size": 44, "y": 700, "d": 0.4},
+    {"s": "49 AÑOS", "f": "anton", "size": 190, "y": 880, "c": "red", "slam": true, "d": 0.9},
+    {"s": "Como single (1982) llegó al #3 en el Reino Unido", "f": "oswb", "size": 40, "y": 1050, "d": 1.4}
+  ]}
+ ]
+}
