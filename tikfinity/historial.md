@@ -66,6 +66,11 @@
 | 2026-12-22 | 21:00 | Short | Un regalo y cambia la escena de OBS (TikFinity) | publicados/s48_escena_obs.mp4 |
 | 2026-12-23 | 21:00 | Short | ¿Llegaste a la meta? Que se festeje sola (TikFinity) | publicados/s49_meta_accion.mp4 |
 | 2026-12-24 | 21:00 | Short | Live de Nochebuena: un regalo activa tu decoración (TikFinity) | publicados/s50_nochebuena.mp4 |
+| 2026-12-25 | 18:30 | Largo | ¿Se DESCONTROLA tu live de TikTok? 6 controles de emergencia en TikFinity (2026) | publicados/tikfinity_control_en_vivo.mp4 |
+| 2026-12-25 | 21:00 | Short | ¿Se descontrola tu live? Los 3 interruptores de TikFinity | publicados/s51_interruptores.mp4 |
+| 2026-12-26 | 21:00 | Short | ¿Qué apago si se descontrola mi live? (TikFinity) | publicados/s52_que_apago.mp4 |
+| 2026-12-27 | 21:00 | Short | ¿Te limitan el live de TikTok? Lo que dice la FAQ de TikFinity | publicados/s53_limitado.mp4 |
+| 2026-12-28 | 21:00 | Short | Tu plan de emergencia antes del live (TikFinity) | publicados/s54_plan_emergencia.mp4 |
 
 Temas ya cubiertos: configuración general, conexión/offline, puntos y niveles, bono suscriptores,
 OBS, Streamer.bot, Minecraft, superposiciones, metas (likes, follows, shares, viewers, subs),
@@ -81,5 +86,6 @@ especial Año Nuevo / live temático (meta de likes con título de fiesta, sorte
 live chico / pocos viewers (meta Viewer Count chica con título propio, meta de Shares con premio en el título, puntos por compartir y por minuto de chat, Últimos X y Número de seguidores para agradecer, Canales en directo para sacar ideas, sorteo chico con meta de follows),
 Minecraft a fondo (dónde está Conexión con Minecraft, Ejecutar Comando de Minecraft en Acciones, mod Fabric solo un jugador con Fabric API + Cloth Config, plugin ServerTap en Bukkit/Spigot/PaperMC, nombre de jugador y @a, key del config.yml, IP/puerto 4567/Probar Conexión, FAQ de Minecraft),
 live automático (Cambiar Escena / Activar Fuente de OBS por regalos, Acciones de Streamer.bot desde TikFinity, Voicemod y simulación de teclas como acciones, «Acción al alcanzar» de las metas, fuente navideña por regalo),
+control en vivo / emergencias (Acceso Rápido: 3 casillas Habilitado para apagar TTS, Alertas de sonido o Acciones y Eventos; Establecer Atajo de Teclado; qué apagar según el problema; filtro TTS: usar el de TikTok, voz solo para algunos, cooldown; lives limitados según FAQ; «Cuando se alcance» y Test en metas; Import/Export como copia y Restablecer Puntos con cuidado; reconectar tras «transmisión offline»),
 checklist antes del live (usuario sin @, Acceso Rápido habilitado, capturar audio en OBS con Captura de audio de aplicación y en LIVE Studio ocultando la fuente, Probar Conexión OBS, Test de metas/overlays, live primero y después Conectar, cartel offline).
-Próximo número de Short: s51. Próximo episodio largo: ep.15 (long15.py, prefijo l15_). Ep.14 scripts en motor/ (long14.py, l14_audio.py, shorts14.py, thumb14.py, sheet_s14.py; hojas de contacto: sheet.py long14 out.png / sheet_s14.py nombres).
+Próximo número de Short: s55. Próximo episodio largo: ep.16 (long16.py, prefijo l16_). Ep.15 scripts en motor/ (long15.py, l15_audio.py, shorts15.py, thumb15.py, sheet_s15.py; hojas de contacto: sheet.py long15 out.png / sheet_s15.py nombres).
