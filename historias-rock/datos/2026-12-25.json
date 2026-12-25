@@ -1,0 +1,37 @@
+{
+ "tema": "«Run Rudolph Run»: Chuck Berry la grabó en 1958 en el estudio de Chess en Chicago (lado B de «Merry Christmas Baby», Chess 1714). La escribió él, pero el crédito se lo llevaron Johnny Marks (autor de «Rudolph the Red-Nosed Reindeer», 1949, dueño de la marca Rudolph, que lo demandó por usar el nombre) y un tal «M. Brodie», que según Berry era un seudónimo. En diciembre de 1958 llegó al #69 del Billboard Hot 100; volvió a entrar en 2019 y en 2021 llegó al #10, 62 años después. Keith Richards la versionó en 1978.",
+ "fuente": "Fuente: American Songwriter, «The Song Credit Debacle and Mystery \"Writer\" Behind Chuck Berry's 1958 Holiday Hit \"Run Rudolph Run\"» (2023); Wikipedia",
+ "url_fuente": "https://americansongwriter.com/the-song-credit-debacle-and-mystery-writer-behind-chuck-berrys-1958-holiday-hit-run-rudolph-run",
+ "seed": 1225,
+ "bpm": 150,
+ "tono": 43,
+ "escenas": [
+  {"t0": 0.0, "dur": 3.0, "els": [
+    {"s": "DATO", "f": "anton", "size": 190, "y": 820, "slam": true},
+    {"s": "NAVIDEÑO", "f": "anton", "size": 190, "y": 1020, "c": "red", "slam": true, "d": 0.35}
+  ]},
+  {"t0": 3.0, "dur": 3.6, "els": [
+    {"s": "Chicago, 1958. El padre del", "f": "type", "size": 44, "y": 640},
+    {"s": "rock and roll graba uno navideño:", "f": "type", "size": 44, "y": 700, "d": 0.4},
+    {"s": "CHUCK BERRY", "f": "anton", "size": 170, "y": 880, "slam": true, "d": 1.0},
+    {"s": "«Run Rudolph Run»", "f": "oswb", "size": 56, "y": 1070, "c": "dim", "d": 1.4}
+  ]},
+  {"t0": 6.6, "dur": 3.8, "els": [
+    {"s": "La escribió él, pero el autor de", "f": "type", "size": 44, "y": 640},
+    {"s": "«Rudolph, el reno» lo demandó", "f": "type", "size": 44, "y": 700, "d": 0.4},
+    {"s": "y se quedó con", "f": "type", "size": 44, "y": 760, "d": 0.8},
+    {"s": "EL CRÉDITO", "f": "anton", "size": 170, "y": 900, "c": "red", "slam": true, "d": 1.2}
+  ]},
+  {"t0": 10.4, "dur": 3.6, "els": [
+    {"s": "Lo firmaron Johnny Marks y un tal", "f": "type", "size": 44, "y": 640},
+    {"s": "«M. Brodie»... que según Berry era", "f": "type", "size": 44, "y": 700, "d": 0.4},
+    {"s": "UN SEUDÓNIMO", "f": "anton", "size": 150, "y": 880, "slam": true, "d": 1.0}
+  ]},
+  {"t0": 14.0, "dur": 4.0, "els": [
+    {"s": "En 1958 llegó al #69 de Billboard.", "f": "type", "size": 44, "y": 640},
+    {"s": "En 2021, 62 años después, al", "f": "type", "size": 44, "y": 700, "d": 0.4},
+    {"s": "#10", "f": "anton", "size": 190, "y": 880, "c": "red", "slam": true, "d": 0.9},
+    {"s": "Keith Richards la versionó en 1978", "f": "oswb", "size": 44, "y": 1070, "d": 1.4}
+  ]}
+ ]
+}
