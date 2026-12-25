@@ -1,0 +1,211 @@
+{
+ "tema": "Top: 3 discos navideños del rock pesado (por año): Billy Idol «Happy Holidays» (4/12/2006; clásicos navideños + 2 temas propios), Halford «Halford III: Winter Songs» (3/11/2009, Metal God Entertainment, prod. Roy Z; 4 temas propios y villancicos en clave metal), Bad Religion «Christmas Songs» (29/10/2013, Epitaph; 9 temas en 19 minutos; #7 en Top Holiday Albums de Billboard)",
+ "fuente": "Fuentes: Wikipedia (Happy Holidays; Halford III: Winter Songs; Christmas Songs)",
+ "url_fuente": "https://en.wikipedia.org/wiki/Christmas_Songs_(Bad_Religion_EP)",
+ "seed": 1330,
+ "bpm": 160,
+ "tono": 43,
+ "footer_y": 1360,
+ "escenas": [
+  {
+   "t0": 0,
+   "dur": 3.8,
+   "els": [
+    {
+     "s": "3 DISCOS",
+     "f": "anton",
+     "size": 190,
+     "y": 660,
+     "slam": true
+    },
+    {
+     "s": "NAVIDEÑOS",
+     "f": "anton",
+     "size": 160,
+     "y": 850,
+     "d": 0.35,
+     "slam": true,
+     "c": "red"
+    },
+    {
+     "s": "del rock pesado y el punk",
+     "f": "type",
+     "size": 48,
+     "y": 1030,
+     "d": 1.0
+    }
+   ]
+  },
+  {
+   "t0": 3.8,
+   "dur": 6.6,
+   "els": [
+    {
+     "s": "#1 · 2006 · rock",
+     "f": "type",
+     "size": 42,
+     "y": 640
+    },
+    {
+     "s": "BILLY",
+     "f": "anton",
+     "size": 170,
+     "y": 790,
+     "d": 0.35,
+     "slam": true,
+     "c": "red"
+    },
+    {
+     "s": "IDOL",
+     "f": "anton",
+     "size": 170,
+     "y": 960,
+     "d": 0.6,
+     "slam": true,
+     "bar": 300
+    },
+    {
+     "s": "«Happy Holidays» (4/12/2006)",
+     "f": "oswb",
+     "size": 42,
+     "y": 1150,
+     "d": 1.2
+    },
+    {
+     "s": "clásicos navideños y 2 temas propios",
+     "f": "type",
+     "size": 36,
+     "y": 1225,
+     "c": "dim",
+     "d": 1.9
+    }
+   ]
+  },
+  {
+   "t0": 10.4,
+   "dur": 6.6,
+   "els": [
+    {
+     "s": "#2 · 2009 · heavy metal",
+     "f": "type",
+     "size": 42,
+     "y": 640
+    },
+    {
+     "s": "HALFORD",
+     "f": "anton",
+     "size": 180,
+     "y": 800,
+     "d": 0.35,
+     "slam": true,
+     "c": "red",
+     "bar": 520
+    },
+    {
+     "s": "«Winter Songs» (3/11/2009)",
+     "f": "oswb",
+     "size": 42,
+     "y": 1010,
+     "d": 1.0
+    },
+    {
+     "s": "la voz de Judas Priest, producido por Roy Z",
+     "f": "oswb",
+     "size": 36,
+     "y": 1085,
+     "d": 1.4
+    },
+    {
+     "s": "villancicos en clave metal + 4 temas propios",
+     "f": "type",
+     "size": 32,
+     "y": 1165,
+     "c": "dim",
+     "d": 2.0
+    }
+   ]
+  },
+  {
+   "t0": 17.0,
+   "dur": 6.6,
+   "els": [
+    {
+     "s": "#3 · 2013 · punk californiano",
+     "f": "type",
+     "size": 42,
+     "y": 640
+    },
+    {
+     "s": "BAD",
+     "f": "anton",
+     "size": 170,
+     "y": 790,
+     "d": 0.35,
+     "slam": true
+    },
+    {
+     "s": "RELIGION",
+     "f": "anton",
+     "size": 160,
+     "y": 950,
+     "d": 0.6,
+     "slam": true,
+     "c": "red",
+     "bar": 540
+    },
+    {
+     "s": "«Christmas Songs»: 9 temas en 19 minutos",
+     "f": "oswb",
+     "size": 38,
+     "y": 1110,
+     "d": 1.2
+    },
+    {
+     "s": "#7 en discos navideños de Billboard",
+     "f": "type",
+     "size": 36,
+     "y": 1185,
+     "c": "dim",
+     "d": 1.9
+    }
+   ]
+  },
+  {
+   "t0": 23.6,
+   "dur": 5.4,
+   "els": [
+    {
+     "s": "Una selección, no un ranking",
+     "f": "type",
+     "size": 46,
+     "y": 640,
+     "c": "dim"
+    },
+    {
+     "s": "¿CUÁL",
+     "f": "anton",
+     "size": 180,
+     "y": 790,
+     "d": 0.3,
+     "slam": true
+    },
+    {
+     "s": "AGREGARÍAS?",
+     "f": "anton",
+     "size": 160,
+     "y": 980,
+     "d": 0.6,
+     "slam": true,
+     "c": "red"
+    },
+    {
+     "s": "Feliz Navidad rockera · Contame abajo",
+     "f": "type",
+     "size": 42,
+     "y": 1170,
+     "d": 1.4
+    }
+   ]
+  }
+ ]
+}
