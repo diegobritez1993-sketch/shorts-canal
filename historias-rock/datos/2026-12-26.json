@@ -1,0 +1,38 @@
+{
+ "tema": "Nash (Asunción, 1984), según La Nación la primera banda nacional de heavy metal del Paraguay: nació cuando Raymond Méndez y Emilio López, ex compañeros del CNC, hicieron un pacto «jurando sobre un vinilo de Deep Purple»; ensayaban en un garaje familiar de unos 5x10 m, cantaban siempre en inglés (letras de Dany Zayas) y su primer show fue en la Planta 1 de Coca-Cola (Av. España), según Raymond la primera presentación de metal en vivo del país; se separó en 1988.",
+ "fuente": "Fuente: La Nación (Paraguay), «Nash, la primera banda nacional de heavy metal» (2020)",
+ "url_fuente": "https://www.lanacion.com.py/gran-diario-domingo/2020/07/26/nash-la-primera-banda-nacional-de-heavy-metal/",
+ "seed": 1226,
+ "bpm": 140,
+ "tono": 40,
+ "escenas": [
+  {"t0": 0.0, "dur": 3.0, "els": [
+    {"s": "POCOS", "f": "anton", "size": 190, "y": 820, "slam": true},
+    {"s": "LO SABEN", "f": "anton", "size": 190, "y": 1020, "c": "red", "slam": true, "d": 0.35}
+  ]},
+  {"t0": 3.0, "dur": 3.6, "els": [
+    {"s": "Asunción, 1984, en plena dictadura.", "f": "type", "size": 44, "y": 640},
+    {"s": "La primera banda de heavy metal", "f": "type", "size": 44, "y": 700, "d": 0.4},
+    {"s": "del Paraguay se llamó", "f": "type", "size": 44, "y": 760, "d": 0.8},
+    {"s": "NASH", "f": "anton", "size": 190, "y": 920, "c": "red", "slam": true, "d": 1.2}
+  ]},
+  {"t0": 6.6, "dur": 3.8, "els": [
+    {"s": "Dos ex compañeros del CNC", "f": "type", "size": 44, "y": 640},
+    {"s": "hicieron un pacto jurando sobre", "f": "type", "size": 44, "y": 700, "d": 0.4},
+    {"s": "un vinilo de", "f": "type", "size": 44, "y": 760, "d": 0.8},
+    {"s": "DEEP PURPLE", "f": "anton", "size": 150, "y": 900, "slam": true, "d": 1.2}
+  ]},
+  {"t0": 10.4, "dur": 3.4, "els": [
+    {"s": "Ensayaban en un garaje familiar", "f": "type", "size": 44, "y": 640},
+    {"s": "y cantaban siempre en", "f": "type", "size": 44, "y": 700, "d": 0.4},
+    {"s": "INGLÉS", "f": "anton", "size": 190, "y": 880, "slam": true, "d": 0.9}
+  ]},
+  {"t0": 13.8, "dur": 4.0, "els": [
+    {"s": "Su primer show, en la Av. España,", "f": "type", "size": 44, "y": 640},
+    {"s": "fue, según su guitarrista, el primer", "f": "type", "size": 44, "y": 700, "d": 0.4},
+    {"s": "show de metal en vivo del país:", "f": "type", "size": 44, "y": 760, "d": 0.8},
+    {"s": "EL PRIMERO", "f": "anton", "size": 170, "y": 920, "c": "red", "slam": true, "d": 1.2},
+    {"s": "Nash se separó en 1988", "f": "oswb", "size": 48, "y": 1100, "c": "dim", "d": 1.6}
+  ]}
+ ]
+}
