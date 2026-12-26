@@ -1,0 +1,256 @@
+{
+ "tema": "Bruce Dickinson (Iron Maiden), piloto comercial con licencia, piloteó él mismo «Ed Force One», un Boeing 757 de Astraeus convertido para la gira «Somewhere Back in Time» (arrancó el 1/2/2008 en Mumbai); llevaba a la banda, unas 60 personas de equipo y más de 12 toneladas de equipamiento; primer tramo: 23 shows en 11 países y cerca de 50.000 millas; documental «Flight 666» (2009)",
+ "fuente": "Fuentes: MusicRadar (2008); Wikipedia, «Somewhere Back in Time World Tour»",
+ "url_fuente": "https://en.wikipedia.org/wiki/Somewhere_Back_in_Time_World_Tour",
+ "seed": 1331,
+ "bpm": 150,
+ "tono": 40,
+ "footer_y": 1360,
+ "escenas": [
+  {
+   "t0": 0,
+   "dur": 3.8,
+   "els": [
+    {
+     "s": "¿UN CANTANTE",
+     "f": "anton",
+     "size": 160,
+     "y": 690,
+     "slam": true
+    },
+    {
+     "s": "PILOTO?",
+     "f": "anton",
+     "size": 190,
+     "y": 870,
+     "d": 0.35,
+     "slam": true,
+     "c": "red"
+    },
+    {
+     "s": "y del avión de su propia banda",
+     "f": "type",
+     "size": 46,
+     "y": 1050,
+     "d": 1.0
+    }
+   ]
+  },
+  {
+   "t0": 3.8,
+   "dur": 4.8,
+   "els": [
+    {
+     "s": "Inglaterra · heavy metal",
+     "f": "type",
+     "size": 44,
+     "y": 640
+    },
+    {
+     "s": "BRUCE",
+     "f": "anton",
+     "size": 180,
+     "y": 800,
+     "d": 0.35,
+     "slam": true
+    },
+    {
+     "s": "DICKINSON",
+     "f": "anton",
+     "size": 170,
+     "y": 970,
+     "d": 0.6,
+     "slam": true,
+     "c": "red",
+     "bar": 560
+    },
+    {
+     "s": "la voz de Iron Maiden",
+     "f": "oswb",
+     "size": 46,
+     "y": 1170,
+     "d": 1.2
+    },
+    {
+     "s": "y piloto comercial con licencia",
+     "f": "type",
+     "size": 36,
+     "y": 1245,
+     "d": 1.9,
+     "c": "dim"
+    }
+   ]
+  },
+  {
+   "t0": 8.6,
+   "dur": 4.8,
+   "els": [
+    {
+     "s": "2008, gira «Somewhere Back in Time»:",
+     "f": "type",
+     "size": 38,
+     "y": 640
+    },
+    {
+     "s": "ED FORCE",
+     "f": "anton",
+     "size": 170,
+     "y": 810,
+     "d": 0.35,
+     "slam": true,
+     "c": "red"
+    },
+    {
+     "s": "ONE",
+     "f": "anton",
+     "size": 180,
+     "y": 980,
+     "d": 0.6,
+     "slam": true,
+     "bar": 300
+    },
+    {
+     "s": "un Boeing 757 convertido para la gira",
+     "f": "oswb",
+     "size": 40,
+     "y": 1170,
+     "d": 1.2
+    },
+    {
+     "s": "arrancó el 1/2/2008 en Mumbai, India",
+     "f": "type",
+     "size": 36,
+     "y": 1245,
+     "d": 1.9,
+     "c": "dim"
+    }
+   ]
+  },
+  {
+   "t0": 13.4,
+   "dur": 4.8,
+   "els": [
+    {
+     "s": "Adentro viajaban la banda, unas",
+     "f": "type",
+     "size": 42,
+     "y": 640
+    },
+    {
+     "s": "60",
+     "f": "anton",
+     "size": 190,
+     "y": 810,
+     "d": 0.35,
+     "slam": true,
+     "c": "red"
+    },
+    {
+     "s": "PERSONAS",
+     "f": "anton",
+     "size": 160,
+     "y": 990,
+     "d": 0.6,
+     "slam": true,
+     "bar": 420
+    },
+    {
+     "s": "de equipo técnico y apoyo",
+     "f": "oswb",
+     "size": 42,
+     "y": 1170,
+     "d": 1.2
+    },
+    {
+     "s": "y más de 12 toneladas de equipamiento",
+     "f": "type",
+     "size": 36,
+     "y": 1245,
+     "d": 1.9,
+     "c": "dim"
+    }
+   ]
+  },
+  {
+   "t0": 18.2,
+   "dur": 4.8,
+   "els": [
+    {
+     "s": "Solo el primer tramo:",
+     "f": "type",
+     "size": 42,
+     "y": 640
+    },
+    {
+     "s": "23 SHOWS",
+     "f": "anton",
+     "size": 180,
+     "y": 800,
+     "d": 0.35,
+     "slam": true,
+     "c": "red"
+    },
+    {
+     "s": "11 PAÍSES",
+     "f": "anton",
+     "size": 160,
+     "y": 970,
+     "d": 0.6,
+     "slam": true,
+     "bar": 460
+    },
+    {
+     "s": "cerca de 50.000 millas volando",
+     "f": "oswb",
+     "size": 42,
+     "y": 1160,
+     "d": 1.2
+    },
+    {
+     "s": "con Bruce en la cabina",
+     "f": "type",
+     "size": 36,
+     "y": 1235,
+     "d": 1.9,
+     "c": "dim"
+    }
+   ]
+  },
+  {
+   "t0": 23.0,
+   "dur": 5.6,
+   "els": [
+    {
+     "s": "Todo quedó filmado en",
+     "f": "type",
+     "size": 42,
+     "y": 630
+    },
+    {
+     "s": "FLIGHT 666",
+     "f": "anton",
+     "size": 170,
+     "y": 800,
+     "d": 0.35,
+     "slam": true,
+     "c": "red",
+     "bar": 560
+    },
+    {
+     "s": "el documental de la gira (2009)",
+     "f": "oswb",
+     "size": 40,
+     "y": 1000,
+     "d": 1.0
+    },
+    {
+     "s": "¿Lo sabías? Contame abajo",
+     "f": "type",
+     "size": 50,
+     "y": 1150,
+     "d": 1.6
+    }
+   ]
+  }
+ ]
+}

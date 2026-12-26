@@ -1,0 +1,211 @@
+{
+ "tema": "Top: 3 bandas rock sureño de EE.UU. para empezar (por año de inicio): Lynyrd Skynyrd (Jacksonville, 1964 como My Backyard; nombre definitivo en 1968 en broma por Leonard Skinner, profesor de gimnasia de la Robert E. Lee High School que mandaba a la dirección a los de pelo largo; debut 13/8/1973; «Sweet Home Alabama» #8 Billboard 1974), The Allman Brothers Band (debut en vivo en Jacksonville el 29/3/1969, base en Macon, Georgia; «At Fillmore East» 1971, disco doble en vivo), ZZ Top (Houston, 1969; mismo trío Gibbons-Hill-Beard de 1969 a 2021; «La Grange» en «Tres Hombres» 1973; «Eliminator» 1983, más de 10 millones)",
+ "fuente": "Fuentes: Wikipedia (Lynyrd Skynyrd; Leonard Skinner; ZZ Top); New Georgia Encyclopedia (Allman Brothers Band)",
+ "url_fuente": "https://www.georgiaencyclopedia.org/articles/arts-culture/allman-brothers-band",
+ "seed": 1332,
+ "bpm": 135,
+ "tono": 39,
+ "footer_y": 1360,
+ "escenas": [
+  {
+   "t0": 0,
+   "dur": 3.8,
+   "els": [
+    {
+     "s": "3 BANDAS",
+     "f": "anton",
+     "size": 190,
+     "y": 660,
+     "slam": true
+    },
+    {
+     "s": "DEL SUR",
+     "f": "anton",
+     "size": 170,
+     "y": 850,
+     "d": 0.35,
+     "slam": true,
+     "c": "red"
+    },
+    {
+     "s": "rock sureño de EE.UU. para empezar",
+     "f": "type",
+     "size": 48,
+     "y": 1030,
+     "d": 1.0
+    }
+   ]
+  },
+  {
+   "t0": 3.8,
+   "dur": 6.6,
+   "els": [
+    {
+     "s": "#1 · Jacksonville, Florida · 1964",
+     "f": "type",
+     "size": 40,
+     "y": 640
+    },
+    {
+     "s": "LYNYRD",
+     "f": "anton",
+     "size": 170,
+     "y": 790,
+     "d": 0.35,
+     "slam": true,
+     "c": "red"
+    },
+    {
+     "s": "SKYNYRD",
+     "f": "anton",
+     "size": 170,
+     "y": 960,
+     "d": 0.6,
+     "slam": true,
+     "bar": 500
+    },
+    {
+     "s": "nombre en broma por Leonard Skinner,",
+     "f": "oswb",
+     "size": 38,
+     "y": 1150,
+     "d": 1.2
+    },
+    {
+     "s": "el profe de gimnasia que retaba a los de pelo largo",
+     "f": "type",
+     "size": 30,
+     "y": 1225,
+     "d": 1.9,
+     "c": "dim"
+    }
+   ]
+  },
+  {
+   "t0": 10.4,
+   "dur": 6.6,
+   "els": [
+    {
+     "s": "#2 · Jacksonville y Macon · 1969",
+     "f": "type",
+     "size": 40,
+     "y": 640
+    },
+    {
+     "s": "ALLMAN",
+     "f": "anton",
+     "size": 170,
+     "y": 790,
+     "d": 0.35,
+     "slam": true,
+     "c": "red"
+    },
+    {
+     "s": "BROTHERS",
+     "f": "anton",
+     "size": 160,
+     "y": 960,
+     "d": 0.6,
+     "slam": true,
+     "bar": 520
+    },
+    {
+     "s": "debut en vivo: 29/3/1969",
+     "f": "oswb",
+     "size": 42,
+     "y": 1150,
+     "d": 1.2
+    },
+    {
+     "s": "«At Fillmore East» (1971), disco doble en vivo",
+     "f": "type",
+     "size": 32,
+     "y": 1225,
+     "d": 1.9,
+     "c": "dim"
+    }
+   ]
+  },
+  {
+   "t0": 17.0,
+   "dur": 6.6,
+   "els": [
+    {
+     "s": "#3 · Houston, Texas · 1969",
+     "f": "type",
+     "size": 42,
+     "y": 640
+    },
+    {
+     "s": "ZZ TOP",
+     "f": "anton",
+     "size": 200,
+     "y": 820,
+     "d": 0.35,
+     "slam": true,
+     "c": "red",
+     "bar": 440
+    },
+    {
+     "s": "el mismo trío de 1969 a 2021",
+     "f": "oswb",
+     "size": 42,
+     "y": 1030,
+     "d": 1.0
+    },
+    {
+     "s": "«La Grange» (1973) · «Eliminator» (1983)",
+     "f": "oswb",
+     "size": 36,
+     "y": 1105,
+     "d": 1.4
+    },
+    {
+     "s": "Eliminator vendió más de 10 millones",
+     "f": "type",
+     "size": 34,
+     "y": 1185,
+     "d": 2.0,
+     "c": "dim"
+    }
+   ]
+  },
+  {
+   "t0": 23.6,
+   "dur": 5.4,
+   "els": [
+    {
+     "s": "Una selección, no un ranking",
+     "f": "type",
+     "size": 46,
+     "y": 640,
+     "c": "dim"
+    },
+    {
+     "s": "¿CUÁL",
+     "f": "anton",
+     "size": 180,
+     "y": 790,
+     "d": 0.3,
+     "slam": true
+    },
+    {
+     "s": "AGREGARÍAS?",
+     "f": "anton",
+     "size": 160,
+     "y": 980,
+     "d": 0.6,
+     "slam": true,
+     "c": "red"
+    },
+    {
+     "s": "Contame abajo",
+     "f": "type",
+     "size": 46,
+     "y": 1170,
+     "d": 1.4
+    }
+   ]
+  }
+ ]
+}
