@@ -1,0 +1,262 @@
+{
+ "tema": "Paulo Coelho, antes de «O Alquimista» (1988), fue letrista de Raul Seixas en los 70: escribieron juntos «Gita», «Al Capone», «Tente Outra Vez», «Eu Nasci Há Dez Mil Anos Atrás» y «Sociedade Alternativa»; «Gita» (1974) fue disco de oro; el proyecto de la Sociedade Alternativa hizo que la dictadura los detuviera y Raul se exilió un tiempo en EE.UU.",
+ "fuente": "Fuentes: Rolling Stone Brasil; Wikimetal; Wikipedia, «Raul Seixas»",
+ "url_fuente": "https://rollingstone.com.br/musica/paulo-coelho-revela-qual-a-melhor-letra-que-fez-com-raul-seixas/",
+ "seed": 1333,
+ "bpm": 140,
+ "tono": 42,
+ "footer_y": 1360,
+ "escenas": [
+  {
+   "t0": 0,
+   "dur": 3.8,
+   "els": [
+    {
+     "s": "¿PAULO",
+     "f": "anton",
+     "size": 180,
+     "y": 690,
+     "d": 0,
+     "slam": true
+    },
+    {
+     "s": "COELHO",
+     "f": "anton",
+     "size": 180,
+     "y": 870,
+     "d": 0.35,
+     "slam": true,
+     "c": "red"
+    },
+    {
+     "s": "¿el de «El Alquimista»... rockero?",
+     "f": "type",
+     "size": 46,
+     "y": 1050,
+     "d": 1.0
+    }
+   ]
+  },
+  {
+   "t0": 3.8,
+   "dur": 4.8,
+   "els": [
+    {
+     "s": "Brasil · años 70",
+     "f": "type",
+     "size": 44,
+     "y": 640,
+     "d": 0
+    },
+    {
+     "s": "RAUL",
+     "f": "anton",
+     "size": 190,
+     "y": 800,
+     "d": 0.35,
+     "slam": true
+    },
+    {
+     "s": "SEIXAS",
+     "f": "anton",
+     "size": 180,
+     "y": 970,
+     "d": 0.6,
+     "slam": true,
+     "c": "red",
+     "bar": 480
+    },
+    {
+     "s": "ícono del rock brasileño",
+     "f": "oswb",
+     "size": 46,
+     "y": 1170,
+     "d": 1.2
+    },
+    {
+     "s": "y Coelho era su letrista",
+     "f": "type",
+     "size": 38,
+     "y": 1245,
+     "d": 1.9,
+     "c": "dim"
+    }
+   ]
+  },
+  {
+   "t0": 8.6,
+   "dur": 4.8,
+   "els": [
+    {
+     "s": "Escribieron juntos:",
+     "f": "type",
+     "size": 44,
+     "y": 640,
+     "d": 0
+    },
+    {
+     "s": "GITA",
+     "f": "anton",
+     "size": 190,
+     "y": 800,
+     "d": 0.35,
+     "slam": true,
+     "c": "red"
+    },
+    {
+     "s": "AL CAPONE",
+     "f": "anton",
+     "size": 160,
+     "y": 970,
+     "d": 0.6,
+     "slam": true,
+     "bar": 520
+    },
+    {
+     "s": "«Tente Outra Vez» · «Medo da Chuva»",
+     "f": "oswb",
+     "size": 40,
+     "y": 1170,
+     "d": 1.2
+    },
+    {
+     "s": "y «Eu Nasci Há Dez Mil Anos Atrás»",
+     "f": "type",
+     "size": 36,
+     "y": 1245,
+     "d": 1.9,
+     "c": "dim"
+    }
+   ]
+  },
+  {
+   "t0": 13.4,
+   "dur": 4.8,
+   "els": [
+    {
+     "s": "El disco «Gita» (1974)",
+     "f": "type",
+     "size": 44,
+     "y": 640,
+     "d": 0
+    },
+    {
+     "s": "DISCO",
+     "f": "anton",
+     "size": 180,
+     "y": 800,
+     "d": 0.35,
+     "slam": true
+    },
+    {
+     "s": "DE ORO",
+     "f": "anton",
+     "size": 180,
+     "y": 970,
+     "d": 0.6,
+     "slam": true,
+     "c": "red",
+     "bar": 460
+    },
+    {
+     "s": "su disco más exitoso juntos",
+     "f": "oswb",
+     "size": 44,
+     "y": 1170,
+     "d": 1.2
+    },
+    {
+     "s": "con «Sociedade Alternativa» adentro",
+     "f": "type",
+     "size": 36,
+     "y": 1245,
+     "d": 1.9,
+     "c": "dim"
+    }
+   ]
+  },
+  {
+   "t0": 18.2,
+   "dur": 4.8,
+   "els": [
+    {
+     "s": "Ese proyecto anarquista molestó a",
+     "f": "type",
+     "size": 40,
+     "y": 640,
+     "d": 0
+    },
+    {
+     "s": "LA DICTA-",
+     "f": "anton",
+     "size": 170,
+     "y": 800,
+     "d": 0.35,
+     "slam": true,
+     "c": "red"
+    },
+    {
+     "s": "DURA",
+     "f": "anton",
+     "size": 180,
+     "y": 970,
+     "d": 0.6,
+     "slam": true,
+     "bar": 360
+    },
+    {
+     "s": "los dos fueron detenidos",
+     "f": "oswb",
+     "size": 44,
+     "y": 1170,
+     "d": 1.2
+    },
+    {
+     "s": "y Raul se exilió un tiempo en EE.UU.",
+     "f": "type",
+     "size": 36,
+     "y": 1245,
+     "d": 1.9,
+     "c": "dim"
+    }
+   ]
+  },
+  {
+   "t0": 23.0,
+   "dur": 5.6,
+   "els": [
+    {
+     "s": "Años después, en 1988, Coelho publicó",
+     "f": "type",
+     "size": 38,
+     "y": 630,
+     "d": 0
+    },
+    {
+     "s": "O ALQUIMISTA",
+     "f": "anton",
+     "size": 150,
+     "y": 800,
+     "d": 0.35,
+     "slam": true,
+     "c": "red",
+     "bar": 620
+    },
+    {
+     "s": "y se hizo famoso como escritor",
+     "f": "oswb",
+     "size": 42,
+     "y": 1000,
+     "d": 1.0
+    },
+    {
+     "s": "¿Lo sabías? Contame abajo",
+     "f": "type",
+     "size": 50,
+     "y": 1150,
+     "d": 1.6
+    }
+   ]
+  }
+ ]
+}

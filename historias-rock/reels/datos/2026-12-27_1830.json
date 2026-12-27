@@ -1,0 +1,215 @@
+{
+ "tema": "Top: 3 bandas del rock checo (por año de inicio): Olympic (Praga, 1962 como Karkulka; nombre por el club donde tocaban; Petr Janda desde 1963; «Želva» 1968), The Plastic People of the Universe (Praga, 1968, tras la invasión del Pacto de Varsovia; nombre por «Plastic People» de Frank Zappa, 1967; arrestos y juicio de 1976, impulso de la Carta 77; Václav Havel fue al juicio), Arakain (Praga, 1982, ex Apad; Aleš Brichta, Jiří Urban; heavy/thrash; vetados en medios por el régimen; debut «Thrash the Trash» 1990)",
+ "fuente": "Fuentes: Wikipedia (Olympic; Arakain); Havel at Columbia; Far Out",
+ "url_fuente": "https://havel.columbia.edu/glossary/plastic_people_of_the_universe.html",
+ "seed": 1334,
+ "bpm": 145,
+ "tono": 41,
+ "footer_y": 1360,
+ "escenas": [
+  {
+   "t0": 0,
+   "dur": 3.8,
+   "els": [
+    {
+     "s": "3 BANDAS",
+     "f": "anton",
+     "size": 190,
+     "y": 660,
+     "d": 0,
+     "slam": true
+    },
+    {
+     "s": "CHECAS",
+     "f": "anton",
+     "size": 180,
+     "y": 850,
+     "d": 0.35,
+     "slam": true,
+     "c": "red"
+    },
+    {
+     "s": "rock de Praga para empezar",
+     "f": "type",
+     "size": 48,
+     "y": 1030,
+     "d": 1.0
+    }
+   ]
+  },
+  {
+   "t0": 3.8,
+   "dur": 6.6,
+   "els": [
+    {
+     "s": "#1 · Praga · 1962",
+     "f": "type",
+     "size": 44,
+     "y": 640,
+     "d": 0
+    },
+    {
+     "s": "OLYMPIC",
+     "f": "anton",
+     "size": 190,
+     "y": 810,
+     "d": 0.35,
+     "slam": true,
+     "c": "red",
+     "bar": 560
+    },
+    {
+     "s": "empezó como Karkulka; el nombre salió",
+     "f": "oswb",
+     "size": 38,
+     "y": 1020,
+     "d": 1.0
+    },
+    {
+     "s": "del club donde tocaban",
+     "f": "oswb",
+     "size": 38,
+     "y": 1090,
+     "d": 1.4
+    },
+    {
+     "s": "con Petr Janda en la banda desde 1963",
+     "f": "type",
+     "size": 36,
+     "y": 1180,
+     "d": 2.0,
+     "c": "dim"
+    }
+   ]
+  },
+  {
+   "t0": 10.4,
+   "dur": 6.6,
+   "els": [
+    {
+     "s": "#2 · Praga · 1968",
+     "f": "type",
+     "size": 44,
+     "y": 640,
+     "d": 0
+    },
+    {
+     "s": "PLASTIC",
+     "f": "anton",
+     "size": 170,
+     "y": 790,
+     "d": 0.35,
+     "slam": true,
+     "c": "red"
+    },
+    {
+     "s": "PEOPLE",
+     "f": "anton",
+     "size": 170,
+     "y": 960,
+     "d": 0.6,
+     "slam": true,
+     "bar": 460
+    },
+    {
+     "s": "nombre por «Plastic People» de Zappa",
+     "f": "oswb",
+     "size": 38,
+     "y": 1150,
+     "d": 1.2
+    },
+    {
+     "s": "su juicio (1976) impulsó la Carta 77",
+     "f": "type",
+     "size": 34,
+     "y": 1225,
+     "d": 1.9,
+     "c": "dim"
+    }
+   ]
+  },
+  {
+   "t0": 17.0,
+   "dur": 6.6,
+   "els": [
+    {
+     "s": "#3 · Praga · 1982",
+     "f": "type",
+     "size": 40,
+     "y": 640,
+     "d": 0
+    },
+    {
+     "s": "ARAKAIN",
+     "f": "anton",
+     "size": 190,
+     "y": 810,
+     "d": 0.35,
+     "slam": true,
+     "c": "red",
+     "bar": 560
+    },
+    {
+     "s": "el régimen la vetó de los medios",
+     "f": "oswb",
+     "size": 40,
+     "y": 1020,
+     "d": 1.0
+    },
+    {
+     "s": "mezcla de heavy y thrash",
+     "f": "oswb",
+     "size": 38,
+     "y": 1090,
+     "d": 1.4
+    },
+    {
+     "s": "debut «Thrash the Trash» (1990)",
+     "f": "type",
+     "size": 36,
+     "y": 1180,
+     "d": 2.0,
+     "c": "dim"
+    }
+   ]
+  },
+  {
+   "t0": 23.6,
+   "dur": 5.4,
+   "els": [
+    {
+     "s": "Una selección, no un ranking",
+     "f": "type",
+     "size": 46,
+     "y": 640,
+     "d": 0,
+     "c": "dim"
+    },
+    {
+     "s": "¿CUÁL",
+     "f": "anton",
+     "size": 180,
+     "y": 790,
+     "d": 0.3,
+     "slam": true
+    },
+    {
+     "s": "AGREGARÍAS?",
+     "f": "anton",
+     "size": 160,
+     "y": 980,
+     "d": 0.6,
+     "slam": true,
+     "c": "red"
+    },
+    {
+     "s": "Contame abajo",
+     "f": "type",
+     "size": 46,
+     "y": 1170,
+     "d": 1.4
+    }
+   ]
+  }
+ ]
+}
