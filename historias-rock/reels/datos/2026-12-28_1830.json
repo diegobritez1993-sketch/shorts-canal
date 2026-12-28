@@ -1,0 +1,216 @@
+{
+ "tema": "Top: 3 bandas del rock escocés (por año de inicio): Nazareth (Dunfermline, dic. 1968, de The Shadettes; nombre por Nazareth, Pensilvania, citado al inicio de «The Weight» de The Band; «Love Hurts» 1975, único top 10 en EE.UU.), Big Country (Dunfermline, 1981, Stuart Adamson ex Skids; guitarras que recuerdan gaitas con MXR Pitch Transposer y e-bow; debut «The Crossing» 1983), Franz Ferdinand (Glasgow, 2002; nombre inspirado en el caballo Archduke Ferdinand, ganador de la Northumberland Plate 2001; debut ganó el Mercury Prize 2004)",
+ "fuente": "Fuentes: Wikipedia (Nazareth; Big Country; Franz Ferdinand)",
+ "url_fuente": "https://en.wikipedia.org/wiki/Big_Country",
+ "seed": 1336,
+ "bpm": 145,
+ "tono": 43,
+ "footer_y": 1360,
+ "escenas": [
+  {
+   "t0": 0,
+   "dur": 3.8,
+   "els": [
+    {
+     "s": "3 BANDAS",
+     "f": "anton",
+     "size": 190,
+     "y": 660,
+     "d": 0,
+     "slam": true
+    },
+    {
+     "s": "ESCOCESAS",
+     "f": "anton",
+     "size": 170,
+     "y": 850,
+     "d": 0.35,
+     "slam": true,
+     "c": "red"
+    },
+    {
+     "s": "rock de Escocia para empezar",
+     "f": "type",
+     "size": 46,
+     "y": 1030,
+     "d": 1.0
+    }
+   ]
+  },
+  {
+   "t0": 3.8,
+   "dur": 6.6,
+   "els": [
+    {
+     "s": "#1 · Dunfermline · 1968",
+     "f": "type",
+     "size": 42,
+     "y": 640,
+     "d": 0
+    },
+    {
+     "s": "NAZARETH",
+     "f": "anton",
+     "size": 180,
+     "y": 810,
+     "d": 0.35,
+     "slam": true,
+     "c": "red",
+     "bar": 600
+    },
+    {
+     "s": "su nombre: un pueblo de Pensilvania",
+     "f": "oswb",
+     "size": 38,
+     "y": 1020,
+     "d": 1.0
+    },
+    {
+     "s": "que nombra «The Weight» de The Band",
+     "f": "oswb",
+     "size": 38,
+     "y": 1090,
+     "d": 1.4
+    },
+    {
+     "s": "«Love Hurts» (1975): único top 10 en EE.UU.",
+     "f": "type",
+     "size": 34,
+     "y": 1180,
+     "d": 2.0,
+     "c": "dim"
+    }
+   ]
+  },
+  {
+   "t0": 10.4,
+   "dur": 6.6,
+   "els": [
+    {
+     "s": "#2 · Dunfermline · 1981",
+     "f": "type",
+     "size": 42,
+     "y": 640,
+     "d": 0
+    },
+    {
+     "s": "BIG",
+     "f": "anton",
+     "size": 180,
+     "y": 790,
+     "d": 0.35,
+     "slam": true
+    },
+    {
+     "s": "COUNTRY",
+     "f": "anton",
+     "size": 170,
+     "y": 960,
+     "d": 0.6,
+     "slam": true,
+     "c": "red",
+     "bar": 520
+    },
+    {
+     "s": "guitarras que suenan a gaitas",
+     "f": "oswb",
+     "size": 40,
+     "y": 1150,
+     "d": 1.2
+    },
+    {
+     "s": "Stuart Adamson venía de Skids",
+     "f": "type",
+     "size": 36,
+     "y": 1225,
+     "d": 1.9,
+     "c": "dim"
+    }
+   ]
+  },
+  {
+   "t0": 17.0,
+   "dur": 6.6,
+   "els": [
+    {
+     "s": "#3 · Glasgow · 2002",
+     "f": "type",
+     "size": 42,
+     "y": 640,
+     "d": 0
+    },
+    {
+     "s": "FRANZ",
+     "f": "anton",
+     "size": 180,
+     "y": 790,
+     "d": 0.35,
+     "slam": true
+    },
+    {
+     "s": "FERDINAND",
+     "f": "anton",
+     "size": 160,
+     "y": 960,
+     "d": 0.6,
+     "slam": true,
+     "c": "red",
+     "bar": 600
+    },
+    {
+     "s": "por un caballo de carrera",
+     "f": "oswb",
+     "size": 40,
+     "y": 1150,
+     "d": 1.2
+    },
+    {
+     "s": "su debut ganó el Mercury Prize 2004",
+     "f": "type",
+     "size": 36,
+     "y": 1225,
+     "d": 1.9,
+     "c": "dim"
+    }
+   ]
+  },
+  {
+   "t0": 23.6,
+   "dur": 5.4,
+   "els": [
+    {
+     "s": "Una selección, no un ranking",
+     "f": "type",
+     "size": 46,
+     "y": 640,
+     "d": 0,
+     "c": "dim"
+    },
+    {
+     "s": "¿CUÁL",
+     "f": "anton",
+     "size": 180,
+     "y": 790,
+     "d": 0.3,
+     "slam": true
+    },
+    {
+     "s": "AGREGARÍAS?",
+     "f": "anton",
+     "size": 160,
+     "y": 980,
+     "d": 0.6,
+     "slam": true,
+     "c": "red"
+    },
+    {
+     "s": "Contame abajo",
+     "f": "type",
+     "size": 46,
+     "y": 1170,
+     "d": 1.4
+    }
+   ]
+  }
+ ]
+}
