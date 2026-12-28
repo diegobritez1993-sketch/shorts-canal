@@ -4,7 +4,7 @@
 |---|---|---|
 | 1793722010486_image.png | Inicio: conexión TikTok LIVE + Acceso Rápido (TTS, Sound Alerts, Acciones y Eventos) | Ep.1, Ep.7, s23, Ep.9, s31, s33 |
 | inicio2.png | Inicio en español: Acceso Rápido (Texto a voz, Alertas de sonido, Acciones y Eventos) + Agencias | Ep.3, s9, Ep.4, s15, Ep.14, s50, Ep.15, s51, s52 |
-| 1793722086379_image.png | Configuración: usuario de TikTok + Conectar a TikTok LIVE; banner "nuevo TikFinity / Migrar ahora" | Ep.1, Ep.5, Ep.9, s30, Ep.10, s35, Ep.15 |
+| 1793722086379_image.png | Configuración: usuario de TikTok + Conectar a TikTok LIVE; banner "nuevo TikFinity / Migrar ahora" | Ep.1, Ep.5, Ep.9, s30, Ep.10, s35, Ep.15, Ep.16, s57 |
 | 1793722108699_image.png | Error "Tu transmisión está offline" | Ep.1, Short s1, Ep.5, Ep.9, Ep.15, s54 |
 | 1793722117131_image.png | Sistema de puntos (nombre moneda, puntos por moneda/compartir/minuto de chat) | Ep.1, s4, Ep.5, Ep.6, Ep.7, s26, Ep.11, s38, Ep.12, s42 |
 | 1793722126692_image.png | Bono para suscriptores (%) | Ep.1, Ep.6, s20 |
@@ -19,11 +19,11 @@
 | follows.png | Meta de Follows ("sorteamos 1") | Ep.2, s6, Ep.11, Ep.12 |
 | viewers.png | Meta de Viewer Count | Ep.2, Ep.10, Ep.12, s41 |
 | subs.png | Nuevos suscriptores + Objetivos personalizados | Ep.2, Ep.11, s39, s40, Ep.14, s49 |
-| ultimo.png | "Lo último y lo mejor": app de escritorio, Voicemod, miembros de equipo, Minecraft, GTA 5, simulador de teclas | Ep.2, s8, Ep.4, s14, s15, Ep.7, Ep.13, s47, Ep.14 (columna derecha cortada: multistreaming y sonidos sin poder leer) |
+| ultimo.png | "Lo último y lo mejor": app de escritorio, Voicemod, miembros de equipo, Minecraft, GTA 5, simulador de teclas | Ep.2, s8, Ep.4, s14, s15, Ep.7, Ep.13, s47, Ep.14 (columna derecha cortada: multistreaming y sonidos sin poder leer), Ep.16, s55, s56 |
 | faq.png | Preguntas frecuentes (no conecta, multistreaming, error Minecraft IP/puerto, alertas no suenan, filtro de palabras TTS, móvil, clave de stream, directos limitados) | Ep.3, s9, s10, s11, s12, Ep.13, s46, Ep.15, s53 |
 | agencias.png | Agencias: "No hay agencias en tu región" | Ep.3, s12 |
-| canal_oficial.png | Canal oficial tikfinity.official en TikTok | Ep.3 |
-| tutoriales_video.png | Tutoriales en video (Cómo poner ALERTAS, configurar CHAT de VOZ) | Ep.3, Ep.10, s36 |
+| canal_oficial.png | Canal oficial tikfinity.official en TikTok | Ep.3, Ep.16 |
+| tutoriales_video.png | Tutoriales en video (Cómo poner ALERTAS, configurar CHAT de VOZ) | Ep.3, Ep.10, s36, Ep.16 |
 | canales_en_directo.png | Canales en directo que usan TikFinity | Ep.4, s13, Ep.12 |
 | transacciones.png | Transacciones de regalos en tiempo real | Ep.4, Ep.10, s34, s36 |
 
@@ -36,3 +36,4 @@ Nota (2026-12-14): Ep.12 (live chico / pocos viewers) reusó viewers, shares, si
 Nota (2026-12-17): Ep.13 (Minecraft a fondo) reusó las 2 capturas de Minecraft, ultimo.png y faq.png. Siguen haciendo falta capturas nuevas.
 Nota (2026-12-21): Ep.14 (live automático) reusó inicio2, OBS, Streamer.bot, ultimo y subs. Siguen haciendo falta capturas nuevas.
 Nota (2026-12-24): Ep.15 (control en vivo / emergencias) reusó inicio2, faq, likes, configuración y offline. Siguen haciendo falta capturas nuevas.
+Nota (2026-12-28): Ep.16 (novedades 2026) reusó ultimo, configuración, canal oficial y tutoriales. Siguen haciendo falta capturas nuevas.
