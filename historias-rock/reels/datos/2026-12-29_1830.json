@@ -1,0 +1,216 @@
+{
+ "tema": "Top: 3 bandas de Gales (por año de inicio): Budgie (Cardiff, 1967; debut 1971; Metallica versionó «Breadfan» (1973; lado B de «Eye of the Beholder», 1988) y «Crash Course in Brain Surgery» en «Garage Inc.»), Manic Street Preachers (Blackwood, 1986; debut «Generation Terrorists» 10/2/1992; 1.er #1 UK «If You Tolerate This Your Children Will Be Next», 1998), Bullet for My Valentine (Bridgend, 1998 como Jeff Killed John; debut «The Poison», 2005)",
+ "fuente": "Fuentes: Nation.Cymru; Official Charts; Louder",
+ "url_fuente": "https://nation.cymru/culture/the-welsh-heavy-metal-trailblazers-who-influenced-metallica/",
+ "seed": 1338,
+ "bpm": 152,
+ "tono": 39,
+ "footer_y": 1360,
+ "escenas": [
+  {
+   "t0": 0,
+   "dur": 3.8,
+   "els": [
+    {
+     "s": "3 BANDAS",
+     "f": "anton",
+     "size": 190,
+     "y": 660,
+     "d": 0,
+     "slam": true
+    },
+    {
+     "s": "GALESAS",
+     "f": "anton",
+     "size": 180,
+     "y": 850,
+     "d": 0.35,
+     "slam": true,
+     "c": "red"
+    },
+    {
+     "s": "rock de Gales para empezar",
+     "f": "type",
+     "size": 46,
+     "y": 1030,
+     "d": 1.0
+    }
+   ]
+  },
+  {
+   "t0": 3.8,
+   "dur": 6.6,
+   "els": [
+    {
+     "s": "#1 · Cardiff · 1967",
+     "f": "type",
+     "size": 42,
+     "y": 640,
+     "d": 0
+    },
+    {
+     "s": "BUDGIE",
+     "f": "anton",
+     "size": 190,
+     "y": 810,
+     "d": 0.35,
+     "slam": true,
+     "c": "red",
+     "bar": 520
+    },
+    {
+     "s": "Metallica grabó su «Breadfan»",
+     "f": "oswb",
+     "size": 40,
+     "y": 1020,
+     "d": 1.0
+    },
+    {
+     "s": "y «Crash Course in Brain Surgery»",
+     "f": "oswb",
+     "size": 38,
+     "y": 1090,
+     "d": 1.4
+    },
+    {
+     "s": "debutaron en disco en 1971",
+     "f": "type",
+     "size": 34,
+     "y": 1180,
+     "d": 2.0,
+     "c": "dim"
+    }
+   ]
+  },
+  {
+   "t0": 10.4,
+   "dur": 6.6,
+   "els": [
+    {
+     "s": "#2 · Blackwood · 1986",
+     "f": "type",
+     "size": 42,
+     "y": 640,
+     "d": 0
+    },
+    {
+     "s": "MANIC STREET",
+     "f": "anton",
+     "size": 140,
+     "y": 790,
+     "d": 0.35,
+     "slam": true
+    },
+    {
+     "s": "PREACHERS",
+     "f": "anton",
+     "size": 150,
+     "y": 950,
+     "d": 0.6,
+     "slam": true,
+     "c": "red",
+     "bar": 580
+    },
+    {
+     "s": "debut: «Generation Terrorists» (1992)",
+     "f": "oswb",
+     "size": 38,
+     "y": 1140,
+     "d": 1.2
+    },
+    {
+     "s": "primer #1 en el Reino Unido: 1998",
+     "f": "type",
+     "size": 34,
+     "y": 1215,
+     "d": 1.9,
+     "c": "dim"
+    }
+   ]
+  },
+  {
+   "t0": 17.0,
+   "dur": 6.6,
+   "els": [
+    {
+     "s": "#3 · Bridgend · 1998",
+     "f": "type",
+     "size": 42,
+     "y": 640,
+     "d": 0
+    },
+    {
+     "s": "BULLET FOR",
+     "f": "anton",
+     "size": 150,
+     "y": 790,
+     "d": 0.35,
+     "slam": true
+    },
+    {
+     "s": "MY VALENTINE",
+     "f": "anton",
+     "size": 140,
+     "y": 950,
+     "d": 0.6,
+     "slam": true,
+     "c": "red",
+     "bar": 600
+    },
+    {
+     "s": "empezaron como «Jeff Killed John»",
+     "f": "oswb",
+     "size": 38,
+     "y": 1140,
+     "d": 1.2
+    },
+    {
+     "s": "debut: «The Poison» (2005)",
+     "f": "type",
+     "size": 34,
+     "y": 1215,
+     "d": 1.9,
+     "c": "dim"
+    }
+   ]
+  },
+  {
+   "t0": 23.6,
+   "dur": 5.4,
+   "els": [
+    {
+     "s": "Una selección, no un ranking",
+     "f": "type",
+     "size": 46,
+     "y": 640,
+     "d": 0,
+     "c": "dim"
+    },
+    {
+     "s": "¿CUÁL",
+     "f": "anton",
+     "size": 180,
+     "y": 790,
+     "d": 0.3,
+     "slam": true
+    },
+    {
+     "s": "AGREGARÍAS?",
+     "f": "anton",
+     "size": 160,
+     "y": 980,
+     "d": 0.6,
+     "slam": true,
+     "c": "red"
+    },
+    {
+     "s": "Contame abajo",
+     "f": "type",
+     "size": 46,
+     "y": 1170,
+     "d": 1.4
+    }
+   ]
+  }
+ ]
+}

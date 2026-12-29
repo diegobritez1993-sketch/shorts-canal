@@ -1,0 +1,209 @@
+{
+ "tema": "Sumo, «Divididos por la felicidad» (1/4/1985, CBS), primer disco oficial; título: Luca Prodan jugó con Joy Division → «Divided by Joy», homenaje a la banda de Ian Curtis; Luca murió el 22/12/1987 (San Telmo) y Sumo se separó; Mollo y Arnedo (con Gustavo Collado) arrancaron en 1988 en Hurlingham como «La División», después Divididos; debut en vivo junio 1988 en un pub de Flores; 1.er disco «40 dibujos ahí en el piso» (1989) (no se afirma que el nombre de la banda venga del disco)",
+ "fuente": "Fuentes: Río Negro, «40 años de Divididos por la Felicidad» (2025); rock.com.ar (Divididos); Wikipedia (Luca Prodan)",
+ "url_fuente": "https://www.rionegro.com.ar/cultura/40-anos-de-divididos-por-la-felicidad-el-primer-disco-de-sumo-4074526/",
+ "seed": 1337,
+ "bpm": 148,
+ "tono": 41,
+ "footer_y": 1360,
+ "escenas": [
+  {
+   "t0": 0,
+   "dur": 3.8,
+   "els": [
+    {
+     "s": "¿DIVIDIDOS?",
+     "f": "anton",
+     "size": 170,
+     "y": 760,
+     "d": 0,
+     "slam": true,
+     "c": "red"
+    },
+    {
+     "s": "antes que una banda, fue un disco",
+     "f": "type",
+     "size": 44,
+     "y": 950,
+     "d": 0.9
+    }
+   ]
+  },
+  {
+   "t0": 3.8,
+   "dur": 4.8,
+   "els": [
+    {
+     "s": "Sumo · 1 de abril de 1985",
+     "f": "type",
+     "size": 44,
+     "y": 640,
+     "d": 0
+    },
+    {
+     "s": "DIVIDIDOS",
+     "f": "anton",
+     "size": 170,
+     "y": 800,
+     "d": 0.35,
+     "slam": true,
+     "c": "red"
+    },
+    {
+     "s": "POR LA FELICIDAD",
+     "f": "anton",
+     "size": 110,
+     "y": 960,
+     "d": 0.6,
+     "slam": true,
+     "bar": 600
+    },
+    {
+     "s": "su primer disco oficial, por CBS",
+     "f": "type",
+     "size": 38,
+     "y": 1120,
+     "d": 1.4,
+     "c": "dim"
+    }
+   ]
+  },
+  {
+   "t0": 8.6,
+   "dur": 4.8,
+   "els": [
+    {
+     "s": "Luca Prodan jugó con un nombre:",
+     "f": "type",
+     "size": 42,
+     "y": 640,
+     "d": 0
+    },
+    {
+     "s": "JOY DIVISION",
+     "f": "anton",
+     "size": 150,
+     "y": 810,
+     "d": 0.35,
+     "slam": true,
+     "c": "red",
+     "bar": 620
+    },
+    {
+     "s": "«Divided by Joy»: divididos por la felicidad",
+     "f": "oswb",
+     "size": 38,
+     "y": 1010,
+     "d": 1.0
+    },
+    {
+     "s": "un homenaje a la banda de Ian Curtis",
+     "f": "type",
+     "size": 36,
+     "y": 1090,
+     "d": 1.6,
+     "c": "dim"
+    }
+   ]
+  },
+  {
+   "t0": 13.4,
+   "dur": 4.8,
+   "els": [
+    {
+     "s": "22 de diciembre de 1987",
+     "f": "type",
+     "size": 44,
+     "y": 640,
+     "d": 0
+    },
+    {
+     "s": "SE VA LUCA",
+     "f": "anton",
+     "size": 170,
+     "y": 810,
+     "d": 0.35,
+     "slam": true,
+     "c": "red",
+     "bar": 560
+    },
+    {
+     "s": "y Sumo se separa",
+     "f": "oswb",
+     "size": 46,
+     "y": 1010,
+     "d": 1.0
+    }
+   ]
+  },
+  {
+   "t0": 18.2,
+   "dur": 4.8,
+   "els": [
+    {
+     "s": "Hurlingham · 1988",
+     "f": "type",
+     "size": 44,
+     "y": 640,
+     "d": 0
+    },
+    {
+     "s": "MOLLO Y",
+     "f": "anton",
+     "size": 170,
+     "y": 790,
+     "d": 0.35,
+     "slam": true
+    },
+    {
+     "s": "ARNEDO",
+     "f": "anton",
+     "size": 170,
+     "y": 960,
+     "d": 0.6,
+     "slam": true,
+     "c": "red",
+     "bar": 520
+    },
+    {
+     "s": "arrancan primero como «La División»",
+     "f": "type",
+     "size": 38,
+     "y": 1150,
+     "d": 1.3,
+     "c": "dim"
+    }
+   ]
+  },
+  {
+   "t0": 23.0,
+   "dur": 5.6,
+   "els": [
+    {
+     "s": "y al final quedaron como:",
+     "f": "type",
+     "size": 42,
+     "y": 640,
+     "d": 0
+    },
+    {
+     "s": "DIVIDIDOS",
+     "f": "anton",
+     "size": 180,
+     "y": 820,
+     "d": 0.35,
+     "slam": true,
+     "c": "red",
+     "bar": 600
+    },
+    {
+     "s": "¿Lo sabías? Contame abajo",
+     "f": "type",
+     "size": 50,
+     "y": 1040,
+     "d": 1.3
+    }
+   ]
+  }
+ ]
+}
