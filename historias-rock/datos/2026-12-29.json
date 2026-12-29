@@ -1,0 +1,40 @@
+{
+ "tema": "Golden Earring (La Haya, Países Bajos, 1961: George Kooymans, 13 años, y su vecino Rinus Gerritsen, 15) empezó como The Tornados; se cambiaron el nombre al enterarse de que ya existía otra banda así; tomaron «Golden Earrings», un instrumental de la banda británica The Hunters, a la que teloneaban; en 1969 sacaron la «s»; «Radar Love» (1973), #13 en EE.UU.",
+ "fuente": "Fuente: American Songwriter, «Behind the Band Name: Golden Earring» (2023); Wikipedia",
+ "url_fuente": "https://americansongwriter.com/behind-the-band-name-golden-earring/",
+ "seed": 1229,
+ "bpm": 138,
+ "tono": 43,
+ "escenas": [
+  {"t0": 0.0, "dur": 3.0, "els": [
+    {"s": "DATO", "f": "anton", "size": 190, "y": 820, "slam": true},
+    {"s": "ROCKERO", "f": "anton", "size": 190, "y": 1020, "c": "red", "slam": true, "d": 0.35}
+  ]},
+  {"t0": 3.0, "dur": 3.4, "els": [
+    {"s": "La Haya, Países Bajos, 1961.", "f": "type", "size": 44, "y": 640},
+    {"s": "Dos vecinos de 13 y 15 años", "f": "type", "size": 44, "y": 700, "d": 0.4},
+    {"s": "arman una banda llamada", "f": "type", "size": 44, "y": 760, "d": 0.8},
+    {"s": "TORNADOS", "f": "anton", "size": 180, "y": 920, "c": "red", "slam": true, "d": 1.2}
+  ]},
+  {"t0": 6.4, "dur": 3.6, "els": [
+    {"s": "Pero ya existía otra banda", "f": "type", "size": 44, "y": 640},
+    {"s": "con ese nombre. Tomaron uno", "f": "type", "size": 44, "y": 700, "d": 0.4},
+    {"s": "de un tema de The Hunters,", "f": "type", "size": 44, "y": 760, "d": 0.8},
+    {"s": "a quienes teloneaban:", "f": "type", "size": 44, "y": 820, "d": 1.2},
+    {"s": "GOLDEN", "f": "anton", "size": 170, "y": 960, "slam": true, "d": 1.6},
+    {"s": "EARRINGS", "f": "anton", "size": 170, "y": 1130, "slam": true, "d": 1.9}
+  ]},
+  {"t0": 10.0, "dur": 3.6, "els": [
+    {"s": "En 1969 le sacaron la «s»", "f": "type", "size": 44, "y": 640},
+    {"s": "y quedó para siempre:", "f": "type", "size": 44, "y": 700, "d": 0.4},
+    {"s": "GOLDEN", "f": "anton", "size": 170, "y": 880, "c": "red", "slam": true, "d": 0.9},
+    {"s": "EARRING", "f": "anton", "size": 170, "y": 1050, "c": "red", "slam": true, "d": 1.2}
+  ]},
+  {"t0": 13.6, "dur": 3.8, "els": [
+    {"s": "En 1973 sacaron el tema", "f": "type", "size": 44, "y": 640},
+    {"s": "que llegó al puesto 13", "f": "type", "size": 44, "y": 700, "d": 0.4},
+    {"s": "en Estados Unidos:", "f": "type", "size": 44, "y": 760, "d": 0.8},
+    {"s": "RADAR LOVE", "f": "anton", "size": 160, "y": 920, "slam": true, "d": 1.2}
+  ]}
+ ]
+}
