@@ -1,0 +1,214 @@
+{
+ "tema": "Top: 3 bandas de Nueva Zelanda (por año de inicio): Split Enz (Auckland, 1972, Tim Finn y Phil Judd; empezaron como Split Ends, en 1974 pasaron a Split Enz, «nz» por New Zealand; debut «Mental Notes» 1975), The Chills (Dunedin, 1980, Martin Phillipps; sello Flying Nun; «Pink Frost» 1984, top 20 en NZ), Shihad (Wellington, 1988; nombre tomado de «Dune»; debut «Churn» 1993; tras el 11-S se llamaron Pacifier de 2002 a 2004)",
+ "fuente": "Fuentes: Wikipedia (Split Enz; The Chills; Shihad); NZHistory; The Spinoff (2023)",
+ "url_fuente": "https://en.wikipedia.org/wiki/Split_Enz",
+ "seed": 1340,
+ "bpm": 150,
+ "tono": 40,
+ "footer_y": 1360,
+ "escenas": [
+  {
+   "t0": 0,
+   "dur": 3.8,
+   "els": [
+    {
+     "s": "3 BANDAS",
+     "f": "anton",
+     "size": 190,
+     "y": 660,
+     "d": 0,
+     "slam": true
+    },
+    {
+     "s": "KIWIS",
+     "f": "anton",
+     "size": 190,
+     "y": 850,
+     "d": 0.35,
+     "slam": true,
+     "c": "red"
+    },
+    {
+     "s": "rock de Nueva Zelanda para empezar",
+     "f": "type",
+     "size": 42,
+     "y": 1030,
+     "d": 1.0
+    }
+   ]
+  },
+  {
+   "t0": 3.8,
+   "dur": 6.6,
+   "els": [
+    {
+     "s": "#1 · Auckland · 1972",
+     "f": "type",
+     "size": 42,
+     "y": 640,
+     "d": 0
+    },
+    {
+     "s": "SPLIT ENZ",
+     "f": "anton",
+     "size": 175,
+     "y": 810,
+     "d": 0.35,
+     "slam": true,
+     "c": "red",
+     "bar": 600
+    },
+    {
+     "s": "empezaron como «Split Ends»",
+     "f": "oswb",
+     "size": 40,
+     "y": 1020,
+     "d": 1.0
+    },
+    {
+     "s": "y cambiaron a «Enz» por New Zealand",
+     "f": "oswb",
+     "size": 38,
+     "y": 1090,
+     "d": 1.4
+    },
+    {
+     "s": "debut: «Mental Notes» (1975)",
+     "f": "type",
+     "size": 34,
+     "y": 1180,
+     "d": 2.0,
+     "c": "dim"
+    }
+   ]
+  },
+  {
+   "t0": 10.4,
+   "dur": 6.6,
+   "els": [
+    {
+     "s": "#2 · Dunedin · 1980",
+     "f": "type",
+     "size": 42,
+     "y": 640,
+     "d": 0
+    },
+    {
+     "s": "THE CHILLS",
+     "f": "anton",
+     "size": 170,
+     "y": 810,
+     "d": 0.35,
+     "slam": true,
+     "c": "red",
+     "bar": 600
+    },
+    {
+     "s": "la banda de Martin Phillipps",
+     "f": "oswb",
+     "size": 40,
+     "y": 1020,
+     "d": 1.0
+    },
+    {
+     "s": "en el sello Flying Nun",
+     "f": "oswb",
+     "size": 38,
+     "y": 1090,
+     "d": 1.4
+    },
+    {
+     "s": "«Pink Frost» (1984), top 20 en su país",
+     "f": "type",
+     "size": 34,
+     "y": 1180,
+     "d": 2.0,
+     "c": "dim"
+    }
+   ]
+  },
+  {
+   "t0": 17.0,
+   "dur": 6.6,
+   "els": [
+    {
+     "s": "#3 · Wellington · 1988",
+     "f": "type",
+     "size": 42,
+     "y": 640,
+     "d": 0
+    },
+    {
+     "s": "SHIHAD",
+     "f": "anton",
+     "size": 190,
+     "y": 810,
+     "d": 0.35,
+     "slam": true,
+     "c": "red",
+     "bar": 520
+    },
+    {
+     "s": "el nombre lo sacaron de «Dune»",
+     "f": "oswb",
+     "size": 40,
+     "y": 1020,
+     "d": 1.0
+    },
+    {
+     "s": "tras el 11-S fueron «Pacifier» (2002-2004)",
+     "f": "oswb",
+     "size": 36,
+     "y": 1090,
+     "d": 1.4
+    },
+    {
+     "s": "debut: «Churn» (1993)",
+     "f": "type",
+     "size": 34,
+     "y": 1180,
+     "d": 2.0,
+     "c": "dim"
+    }
+   ]
+  },
+  {
+   "t0": 23.6,
+   "dur": 5.4,
+   "els": [
+    {
+     "s": "Una selección, no un ranking",
+     "f": "type",
+     "size": 46,
+     "y": 640,
+     "d": 0,
+     "c": "dim"
+    },
+    {
+     "s": "¿CUÁL",
+     "f": "anton",
+     "size": 180,
+     "y": 790,
+     "d": 0.3,
+     "slam": true
+    },
+    {
+     "s": "AGREGARÍAS?",
+     "f": "anton",
+     "size": 160,
+     "y": 980,
+     "d": 0.6,
+     "slam": true,
+     "c": "red"
+    },
+    {
+     "s": "Contame abajo",
+     "f": "type",
+     "size": 46,
+     "y": 1170,
+     "d": 1.4
+    }
+   ]
+  }
+ ]
+}

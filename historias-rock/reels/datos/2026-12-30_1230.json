@@ -1,0 +1,207 @@
+{
+ "tema": "Aerosmith: el nombre no viene de la novela «Arrowsmith» (Sinclair Lewis), como muchos creen; Joey Kramer (baterista) lo ideó en 1968, en el secundario, escuchando «Aerial Ballet» de Harry Nilsson: «aerial» → «aero» + «smith»; lo anotó dos años en sus cuadernos; la banda se formó en 1970",
+ "fuente": "Fuentes: Ultimate Classic Rock (Joey Kramer); Far Out Magazine",
+ "url_fuente": "https://ultimateclassicrock.com/harry-nilsson-aerosmith-name/",
+ "seed": 1339,
+ "bpm": 146,
+ "tono": 42,
+ "footer_y": 1360,
+ "escenas": [
+  {
+   "t0": 0,
+   "dur": 3.8,
+   "els": [
+    {
+     "s": "¿AEROSMITH?",
+     "f": "anton",
+     "size": 165,
+     "y": 760,
+     "d": 0,
+     "slam": true,
+     "c": "red"
+    },
+    {
+     "s": "¿de dónde salió ese nombre?",
+     "f": "type",
+     "size": 44,
+     "y": 950,
+     "d": 0.9
+    }
+   ]
+  },
+  {
+   "t0": 3.8,
+   "dur": 4.8,
+   "els": [
+    {
+     "s": "muchos creen que viene de",
+     "f": "type",
+     "size": 44,
+     "y": 640,
+     "d": 0
+    },
+    {
+     "s": "ARROWSMITH",
+     "f": "anton",
+     "size": 160,
+     "y": 810,
+     "d": 0.35,
+     "slam": true,
+     "c": "red",
+     "bar": 600
+    },
+    {
+     "s": "la novela de Sinclair Lewis",
+     "f": "oswb",
+     "size": 42,
+     "y": 1010,
+     "d": 1.0
+    }
+   ]
+  },
+  {
+   "t0": 8.6,
+   "dur": 4.8,
+   "els": [
+    {
+     "s": "pero no. Viene de un disco:",
+     "f": "type",
+     "size": 44,
+     "y": 640,
+     "d": 0
+    },
+    {
+     "s": "AERIAL",
+     "f": "anton",
+     "size": 170,
+     "y": 790,
+     "d": 0.35,
+     "slam": true
+    },
+    {
+     "s": "BALLET",
+     "f": "anton",
+     "size": 170,
+     "y": 960,
+     "d": 0.6,
+     "slam": true,
+     "c": "red",
+     "bar": 520
+    },
+    {
+     "s": "de Harry Nilsson (1968)",
+     "f": "oswb",
+     "size": 40,
+     "y": 1140,
+     "d": 1.2
+    }
+   ]
+  },
+  {
+   "t0": 13.4,
+   "dur": 4.8,
+   "els": [
+    {
+     "s": "Joey Kramer, el baterista,",
+     "f": "type",
+     "size": 44,
+     "y": 640,
+     "d": 0
+    },
+    {
+     "s": "todavía en el secundario",
+     "f": "type",
+     "size": 38,
+     "y": 700,
+     "d": 0.4,
+     "c": "dim"
+    },
+    {
+     "s": "DE AERIAL",
+     "f": "anton",
+     "size": 140,
+     "y": 850,
+     "d": 0.8,
+     "slam": true
+    },
+    {
+     "s": "A AERO",
+     "f": "anton",
+     "size": 150,
+     "y": 1010,
+     "d": 1.1,
+     "slam": true,
+     "c": "red",
+     "bar": 520
+    },
+    {
+     "s": "y alguien le sumó «smith»",
+     "f": "oswb",
+     "size": 40,
+     "y": 1170,
+     "d": 1.6
+    }
+   ]
+  },
+  {
+   "t0": 18.2,
+   "dur": 4.8,
+   "els": [
+    {
+     "s": "lo anotó en sus cuadernos",
+     "f": "type",
+     "size": 44,
+     "y": 640,
+     "d": 0
+    },
+    {
+     "s": "2 AÑOS",
+     "f": "anton",
+     "size": 190,
+     "y": 810,
+     "d": 0.35,
+     "slam": true,
+     "c": "red",
+     "bar": 520
+    },
+    {
+     "s": "hasta que nació la banda, en 1970",
+     "f": "oswb",
+     "size": 40,
+     "y": 1010,
+     "d": 1.0
+    }
+   ]
+  },
+  {
+   "t0": 23.0,
+   "dur": 5.6,
+   "els": [
+    {
+     "s": "y así quedó:",
+     "f": "type",
+     "size": 44,
+     "y": 640,
+     "d": 0
+    },
+    {
+     "s": "AEROSMITH",
+     "f": "anton",
+     "size": 170,
+     "y": 820,
+     "d": 0.35,
+     "slam": true,
+     "c": "red",
+     "bar": 620
+    },
+    {
+     "s": "¿Lo sabías? Contame abajo",
+     "f": "type",
+     "size": 50,
+     "y": 1040,
+     "d": 1.3
+    }
+   ]
+  }
+ ]
+}
