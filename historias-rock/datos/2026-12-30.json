@@ -1,0 +1,177 @@
+{
+ "tema": "El logo de KISS: Ace Frehley lo ideó como rayos y Paul Stanley le dio los retoques finales; en Alemania las dos «S» se parecen a las runas de las SS nazis, prohibidas por el §86a del Código Penal alemán, por eso allá se usa una versión con las últimas dos letras de puntas planas; Gene Simmons: «KISS es 50% judío» (él y Stanley)",
+ "fuente": "Fuente: Ultimate Classic Rock, «How Nazi Comparisons Forced Kiss to Change Their Logo in Germany» (2023)",
+ "url_fuente": "https://ultimateclassicrock.com/kiss-german-logo/",
+ "seed": 1230,
+ "bpm": 150,
+ "tono": 40,
+ "escenas": [
+  {
+   "t0": 0.0,
+   "dur": 3.0,
+   "els": [
+    {
+     "s": "¿SABÍAS",
+     "f": "anton",
+     "size": 190,
+     "y": 820,
+     "slam": true
+    },
+    {
+     "s": "QUE...?",
+     "f": "anton",
+     "size": 190,
+     "y": 1020,
+     "c": "red",
+     "slam": true,
+     "d": 0.35
+    }
+   ]
+  },
+  {
+   "t0": 3.0,
+   "dur": 3.4,
+   "els": [
+    {
+     "s": "Ace Frehley dibujó el logo",
+     "f": "type",
+     "size": 44,
+     "y": 640
+    },
+    {
+     "s": "con las «S» como dos rayos.",
+     "f": "type",
+     "size": 44,
+     "y": 700,
+     "d": 0.4
+    },
+    {
+     "s": "Paul Stanley lo terminó.",
+     "f": "type",
+     "size": 44,
+     "y": 760,
+     "d": 0.8
+    },
+    {
+     "s": "KISS",
+     "f": "anton",
+     "size": 190,
+     "y": 930,
+     "c": "red",
+     "slam": true,
+     "d": 1.2
+    }
+   ]
+  },
+  {
+   "t0": 6.4,
+   "dur": 3.6,
+   "els": [
+    {
+     "s": "Pero en Alemania esas «SS»",
+     "f": "type",
+     "size": 44,
+     "y": 640
+    },
+    {
+     "s": "recuerdan a las runas de",
+     "f": "type",
+     "size": 44,
+     "y": 700,
+     "d": 0.4
+    },
+    {
+     "s": "las SS nazis, prohibidas",
+     "f": "type",
+     "size": 44,
+     "y": 760,
+     "d": 0.8
+    },
+    {
+     "s": "por la ley alemana:",
+     "f": "type",
+     "size": 44,
+     "y": 820,
+     "d": 1.2
+    },
+    {
+     "s": "§ 86a",
+     "f": "anton",
+     "size": 180,
+     "y": 980,
+     "slam": true,
+     "d": 1.6
+    }
+   ]
+  },
+  {
+   "t0": 10.0,
+   "dur": 3.6,
+   "els": [
+    {
+     "s": "Por eso allá usan otro logo:",
+     "f": "type",
+     "size": 44,
+     "y": 640
+    },
+    {
+     "s": "las dos últimas letras",
+     "f": "type",
+     "size": 44,
+     "y": 700,
+     "d": 0.4
+    },
+    {
+     "s": "tienen las puntas planas.",
+     "f": "type",
+     "size": 44,
+     "y": 760,
+     "d": 0.8
+    },
+    {
+     "s": "SIN RAYOS",
+     "f": "anton",
+     "size": 170,
+     "y": 930,
+     "c": "red",
+     "slam": true,
+     "d": 1.2
+    }
+   ]
+  },
+  {
+   "t0": 13.6,
+   "dur": 3.8,
+   "els": [
+    {
+     "s": "Lo irónico: Gene Simmons y",
+     "f": "type",
+     "size": 44,
+     "y": 640
+    },
+    {
+     "s": "Paul Stanley son judíos.",
+     "f": "type",
+     "size": 44,
+     "y": 700,
+     "d": 0.4
+    },
+    {
+     "s": "Gene: «KISS es 50% judío».",
+     "f": "type",
+     "size": 44,
+     "y": 760,
+     "d": 0.8
+    },
+    {
+     "s": "50% JUDÍO",
+     "f": "anton",
+     "size": 170,
+     "y": 920,
+     "slam": true,
+     "d": 1.2
+    }
+   ]
+  }
+ ]
+}
