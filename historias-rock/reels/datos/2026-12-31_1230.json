@@ -1,0 +1,228 @@
+{
+ "tema": "Black Sabbath: antes fueron Polka Tulk Blues Band y Earth; en 1969 los confundían con otra banda inglesa llamada Earth (pop); frente a su sala de ensayo un cine daba «Black Sabbath» (1963, terror, con Boris Karloff); la idea: si la gente paga por asustarse, hacer música que asuste; debut «Black Sabbath» 13/2/1970 (un viernes 13)",
+ "fuente": "Fuentes: American Songwriter («Black Sabbath»); Far Out Magazine; Loudwire",
+ "url_fuente": "https://americansongwriter.com/behind-the-meaning-and-history-of-the-band-name-black-sabbath",
+ "seed": 1341,
+ "bpm": 138,
+ "tono": 40,
+ "footer_y": 1360,
+ "escenas": [
+  {
+   "t0": 0,
+   "dur": 3.8,
+   "els": [
+    {
+     "s": "¿BLACK",
+     "f": "anton",
+     "size": 180,
+     "y": 680,
+     "d": 0,
+     "slam": true
+    },
+    {
+     "s": "SABBATH?",
+     "f": "anton",
+     "size": 180,
+     "y": 870,
+     "d": 0.3,
+     "slam": true,
+     "c": "red"
+    },
+    {
+     "s": "¿de dónde salió ese nombre?",
+     "f": "type",
+     "size": 44,
+     "y": 1060,
+     "d": 1.0
+    }
+   ]
+  },
+  {
+   "t0": 3.8,
+   "dur": 4.6,
+   "els": [
+    {
+     "s": "antes se llamaban",
+     "f": "type",
+     "size": 44,
+     "y": 640,
+     "d": 0
+    },
+    {
+     "s": "EARTH",
+     "f": "anton",
+     "size": 190,
+     "y": 810,
+     "d": 0.35,
+     "slam": true,
+     "c": "red",
+     "bar": 520
+    },
+    {
+     "s": "y antes, Polka Tulk Blues Band",
+     "f": "oswb",
+     "size": 40,
+     "y": 1020,
+     "d": 1.0
+    }
+   ]
+  },
+  {
+   "t0": 8.4,
+   "dur": 4.8,
+   "els": [
+    {
+     "s": "el problema, en 1969:",
+     "f": "type",
+     "size": 44,
+     "y": 640,
+     "d": 0
+    },
+    {
+     "s": "OTRA EARTH",
+     "f": "anton",
+     "size": 160,
+     "y": 810,
+     "d": 0.35,
+     "slam": true,
+     "c": "red",
+     "bar": 600
+    },
+    {
+     "s": "los confundían con una banda",
+     "f": "oswb",
+     "size": 40,
+     "y": 1010,
+     "d": 1.0
+    },
+    {
+     "s": "pop inglesa del mismo nombre",
+     "f": "oswb",
+     "size": 40,
+     "y": 1075,
+     "d": 1.3
+    }
+   ]
+  },
+  {
+   "t0": 13.2,
+   "dur": 4.8,
+   "els": [
+    {
+     "s": "frente a su sala de ensayo",
+     "f": "type",
+     "size": 44,
+     "y": 620,
+     "d": 0
+    },
+    {
+     "s": "un cine daba una de terror:",
+     "f": "type",
+     "size": 44,
+     "y": 690,
+     "d": 0.4
+    },
+    {
+     "s": "BLACK",
+     "f": "anton",
+     "size": 165,
+     "y": 850,
+     "d": 0.9,
+     "slam": true
+    },
+    {
+     "s": "SABBATH",
+     "f": "anton",
+     "size": 165,
+     "y": 1020,
+     "d": 1.2,
+     "slam": true,
+     "c": "red",
+     "bar": 560
+    },
+    {
+     "s": "(1963), con Boris Karloff",
+     "f": "oswb",
+     "size": 40,
+     "y": 1190,
+     "d": 1.7
+    }
+   ]
+  },
+  {
+   "t0": 18.0,
+   "dur": 4.8,
+   "els": [
+    {
+     "s": "si la gente paga por asustarse...",
+     "f": "type",
+     "size": 42,
+     "y": 640,
+     "d": 0
+    },
+    {
+     "s": "MÚSICA",
+     "f": "anton",
+     "size": 170,
+     "y": 810,
+     "d": 0.5,
+     "slam": true
+    },
+    {
+     "s": "QUE ASUSTE",
+     "f": "anton",
+     "size": 150,
+     "y": 980,
+     "d": 0.8,
+     "slam": true,
+     "c": "red",
+     "bar": 600
+    },
+    {
+     "s": "y se quedaron con el nombre",
+     "f": "oswb",
+     "size": 40,
+     "y": 1160,
+     "d": 1.4
+    }
+   ]
+  },
+  {
+   "t0": 22.8,
+   "dur": 5.6,
+   "els": [
+    {
+     "s": "su primer disco salió el",
+     "f": "type",
+     "size": 44,
+     "y": 640,
+     "d": 0
+    },
+    {
+     "s": "13/2/1970",
+     "f": "anton",
+     "size": 170,
+     "y": 810,
+     "d": 0.35,
+     "slam": true,
+     "c": "red",
+     "bar": 600
+    },
+    {
+     "s": "un viernes 13",
+     "f": "oswb",
+     "size": 46,
+     "y": 1000,
+     "d": 1.0
+    },
+    {
+     "s": "¿Lo sabías? Contame abajo",
+     "f": "type",
+     "size": 50,
+     "y": 1110,
+     "d": 1.6
+    }
+   ]
+  }
+ ]
+}

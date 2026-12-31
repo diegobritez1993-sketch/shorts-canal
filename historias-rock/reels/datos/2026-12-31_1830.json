@@ -1,0 +1,215 @@
+{
+ "tema": "Top: 3 bandas del rock español de los 80 (por año de inicio): Radio Futura (Madrid, 1979; nombre por una radio independiente italiana; «Enamorado de la moda juvenil» 1980; «Escuela de calor» 1984), Barricada (barrio Txantrea, Pamplona; 1.er show 18/4/1982 en las fiestas del barrio; disco de diamante, +1 millón de copias; último show 23/11/2013 en Anaitasuna), Héroes del Silencio (Zaragoza, 1984 como Zumo de Vidrio; Héroes del Silencio desde 1985; «Senderos de traición» 1990, unos 2 millones)",
+ "fuente": "Fuentes: Wikipedia (Radio Futura; Héroes del Silencio); EFE/Público (2013); Argia",
+ "url_fuente": "https://en.wikipedia.org/wiki/H%C3%A9roes_del_Silencio",
+ "seed": 1342,
+ "bpm": 152,
+ "tono": 43,
+ "footer_y": 1360,
+ "escenas": [
+  {
+   "t0": 0,
+   "dur": 3.8,
+   "els": [
+    {
+     "s": "3 BANDAS",
+     "f": "anton",
+     "size": 190,
+     "y": 660,
+     "d": 0,
+     "slam": true
+    },
+    {
+     "s": "ESPAÑOLAS",
+     "f": "anton",
+     "size": 175,
+     "y": 850,
+     "d": 0.35,
+     "slam": true,
+     "c": "red"
+    },
+    {
+     "s": "rock de los 80 para empezar",
+     "f": "type",
+     "size": 44,
+     "y": 1030,
+     "d": 1.0
+    }
+   ]
+  },
+  {
+   "t0": 3.8,
+   "dur": 6.6,
+   "els": [
+    {
+     "s": "#1 · Madrid · 1979",
+     "f": "type",
+     "size": 42,
+     "y": 640,
+     "d": 0
+    },
+    {
+     "s": "RADIO FUTURA",
+     "f": "anton",
+     "size": 150,
+     "y": 810,
+     "d": 0.35,
+     "slam": true,
+     "c": "red",
+     "bar": 640
+    },
+    {
+     "s": "el nombre: una radio independiente italiana",
+     "f": "oswb",
+     "size": 36,
+     "y": 1010,
+     "d": 1.0
+    },
+    {
+     "s": "«Enamorado de la moda juvenil» (1980)",
+     "f": "oswb",
+     "size": 38,
+     "y": 1080,
+     "d": 1.4
+    },
+    {
+     "s": "«Escuela de calor» (1984)",
+     "f": "type",
+     "size": 34,
+     "y": 1170,
+     "d": 2.0,
+     "c": "dim"
+    }
+   ]
+  },
+  {
+   "t0": 10.4,
+   "dur": 6.6,
+   "els": [
+    {
+     "s": "#2 · Pamplona · 1982",
+     "f": "type",
+     "size": 42,
+     "y": 640,
+     "d": 0
+    },
+    {
+     "s": "BARRICADA",
+     "f": "anton",
+     "size": 170,
+     "y": 810,
+     "d": 0.35,
+     "slam": true,
+     "c": "red",
+     "bar": 600
+    },
+    {
+     "s": "1.er show: 18/4/1982",
+     "f": "oswb",
+     "size": 40,
+     "y": 1010,
+     "d": 1.0
+    },
+    {
+     "s": "en las fiestas del barrio Txantrea",
+     "f": "oswb",
+     "size": 38,
+     "y": 1080,
+     "d": 1.4
+    },
+    {
+     "s": "disco de diamante: +1 millón de copias",
+     "f": "type",
+     "size": 34,
+     "y": 1170,
+     "d": 2.0,
+     "c": "dim"
+    }
+   ]
+  },
+  {
+   "t0": 17.0,
+   "dur": 6.6,
+   "els": [
+    {
+     "s": "#3 · Zaragoza · 1984",
+     "f": "type",
+     "size": 42,
+     "y": 640,
+     "d": 0
+    },
+    {
+     "s": "HÉROES",
+     "f": "anton",
+     "size": 170,
+     "y": 790,
+     "d": 0.35,
+     "slam": true,
+     "c": "red"
+    },
+    {
+     "s": "DEL SILENCIO",
+     "f": "anton",
+     "size": 120,
+     "y": 940,
+     "d": 0.6,
+     "slam": true,
+     "bar": 560
+    },
+    {
+     "s": "empezaron como «Zumo de Vidrio»",
+     "f": "oswb",
+     "size": 38,
+     "y": 1080,
+     "d": 1.1
+    },
+    {
+     "s": "«Senderos de traición» (1990): unos 2 millones",
+     "f": "type",
+     "size": 32,
+     "y": 1170,
+     "d": 1.8,
+     "c": "dim"
+    }
+   ]
+  },
+  {
+   "t0": 23.6,
+   "dur": 5.4,
+   "els": [
+    {
+     "s": "Una selección, no un ranking",
+     "f": "type",
+     "size": 46,
+     "y": 640,
+     "d": 0,
+     "c": "dim"
+    },
+    {
+     "s": "¿CUÁL",
+     "f": "anton",
+     "size": 180,
+     "y": 790,
+     "d": 0.3,
+     "slam": true
+    },
+    {
+     "s": "AGREGARÍAS?",
+     "f": "anton",
+     "size": 160,
+     "y": 980,
+     "d": 0.6,
+     "slam": true,
+     "c": "red"
+    },
+    {
+     "s": "Contame abajo",
+     "f": "type",
+     "size": 46,
+     "y": 1170,
+     "d": 1.4
+    }
+   ]
+  }
+ ]
+}
