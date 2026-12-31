@@ -75,6 +75,11 @@
 | 2026-12-29 | 21:00 | Short | Que tu público te cambie la voz en el live (TikFinity + Voicemod) | publicados/s55_voicemod.mp4 |
 | 2026-12-30 | 21:00 | Short | ¿Tenés miembros de equipo en TikTok? Premialos con TikFinity | publicados/s56_miembros_equipo.mp4 |
 | 2026-12-31 | 21:00 | Short | ¿Te salió «Migrar ahora» en TikFinity? Antes hacé esto | publicados/s57_migrar.mp4 |
+| 2027-01-01 | 18:30 | Largo | 6 MITOS de TikFinity que creías (¿es pago? ¿solo OBS? ¿clave de stream?) 2027 | publicados/tikfinity_mitos.mp4 |
+| 2027-01-01 | 21:00 | Short | ¿TikFinity es pago? Mito o verdad | publicados/s58_mito_pago.mp4 |
+| 2027-01-02 | 21:00 | Short | ¿Conectás TikFinity antes del live? Es al revés | publicados/s59_mito_conectar.mp4 |
+| 2027-01-03 | 21:00 | Short | ¿TikFinity solo funciona con OBS? Mito | publicados/s60_mito_obs.mp4 |
+| 2027-01-04 | 21:00 | Short | ¿Hay que estar en vivo para configurar TikFinity? | publicados/s61_mito_offline_config.mp4 |
 
 Temas ya cubiertos: configuración general, conexión/offline, puntos y niveles, bono suscriptores,
 OBS, Streamer.bot, Minecraft, superposiciones, metas (likes, follows, shares, viewers, subs),
@@ -92,5 +97,6 @@ Minecraft a fondo (dónde está Conexión con Minecraft, Ejecutar Comando de Min
 live automático (Cambiar Escena / Activar Fuente de OBS por regalos, Acciones de Streamer.bot desde TikFinity, Voicemod y simulación de teclas como acciones, «Acción al alcanzar» de las metas, fuente navideña por regalo),
 control en vivo / emergencias (Acceso Rápido: 3 casillas Habilitado para apagar TTS, Alertas de sonido o Acciones y Eventos; Establecer Atajo de Teclado; qué apagar según el problema; filtro TTS: usar el de TikTok, voz solo para algunos, cooldown; lives limitados según FAQ; «Cuando se alcance» y Test en metas; Import/Export como copia y Restablecer Puntos con cuidado; reconectar tras «transmisión offline»),
 novedades 2026 / resumen del año (Lo último y lo mejor, app de escritorio Windows y aviso Desktop App en Configuración, Voicemod en Acciones, niveles de miembros de equipo con TTS y Acciones y Eventos, banner «El nuevo TikFinity / Migrar ahora» con copia previa en Import/Export, canal oficial tikfinity.official, Tutoriales en vídeo, Discord de ayuda),
+mitos y verdades (gratis con «Actualizar a PRO» opcional + etiquetas PRO en metas, conectar después de salir en vivo, «transmisión offline» = live sin empezar, se puede configurar desconectado, superposiciones en OBS y LIVE Studio, LIVE Studio sin clave de stream según blog de TikFinity),
 checklist antes del live (usuario sin @, Acceso Rápido habilitado, capturar audio en OBS con Captura de audio de aplicación y en LIVE Studio ocultando la fuente, Probar Conexión OBS, Test de metas/overlays, live primero y después Conectar, cartel offline).
-Próximo número de Short: s58. Próximo episodio largo: ep.17 (long17.py, prefijo l17_). Ep.16 scripts en motor/ (long16.py, l16_audio.py, shorts16.py, thumb16.py, sheet_s16.py; hojas de contacto: sheet.py long16 out.png / sheet_s16.py nombres).
+Próximo número de Short: s62. Próximo episodio largo: ep.18 (long18.py, prefijo l18_). Ep.17 scripts en motor/ (long17.py, l17_audio.py, shorts17.py, thumb17.py, sheet_s17.py; hojas de contacto: sheet.py long17 out.png / sheet_s17.py nombres).
