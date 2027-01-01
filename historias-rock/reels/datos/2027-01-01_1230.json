@@ -1,0 +1,227 @@
+{
+ "tema": "Los Redondos (Patricio Rey y sus Redonditos de Ricota; La Plata, 1976, Indio Solari y Skay Beilinson) dieron su primer recital oficial en Salta: 6/1/1978, bar Polaco (Deán Funes 82); Skay y Poli se habían mudado a Salta por los allanamientos en La Plata durante la dictadura; Guillermo «Mono» Cohen pagó el micro; show de música, teatro, humor e improvisación; por años se creyó que fue el 7/1; el Indio lo recordó como un «bautismo de fuego»",
+ "fuente": "Fuentes: La Gaceta, «¿Sabías que el primer recital de Los Redondos fue en Salta?» (2026); Tiempo Argentino (2017)",
+ "url_fuente": "https://www.lagaceta.com.ar/nota/1139845/espectaculos/sabias-primer-recital-redondos-fue-salta-historia-detras-debut-inicio-leyenda-rock-argentino.html",
+ "seed": 1401,
+ "bpm": 134,
+ "tono": 41,
+ "footer_y": 1360,
+ "escenas": [
+  {
+   "t0": 0,
+   "dur": 3.8,
+   "els": [
+    {
+     "s": "LOS",
+     "f": "anton",
+     "size": 180,
+     "y": 680,
+     "d": 0,
+     "slam": true
+    },
+    {
+     "s": "REDONDOS",
+     "f": "anton",
+     "size": 180,
+     "y": 870,
+     "d": 0.3,
+     "slam": true,
+     "c": "red"
+    },
+    {
+     "s": "¿dónde fue su primer show oficial?",
+     "f": "type",
+     "size": 42,
+     "y": 1060,
+     "d": 1.0
+    }
+   ]
+  },
+  {
+   "t0": 3.8,
+   "dur": 4.4,
+   "els": [
+    {
+     "s": "nacieron en",
+     "f": "type",
+     "size": 44,
+     "y": 640,
+     "d": 0
+    },
+    {
+     "s": "LA PLATA",
+     "f": "anton",
+     "size": 180,
+     "y": 810,
+     "d": 0.35,
+     "slam": true,
+     "c": "red",
+     "bar": 600
+    },
+    {
+     "s": "1976 · Indio Solari y Skay Beilinson",
+     "f": "oswb",
+     "size": 40,
+     "y": 1010,
+     "d": 1.0
+    }
+   ]
+  },
+  {
+   "t0": 8.2,
+   "dur": 4.6,
+   "els": [
+    {
+     "s": "pero debutaron oficialmente en",
+     "f": "type",
+     "size": 42,
+     "y": 640,
+     "d": 0
+    },
+    {
+     "s": "SALTA",
+     "f": "anton",
+     "size": 200,
+     "y": 820,
+     "d": 0.4,
+     "slam": true,
+     "c": "red",
+     "bar": 480
+    },
+    {
+     "s": "lejos de casa, en el norte",
+     "f": "oswb",
+     "size": 42,
+     "y": 1020,
+     "d": 1.1
+    }
+   ]
+  },
+  {
+   "t0": 12.8,
+   "dur": 5.0,
+   "els": [
+    {
+     "s": "¿por qué allá?",
+     "f": "type",
+     "size": 44,
+     "y": 620,
+     "d": 0
+    },
+    {
+     "s": "DICTADURA",
+     "f": "anton",
+     "size": 160,
+     "y": 790,
+     "d": 0.35,
+     "slam": true
+    },
+    {
+     "s": "por los allanamientos en La Plata,",
+     "f": "oswb",
+     "size": 40,
+     "y": 980,
+     "d": 1.0
+    },
+    {
+     "s": "Skay y Poli se mudaron a Salta",
+     "f": "oswb",
+     "size": 40,
+     "y": 1045,
+     "d": 1.3
+    },
+    {
+     "s": "un amigo les pagó el micro a todos",
+     "f": "type",
+     "size": 34,
+     "y": 1140,
+     "d": 1.9,
+     "c": "dim"
+    }
+   ]
+  },
+  {
+   "t0": 17.8,
+   "dur": 5.0,
+   "els": [
+    {
+     "s": "la fecha:",
+     "f": "type",
+     "size": 44,
+     "y": 640,
+     "d": 0
+    },
+    {
+     "s": "6/1/1978",
+     "f": "anton",
+     "size": 180,
+     "y": 810,
+     "d": 0.35,
+     "slam": true,
+     "c": "red",
+     "bar": 600
+    },
+    {
+     "s": "bar Polaco · Deán Funes 82",
+     "f": "oswb",
+     "size": 42,
+     "y": 1010,
+     "d": 1.0
+    },
+    {
+     "s": "música, teatro, humor e improvisación",
+     "f": "type",
+     "size": 34,
+     "y": 1090,
+     "d": 1.6,
+     "c": "dim"
+    }
+   ]
+  },
+  {
+   "t0": 22.8,
+   "dur": 6.0,
+   "els": [
+    {
+     "s": "el Indio lo recordó como un",
+     "f": "type",
+     "size": 42,
+     "y": 620,
+     "d": 0
+    },
+    {
+     "s": "BAUTISMO",
+     "f": "anton",
+     "size": 170,
+     "y": 790,
+     "d": 0.35,
+     "slam": true
+    },
+    {
+     "s": "DE FUEGO",
+     "f": "anton",
+     "size": 150,
+     "y": 960,
+     "d": 0.65,
+     "slam": true,
+     "c": "red",
+     "bar": 560
+    },
+    {
+     "s": "por años se creyó que fue el 7 de enero",
+     "f": "oswb",
+     "size": 36,
+     "y": 1110,
+     "d": 1.2
+    },
+    {
+     "s": "¿Lo sabías? Contame abajo",
+     "f": "type",
+     "size": 48,
+     "y": 1200,
+     "d": 1.9
+    }
+   ]
+  }
+ ]
+}
