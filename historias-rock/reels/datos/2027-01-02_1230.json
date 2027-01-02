@@ -1,0 +1,229 @@
+{
+ "tema": "The Rolling Stones: el nombre salió de «Rollin' Stone», tema de Muddy Waters; Brian Jones estaba al teléfono con la revista Jazz News para anunciar su primer show y la banda no tenía nombre; según «According to the Rolling Stones» (2003) vio en el piso el LP «The Best of Muddy Waters» (1959) y eligió el tema 5; primer show 12/7/1962 en el Marquee Club (Londres) como «The Rollin' Stones», cubriendo el hueco de Blues Incorporated (Alexis Korner en la BBC); formación: Jagger, Richards, Jones, Ian Stewart, Dick Taylor (bajo) y Mick Avory (batería, después The Kinks); a Ian Stewart no le gustaba el nombre",
+ "fuente": "Fuentes: Radio X, «Where did The Rolling Stones get their name from?»; Ultimate Classic Rock, «Rolling Stones' first show»; Far Out",
+ "url_fuente": "https://www.radiox.co.uk/artists/rolling-stones/where-did-the-rolling-stones-get-their-name-from/",
+ "seed": 1403,
+ "bpm": 140,
+ "tono": 42,
+ "footer_y": 1360,
+ "escenas": [
+  {
+   "t0": 0,
+   "dur": 3.8,
+   "els": [
+    {
+     "s": "¿DE DÓNDE",
+     "f": "anton",
+     "size": 170,
+     "y": 660,
+     "d": 0,
+     "slam": true
+    },
+    {
+     "s": "SALIÓ",
+     "f": "anton",
+     "size": 170,
+     "y": 840,
+     "d": 0.3,
+     "slam": true,
+     "c": "red"
+    },
+    {
+     "s": "el nombre de los Rolling Stones?",
+     "f": "type",
+     "size": 44,
+     "y": 1030,
+     "d": 1.0
+    }
+   ]
+  },
+  {
+   "t0": 3.8,
+   "dur": 4.6,
+   "els": [
+    {
+     "s": "Londres, julio de 1962",
+     "f": "type",
+     "size": 44,
+     "y": 640,
+     "d": 0
+    },
+    {
+     "s": "SIN NOMBRE",
+     "f": "anton",
+     "size": 160,
+     "y": 810,
+     "d": 0.35,
+     "slam": true,
+     "c": "red",
+     "bar": 620
+    },
+    {
+     "s": "tenían su primer show y ningún nombre",
+     "f": "oswb",
+     "size": 40,
+     "y": 1000,
+     "d": 1.0
+    }
+   ]
+  },
+  {
+   "t0": 8.4,
+   "dur": 4.8,
+   "els": [
+    {
+     "s": "Brian Jones, al teléfono con",
+     "f": "type",
+     "size": 42,
+     "y": 630,
+     "d": 0
+    },
+    {
+     "s": "JAZZ NEWS",
+     "f": "anton",
+     "size": 170,
+     "y": 800,
+     "d": 0.35,
+     "slam": true,
+     "bar": 600
+    },
+    {
+     "s": "la revista le pregunta cómo anunciarlos",
+     "f": "oswb",
+     "size": 40,
+     "y": 990,
+     "d": 1.0
+    },
+    {
+     "s": "y él mira para abajo...",
+     "f": "type",
+     "size": 38,
+     "y": 1075,
+     "d": 1.6,
+     "c": "dim"
+    }
+   ]
+  },
+  {
+   "t0": 13.2,
+   "dur": 5.0,
+   "els": [
+    {
+     "s": "en el piso, un disco de",
+     "f": "type",
+     "size": 44,
+     "y": 620,
+     "d": 0
+    },
+    {
+     "s": "MUDDY",
+     "f": "anton",
+     "size": 180,
+     "y": 780,
+     "d": 0.35,
+     "slam": true,
+     "c": "red"
+    },
+    {
+     "s": "WATERS",
+     "f": "anton",
+     "size": 180,
+     "y": 960,
+     "d": 0.6,
+     "slam": true,
+     "c": "red"
+    },
+    {
+     "s": "tema 5: «Rollin' Stone»",
+     "f": "oswb",
+     "size": 44,
+     "y": 1130,
+     "d": 1.2
+    }
+   ]
+  },
+  {
+   "t0": 18.2,
+   "dur": 5.0,
+   "els": [
+    {
+     "s": "Marquee Club · 12/7/1962",
+     "f": "type",
+     "size": 42,
+     "y": 630,
+     "d": 0
+    },
+    {
+     "s": "THE ROLLIN'",
+     "f": "anton",
+     "size": 150,
+     "y": 790,
+     "d": 0.35,
+     "slam": true
+    },
+    {
+     "s": "STONES",
+     "f": "anton",
+     "size": 170,
+     "y": 960,
+     "d": 0.6,
+     "slam": true,
+     "c": "red",
+     "bar": 480
+    },
+    {
+     "s": "en batería: Mick Avory, después de The Kinks",
+     "f": "oswb",
+     "size": 34,
+     "y": 1145,
+     "d": 1.2
+    }
+   ]
+  },
+  {
+   "t0": 23.2,
+   "dur": 5.8,
+   "els": [
+    {
+     "s": "y a Ian Stewart, el pianista,",
+     "f": "type",
+     "size": 42,
+     "y": 620,
+     "d": 0
+    },
+    {
+     "s": "NO LE",
+     "f": "anton",
+     "size": 170,
+     "y": 780,
+     "d": 0.35,
+     "slam": true
+    },
+    {
+     "s": "GUSTABA",
+     "f": "anton",
+     "size": 170,
+     "y": 955,
+     "d": 0.65,
+     "slam": true,
+     "c": "red",
+     "bar": 560
+    },
+    {
+     "s": "el nombre",
+     "f": "oswb",
+     "size": 42,
+     "y": 1135,
+     "d": 1.1
+    },
+    {
+     "s": "¿Lo sabías? Contame abajo",
+     "f": "type",
+     "size": 48,
+     "y": 1230,
+     "d": 1.8
+    }
+   ]
+  }
+ ]
+}
